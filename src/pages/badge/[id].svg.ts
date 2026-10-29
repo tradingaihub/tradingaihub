@@ -1,7 +1,7 @@
 import { SITE } from "../../config";
 import { tools, STATUS, publicStatus } from "../../lib/data";
 export function getStaticPaths() { return tools.map((t) => ({ params: { id: t.id }, props: { t } })); }
-const COL: Record<string, string> = { good: "#16a34a", warn: "#d97706", bad: "#dc2626", muted: "#64748b" };
+const COL: Record<string, string> = { good: "#15803d", warn: "#b45309", bad: "#b91c1c", muted: "#64748b" };
 export function GET({ props }: any) {
   // One of three public labels only: Verified / Under review / Not currently verified (high-risk tools are never verified).
   const st = STATUS[publicStatus(props.t)];
