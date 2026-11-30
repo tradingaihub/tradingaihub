@@ -1,5 +1,197 @@
 [
   {
+    "date": "2026-11-30",
+    "counts": {
+      "verified": 108,
+      "under_review": 4,
+      "not_verified": 21
+    },
+    "changes": [
+      {
+        "kind": "release",
+        "id": "dexpaprika-mcp",
+        "text": "DexPaprika MCP released 2.9.6 (was 2.9.5)"
+      },
+      {
+        "kind": "stars",
+        "id": "tradingview-mcp",
+        "text": "TradingView MCP (community, unofficial) gained 29 stars"
+      },
+      {
+        "kind": "stars",
+        "id": "anthropic-financial-services",
+        "text": "Anthropic Financial Services Plugins gained 129 stars"
+      },
+      {
+        "kind": "stars",
+        "id": "openbb",
+        "text": "OpenBB Platform (MCP) gained 257 stars"
+      },
+      {
+        "kind": "stars",
+        "id": "claude-trading-skills",
+        "text": "Claude Trading Skills gained 1335 stars"
+      },
+      {
+        "kind": "stars",
+        "id": "firefly-iii-api",
+        "text": "Firefly III API gained 58 stars"
+      },
+      {
+        "kind": "stars",
+        "id": "sure",
+        "text": "Sure gained 1129 stars"
+      },
+      {
+        "kind": "status",
+        "id": "world-bank-api",
+        "from": "verified",
+        "to": "under_review",
+        "text": "World Bank Indicators API: Verified \u2192 Under review"
+      },
+      {
+        "kind": "release",
+        "id": "webull-openapi-mcp",
+        "text": "Webull OpenAPI MCP released 1.2.9 (was 1.2.7)"
+      },
+      {
+        "kind": "new",
+        "id": "fair-value-calculator-mcp",
+        "text": "New: Fair Value Calculator MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "lava-mcp",
+        "text": "New: Lava MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "dchub-mcp",
+        "text": "New: DC Hub MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "siebly-agent-skills",
+        "text": "New: Siebly Agent Skills added."
+      },
+      {
+        "kind": "new",
+        "id": "stock-bloc",
+        "text": "New: Stock Bloc added."
+      },
+      {
+        "kind": "new",
+        "id": "quantral-mcp",
+        "text": "New: Quantral MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "tickerlayer-mcp",
+        "text": "New: TickerLayer MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "waveleta-mcp",
+        "text": "New: Waveleta MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "liquidmap-mcp",
+        "text": "New: LiquidMap MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "tradytics-mcp",
+        "text": "New: Tradytics MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "financemcp-unbidden",
+        "text": "New: FinanceMCP Unbidden added."
+      },
+      {
+        "kind": "new",
+        "id": "bharatstock-mcp",
+        "text": "New: BharatStock MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "china-a-share-stock-mcp",
+        "text": "New: China A-Share Stock MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "bullion-trading-mcp",
+        "text": "New: Bullion Trading MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "trading-checkup-aikit",
+        "text": "New: Trading Checkup AIKIT added."
+      },
+      {
+        "kind": "new",
+        "id": "aperiodic-mcp",
+        "text": "New: Aperiodic MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "ocarrat-mcp",
+        "text": "New: Ocarrat Trading Statistics MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "copy-top",
+        "text": "New: copy.top added."
+      },
+      {
+        "kind": "new",
+        "id": "stalkchain-data-mcp",
+        "text": "New: StalkChain Data MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "ptdata-mcp",
+        "text": "New: PtData MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "lianxiaozhi-mcp",
+        "text": "New: Lianxiaozhi MCP (\u94fe\u5c0f\u77e5) added."
+      },
+      {
+        "kind": "new",
+        "id": "alphai-mcp",
+        "text": "New: AlphAI MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "hpsilab-mcp",
+        "text": "New: HPSILab Quant Finance MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "valuedge-mcp",
+        "text": "New: ValuEdge Stock Research MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "vesper-mcp",
+        "text": "New: Vesper MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "clometrix-api",
+        "text": "New: Clometrix API added."
+      },
+      {
+        "kind": "new",
+        "id": "bitpont-api",
+        "text": "New: Bitpont Public Market-Data API added."
+      }
+    ]
+  },
+  {
     "date": "2026-11-23",
     "counts": {
       "verified": 83,
@@ -27,7 +219,7 @@
         "id": "razorpay-mcp",
         "from": "under_review",
         "to": "verified",
-        "text": "Razorpay MCP Server: Under review → Verified"
+        "text": "Razorpay MCP Server: Under review \u2192 Verified"
       },
       {
         "kind": "release",
@@ -39,7 +231,7 @@
         "id": "firefly-iii-api",
         "from": "under_review",
         "to": "verified",
-        "text": "Firefly III API: Under review → Verified"
+        "text": "Firefly III API: Under review \u2192 Verified"
       },
       {
         "kind": "stars",
@@ -66,7 +258,7 @@
         "id": "fred-api",
         "from": "verified",
         "to": "under_review",
-        "text": "FRED API (St. Louis Fed): Verified → Under review"
+        "text": "FRED API (St. Louis Fed): Verified \u2192 Under review"
       },
       {
         "kind": "stars",
@@ -88,7 +280,7 @@
         "id": "solana-agent-kit",
         "from": "verified",
         "to": "not_verified",
-        "text": "Solana Agent Kit: Verified → Not currently verified"
+        "text": "Solana Agent Kit: Verified \u2192 Not currently verified"
       },
       {
         "kind": "stars",
@@ -125,7 +317,7 @@
         "id": "razorpay-mcp",
         "from": "verified",
         "to": "under_review",
-        "text": "Razorpay MCP Server: Verified → Under review"
+        "text": "Razorpay MCP Server: Verified \u2192 Under review"
       },
       {
         "kind": "release",
@@ -137,7 +329,7 @@
         "id": "firefly-iii-api",
         "from": "verified",
         "to": "under_review",
-        "text": "Firefly III API: Verified → Under review"
+        "text": "Firefly III API: Verified \u2192 Under review"
       },
       {
         "kind": "stars",
@@ -154,7 +346,7 @@
         "id": "bls-api",
         "from": "verified",
         "to": "under_review",
-        "text": "BLS Public Data API: Verified → Under review"
+        "text": "BLS Public Data API: Verified \u2192 Under review"
       },
       {
         "kind": "stars",
@@ -171,7 +363,7 @@
         "id": "longbridge-skills",
         "from": "verified",
         "to": "under_review",
-        "text": "Longbridge Skills: Verified → Under review"
+        "text": "Longbridge Skills: Verified \u2192 Under review"
       }
     ]
   },
@@ -192,7 +384,7 @@
         "id": "openbb",
         "from": "under_review",
         "to": "verified",
-        "text": "OpenBB Platform (MCP): Under review → Verified"
+        "text": "OpenBB Platform (MCP): Under review \u2192 Verified"
       },
       {
         "kind": "stars",
@@ -204,14 +396,14 @@
         "id": "mercury-mcp",
         "from": "under_review",
         "to": "verified",
-        "text": "Mercury MCP (official): Under review → Verified"
+        "text": "Mercury MCP (official): Under review \u2192 Verified"
       },
       {
         "kind": "status",
         "id": "firefly-iii-api",
         "from": "under_review",
         "to": "verified",
-        "text": "Firefly III API: Under review → Verified"
+        "text": "Firefly III API: Under review \u2192 Verified"
       },
       {
         "kind": "stars",
@@ -238,7 +430,7 @@
         "id": "actual-budget-mcp",
         "from": "not_verified",
         "to": "verified",
-        "text": "Actual Budget MCP: Not currently verified → Verified"
+        "text": "Actual Budget MCP: Not currently verified \u2192 Verified"
       }
     ]
   },
@@ -275,7 +467,7 @@
         "id": "bankless-onchain-mcp",
         "from": "verified",
         "to": "not_verified",
-        "text": "Bankless Onchain MCP: Verified → Not currently verified"
+        "text": "Bankless Onchain MCP: Verified \u2192 Not currently verified"
       },
       {
         "kind": "stars",
@@ -297,7 +489,7 @@
         "id": "valyu-mcp",
         "from": "not_verified",
         "to": "verified",
-        "text": "Valyu MCP: Not currently verified → Verified"
+        "text": "Valyu MCP: Not currently verified \u2192 Verified"
       },
       {
         "kind": "stars",
@@ -369,7 +561,7 @@
         "id": "firefly-iii-api",
         "from": "verified",
         "to": "under_review",
-        "text": "Firefly III API: Verified → Under review"
+        "text": "Firefly III API: Verified \u2192 Under review"
       },
       {
         "kind": "stars",
