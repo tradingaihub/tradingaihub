@@ -1,6 +1,6 @@
 # Awesome Finance & Trading AI Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.tradingaihub%2Fdirectory-555)](https://registry.modelcontextprotocol.io/v0/servers?search=tradingaihub) [![Public API](https://img.shields.io/badge/API-public%20%7C%20no%20key-15803d)](https://tradingaihub.com/developers/) [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/) [![GitHub stars](https://img.shields.io/github/stars/tradingaihub/awesome-finance-ai-tools?style=social)](https://github.com/tradingaihub/awesome-finance-ai-tools)
 
-> A curated, **automatically re-verified** list of MCP servers, agent skills and APIs for finance and trading. Mirror of [TradingAIHub](https://tradingaihub.com) — status checked weekly (last: 2026-11-30).
+> A curated, **automatically re-verified** list of MCP servers, agent skills and APIs for finance and trading. Mirror of [TradingAIHub](https://tradingaihub.com) — status checked weekly (last: 2026-12-01).
 
 Legend: ✅ Verified · 🟡 Under review · ⚪ Not currently verified · ⚠️ high risk (not recommended; not eligible for verified). ⭐ = GitHub stars. Not investment advice.
 
@@ -43,14 +43,14 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 ## Market data APIs & MCPs
 
 - ⚪ [Financial Datasets MCP](https://github.com/financial-datasets/mcp-server) *(official)* — Income statements, balance sheets, cash flows and stock prices from Financial Datasets. ⭐ 2,332 · [details](https://tradingaihub.com/tools/financial-datasets-mcp/)
-- ✅ [Maverick MCP](https://github.com/wshobson/maverick-mcp) — Stock analysis MCP server with technical analysis, screening and portfolio tools. ⭐ 738 · [details](https://tradingaihub.com/tools/maverick-mcp/)
+- ✅ [Maverick MCP](https://github.com/wshobson/maverick-mcp) — Stock analysis MCP server with technical analysis, screening and portfolio tools. ⭐ 737 · [details](https://tradingaihub.com/tools/maverick-mcp/)
 - ✅ [Massive MCP](https://github.com/massive-com/mcp_massive) *(official)* — Official MCP server for Massive stocks, options, forex and crypto data. ⭐ 405 · [details](https://tradingaihub.com/tools/massive-mcp/)
 - ✅ [investor-agent](https://github.com/ferdousbhai/investor-agent) — MCP server providing market data, sentiment and fundamentals for building an investor agent. ⭐ 350 · [details](https://tradingaihub.com/tools/investor-agent/)
 - ✅ [Alpha Vantage MCP](https://github.com/alphavantage/alpha_vantage_mcp) *(official)* — Official MCP server exposing Alpha Vantage stocks, forex, crypto and indicators to AI agents. ⭐ 229 · [details](https://tradingaihub.com/tools/alpha-vantage-mcp/)
 - ✅ [Financial Modeling Prep MCP (community)](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) — Community MCP server wrapping 250+ FMP tools for fundamentals and market insights. ⭐ 149 · [details](https://tradingaihub.com/tools/fmp-mcp-community/)
+- ✅ [Lava MCP](https://github.com/dustinliang666-blip/lava-mcp) *(official)* — Official hosted MCP and REST API for Lava (熔岩): read-only A-share stock and concept-board news-heat data and structured summaries, with anonymized institutional IDs. Does not place trades. ⭐ 81 · [details](https://tradingaihub.com/tools/lava-mcp/)
 - ✅ [KOSPI/KOSDAQ MCP](https://github.com/dragon1086/kospi-kosdaq-stock-server) — Korean stock market (KOSPI/KOSDAQ) data via MCP. ⭐ 75 · [details](https://tradingaihub.com/tools/kospi-kosdaq-mcp/)
-- ✅ [Lava MCP](https://github.com/dustinliang666-blip/lava-mcp) *(official)* — Official hosted MCP and REST API for Lava (熔岩): read-only A-share stock and concept-board news-heat data and structured summaries, with anonymized institutional IDs. Does not place trades. ⭐ 68 · [details](https://tradingaihub.com/tools/lava-mcp/)
-- ✅ [EODHD Claude Skills](https://github.com/EodHistoricalData/eodhd-claude-skills) *(official)* — Official Claude Code plugin/skills for EODHD: market overview, screener, company briefs, earnings monitor. ⭐ 53 · [details](https://tradingaihub.com/tools/eodhd-claude-skills/)
+- ✅ [EODHD Claude Skills](https://github.com/EodHistoricalData/eodhd-claude-skills) *(official)* — Official Claude Code plugin/skills for EODHD: market overview, screener, company briefs, earnings monitor. ⭐ 54 · [details](https://tradingaihub.com/tools/eodhd-claude-skills/)
 - ✅ [Yahoo Finance MCP](https://github.com/maxscheijen/mcp-yahoo-finance) — Community MCP server for Yahoo Finance quotes and history (unofficial data source). ⭐ 30 · [details](https://tradingaihub.com/tools/yahoo-finance-mcp/)
 - ✅ [EODHD MCP Server (official)](https://github.com/EodHistoricalData/EODHD-MCP-Server) *(official)* — EODHD's official MCP server: 70+ read-only tools for prices, fundamentals, news, technicals, options and macro; API key or OAuth. ⭐ 27 · [details](https://tradingaihub.com/tools/eodhd-mcp/)
 - ✅ [HK Finance MCP](https://github.com/hkopenai/hk-finance-mcp-server) — Hong Kong finance and stock market data via MCP. ⭐ 14 · [details](https://tradingaihub.com/tools/hk-finance-mcp/)
@@ -76,10 +76,10 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 
 ## Trading & broker MCPs
 
-- ✅ [Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server) *(official)* — Official Alpaca MCP: trade stocks, ETFs, options and crypto; query positions and market data. ⭐ 1,132 · [details](https://tradingaihub.com/tools/alpaca-mcp/)
+- ✅ [Alpaca MCP Server](https://github.com/alpacahq/alpaca-mcp-server) *(official)* — Official Alpaca MCP: trade stocks, ETFs, options and crypto; query positions and market data. ⭐ 1,138 · [details](https://tradingaihub.com/tools/alpaca-mcp/)
 - ⚪ [MetaTrader 5 MCP](https://github.com/ariadng/metatrader-mcp-server) — Trade via the MetaTrader 5 terminal from AI agents. ⭐ 862 · [details](https://tradingaihub.com/tools/metatrader-mcp/)
-- ✅ [Kraken CLI (MCP + skills)](https://github.com/krakenfx/kraken-cli) *(official)* — Official Kraken CLI with a built-in MCP server and 59 agent skills: crypto, xStocks, forex and futures, plus keyless paper trading. ⭐ 821 · [details](https://tradingaihub.com/tools/kraken-cli/)
-- ✅ [Alpaca Skills](https://github.com/alpacahq/alpaca-skills) *(official)* — Official Alpaca agent skills for the Trading and Broker APIs: backtests, orders, account onboarding, money movement and events. ⭐ 174 · [details](https://tradingaihub.com/tools/alpaca-skills/)
+- ✅ [Kraken CLI (MCP + skills)](https://github.com/krakenfx/kraken-cli) *(official)* — Official Kraken CLI with a built-in MCP server and 59 agent skills: crypto, xStocks, forex and futures, plus keyless paper trading. ⭐ 830 · [details](https://tradingaihub.com/tools/kraken-cli/)
+- ✅ [Alpaca Skills](https://github.com/alpacahq/alpaca-skills) *(official)* — Official Alpaca agent skills for the Trading and Broker APIs: backtests, orders, account onboarding, money movement and events. ⭐ 175 · [details](https://tradingaihub.com/tools/alpaca-skills/)
 - ✅ [tasty-agent (tastytrade)](https://github.com/ferdousbhai/tasty-agent) — Community MCP server for tastytrade: portfolio, market data, options Greeks and order execution. ⭐ 90 · [details](https://tradingaihub.com/tools/tasty-agent/)
 - 🟡 [Longbridge Skills](https://github.com/longbridge/skills) *(official)* — Official Longbridge agent skills: quotes, technicals, derivatives, fundamentals, portfolio and watchlist across HK, US, A-share and SG markets. ⭐ 75 · [details](https://tradingaihub.com/tools/longbridge-skills/)
 - ✅ [Schwab MCP (community)](https://github.com/jkoelker/schwab-mcp) — Community MCP server for the Charles Schwab Trader API: accounts, quotes, options chains; read-only by default, trades need Discord/Signal approval. ⭐ 73 · [details](https://tradingaihub.com/tools/schwab-mcp/)
@@ -91,14 +91,14 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 
 ## Crypto & DeFi
 
-- ⚪ [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) — Toolkit connecting AI agents to Solana protocols, with MCP adapter. ⭐ 1,776 · [details](https://tradingaihub.com/tools/solana-agent-kit/)
+- ⚪ [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) — Toolkit connecting AI agents to Solana protocols, with MCP adapter. ⭐ 1,777 · [details](https://tradingaihub.com/tools/solana-agent-kit/)
 - ✅ [Coinbase AgentKit](https://github.com/coinbase/agentkit) *(official)* — Coinbase toolkit for wallet operations and onchain actions by AI agents, with MCP support. ⭐ 1,365 · [details](https://tradingaihub.com/tools/coinbase-agentkit/)
 - ⚪ [Base MCP](https://github.com/base/base-mcp-legacy) *(official)* — Onchain tools for the Base network. ⭐ 352 · [details](https://tradingaihub.com/tools/base-mcp/)
 - ⚪ [Crypto Indicators MCP](https://github.com/kukapay/crypto-indicators-mcp) — Technical analysis indicators for crypto assets. ⭐ 131 · [details](https://tradingaihub.com/tools/crypto-indicators-mcp/)
 - ✅ [Coinbase Agentic Wallet Skills](https://github.com/coinbase/agentic-wallet-skills) *(official)* — Official Coinbase skills for agent wallets: balances, send USDC, swap tokens, onramp funds and pay x402 APIs on Base, Polygon and Solana. ⭐ 129 · [details](https://tradingaihub.com/tools/coinbase-agentic-wallet-skills/)
 - ✅ [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp) *(official)* — DEX analytics across 20+ blockchains from CoinPaprika. ⭐ 120 · [details](https://tradingaihub.com/tools/dexpaprika-mcp/)
 - ⚪ [Binance MCP (community)](https://github.com/TermiX-official/binance-mcp) — Portfolio, trading and token conversion on Binance (requires API key). ⭐ 97 · [details](https://tradingaihub.com/tools/binance-mcp/)
-- ⚪ [CoinCap MCP](https://github.com/QuantGeekDev/coincap-mcp) — Crypto market data from the CoinCap API. ⭐ 93 · [details](https://tradingaihub.com/tools/coincap-mcp/)
+- ⚪ [CoinCap MCP](https://github.com/QuantGeekDev/coincap-mcp) — Crypto market data from the CoinCap API. ⭐ 94 · [details](https://tradingaihub.com/tools/coincap-mcp/)
 - ⚪ [CCXT MCP](https://github.com/Nayshins/mcp-server-ccxt) — Market data from 20+ crypto exchanges via the CCXT library. ⭐ 83 · [details](https://tradingaihub.com/tools/ccxt-mcp/)
 - ⚪ [Bankless Onchain MCP](https://github.com/Bankless/onchain-mcp) *(official)* — Query onchain data and ERC-20 token information. ⭐ 78 · [details](https://tradingaihub.com/tools/bankless-onchain-mcp/)
 - ⚪ [Bitcoin & Lightning MCP](https://github.com/AbdelStark/bitcoin-mcp) — Bitcoin and Lightning Network tools for agents. ⭐ 77 · [details](https://tradingaihub.com/tools/bitcoin-mcp/)
@@ -116,8 +116,8 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 
 ## Accounting & bookkeeping
 
-- ✅ [Anthropic Financial Services Plugins](https://github.com/anthropics/financial-services) *(official)* — Anthropic's finance plugins/skills: Excel model auditing, 3-statement models, DCF/LBO, GL reconciliation. ⭐ 41,595 · [details](https://tradingaihub.com/tools/anthropic-financial-services/)
-- ✅ [QuickBooks Online MCP](https://github.com/intuit/quickbooks-online-mcp-server) *(official)* — Official Intuit MCP server exposing QuickBooks Online entities and reports. ⭐ 462 · [details](https://tradingaihub.com/tools/quickbooks-mcp/)
+- ✅ [Anthropic Financial Services Plugins](https://github.com/anthropics/financial-services) *(official)* — Anthropic's finance plugins/skills: Excel model auditing, 3-statement models, DCF/LBO, GL reconciliation. ⭐ 41,627 · [details](https://tradingaihub.com/tools/anthropic-financial-services/)
+- ✅ [QuickBooks Online MCP](https://github.com/intuit/quickbooks-online-mcp-server) *(official)* — Official Intuit MCP server exposing QuickBooks Online entities and reports. ⭐ 463 · [details](https://tradingaihub.com/tools/quickbooks-mcp/)
 - ✅ [Xero MCP Server](https://github.com/XeroAPI/xero-mcp-server) *(official)* — Official Xero MCP: contacts, chart of accounts, invoices and more. ⭐ 398 · [details](https://tradingaihub.com/tools/xero-mcp/)
 - ✅ [Norman Finance MCP](https://github.com/norman-finance/norman-mcp-server) *(official)* — Accounting, invoicing and tax filing workflows for Norman Finance users. ⭐ 66 · [details](https://tradingaihub.com/tools/norman-finance-mcp/)
 - ✅ [LedgerSkills](https://github.com/Kimonarrow/ledgerskills) — Claude skills for audit, tax, FP&A and accounting: reconciliation, month-end close, journal-entry testing. ⭐ 2 · [details](https://tradingaihub.com/tools/ledgerskills/)
@@ -128,8 +128,8 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 
 ## Payments & business banking
 
-- ✅ [x402 (x402 Foundation)](https://github.com/x402-foundation/x402) *(official)* — Open protocol for HTTP-native stablecoin payments by agents. ⭐ 6,844 · [details](https://tradingaihub.com/tools/x402/)
-- ✅ [Stripe Agent Toolkit & MCP](https://github.com/stripe/ai) *(official)* — Stripe's official agent toolkit and hosted MCP for payments, customers and billing. ⭐ 2,101 · [details](https://tradingaihub.com/tools/stripe-ai/)
+- ✅ [x402 (x402 Foundation)](https://github.com/x402-foundation/x402) *(official)* — Open protocol for HTTP-native stablecoin payments by agents. ⭐ 6,845 · [details](https://tradingaihub.com/tools/x402/)
+- ✅ [Stripe Agent Toolkit & MCP](https://github.com/stripe/ai) *(official)* — Stripe's official agent toolkit and hosted MCP for payments, customers and billing. ⭐ 2,107 · [details](https://tradingaihub.com/tools/stripe-ai/)
 - ✅ [Razorpay MCP Server](https://github.com/razorpay/razorpay-mcp-server) *(official)* — Official Razorpay MCP server for payments, orders, refunds, payment links, QR codes, settlements and payouts; hosted or local. ⭐ 233 · [details](https://tradingaihub.com/tools/razorpay-mcp/)
 - ✅ [PayPal MCP Server](https://github.com/paypal/agent-toolkit) *(official)* — Official PayPal MCP server and agent toolkit: invoices, orders, payments, refunds, subscriptions and disputes; sandbox supported. ⭐ 201 · [details](https://tradingaihub.com/tools/paypal-mcp/)
 - ✅ [Square MCP Server](https://github.com/square/square-mcp-server) *(official)* — Official Square (Block) MCP server (beta) exposing Square APIs: payments, orders, catalog, customers, inventory and more. ⭐ 111 · [details](https://tradingaihub.com/tools/square-mcp/)
@@ -141,8 +141,8 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 
 ## Personal finance & budgeting
 
-- ✅ [Firefly III API](https://github.com/firefly-iii/firefly-iii) *(official)* — REST API of Firefly III, the self-hosted open-source personal finance manager: accounts, transactions, budgets and rules. ⭐ 25,376 · [details](https://tradingaihub.com/tools/firefly-iii-api/)
-- ✅ [Sure](https://github.com/we-promise/sure) — Self-hosted personal finance app (community-maintained fork of Maybe Finance by we-promise): accounts, transactions, budgets and net worth, with a first-party MCP server and REST API. ⭐ 18,520 · [details](https://tradingaihub.com/tools/sure/)
+- 🟡 [Firefly III API](https://github.com/firefly-iii/firefly-iii) *(official)* — REST API of Firefly III, the self-hosted open-source personal finance manager: accounts, transactions, budgets and rules. ⭐ 25,383 · [details](https://tradingaihub.com/tools/firefly-iii-api/)
+- ✅ [Sure](https://github.com/we-promise/sure) — Self-hosted personal finance app (community-maintained fork of Maybe Finance by we-promise): accounts, transactions, budgets and net worth, with a first-party MCP server and REST API. ⭐ 18,699 · [details](https://tradingaihub.com/tools/sure/)
 - ✅ [YNAB MCP Server (community)](https://github.com/calebl/ynab-mcp-server) — Community MCP server for YNAB built on the official SDK: budgets, transactions and approvals, with an optional read-only mode. ⭐ 172 · [details](https://tradingaihub.com/tools/ynab-mcp/)
 - ✅ [Lunch Money MCP](https://github.com/akutishevsky/lunchmoney-mcp) — MCP server for Lunch Money budgeting data. ⭐ 115 · [details](https://tradingaihub.com/tools/lunchmoney-mcp/)
 - ✅ [Actual Budget MCP](https://github.com/henfrydls/actual-budget-mcp) — MCP server for the open-source Actual Budget app. ⭐ 22 · [details](https://tradingaihub.com/tools/actual-budget-mcp/)
@@ -152,8 +152,8 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 
 ## Research & SEC filings
 
-- ✅ [OpenBB Platform (MCP)](https://github.com/OpenBB-finance/OpenBB) *(official)* — Open-source investment research platform with an MCP server. ⭐ 75,909 · [details](https://tradingaihub.com/tools/openbb/)
-- ✅ [Claude Equity Research](https://github.com/quant-sentiment-ai/claude-equity-research) — Claude Code plugin producing equity research reports with fundamental and technical analysis. ⭐ 770 · [details](https://tradingaihub.com/tools/claude-equity-research/)
+- ✅ [OpenBB Platform (MCP)](https://github.com/OpenBB-finance/OpenBB) *(official)* — Open-source investment research platform with an MCP server. ⭐ 75,977 · [details](https://tradingaihub.com/tools/openbb/)
+- ✅ [Claude Equity Research](https://github.com/quant-sentiment-ai/claude-equity-research) — Claude Code plugin producing equity research reports with fundamental and technical analysis. ⭐ 771 · [details](https://tradingaihub.com/tools/claude-equity-research/)
 - ✅ [SEC EDGAR MCP](https://github.com/stefanoamorelli/sec-edgar-mcp) — Open-source MCP for SEC filings, XBRL financial statements and Form 3/4/5 insider data. ⭐ 390 · [details](https://tradingaihub.com/tools/sec-edgar-mcp/)
 - ⚪ [Claude Investor](https://github.com/martinxu9/claude-investor) — Investment analysis agent using price data, balance sheets, sentiment and analyst ratings. ⭐ 35 · [details](https://tradingaihub.com/tools/claude-investor/)
 - ✅ [Valyu MCP](https://github.com/valyuAI/valyu-mcp) *(official)* — Financial deep-research search platform for agents. ⭐ 19 · [details](https://tradingaihub.com/tools/valyu-mcp/)
@@ -170,10 +170,10 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 
 ## Quant & backtesting
 
-- ✅ [Claude Trading Skills](https://github.com/tradermonty/claude-trading-skills) — Claude Code skills for trading analysis, e.g. IBD-style relative strength rating. ⭐ 9,166 · [details](https://tradingaihub.com/tools/claude-trading-skills/)
-- ✅ [TradingView MCP (community, unofficial)](https://github.com/atilaahmettaner/tradingview-mcp) — Unofficial community MCP (not affiliated with TradingView): screeners, multi-timeframe technical analysis and backtests for crypto, stocks, forex and futures. ⭐ 5,357 · [details](https://tradingaihub.com/tools/tradingview-mcp/)
-- ✅ [FinLab AI](https://github.com/koreal6803/finlab-ai) — Quant strategy generation and Taiwan stock market analysis with FinLab and Claude. ⭐ 427 · [details](https://tradingaihub.com/tools/finlab-ai/)
-- ✅ [Trading Skills for options traders (community)](https://github.com/staskh/trading_skills) — Community Claude skills for options traders: scanners, Greeks, spreads, PMCC screens, correlations and IBKR portfolio reports. ⭐ 426 · [details](https://tradingaihub.com/tools/options-trading-skills/)
+- ✅ [Claude Trading Skills](https://github.com/tradermonty/claude-trading-skills) — Claude Code skills for trading analysis, e.g. IBD-style relative strength rating. ⭐ 9,355 · [details](https://tradingaihub.com/tools/claude-trading-skills/)
+- ✅ [TradingView MCP (community, unofficial)](https://github.com/atilaahmettaner/tradingmcp) — Unofficial community MCP (not affiliated with TradingView): screeners, multi-timeframe technical analysis and backtests for crypto, stocks, forex and futures. ⭐ 5,361 · [details](https://tradingaihub.com/tools/tradingview-mcp/)
+- ✅ [FinLab AI](https://github.com/koreal6803/finlab-ai) — Quant strategy generation and Taiwan stock market analysis with FinLab and Claude. ⭐ 428 · [details](https://tradingaihub.com/tools/finlab-ai/)
+- ✅ [Trading Skills for options traders (community)](https://github.com/staskh/trading_skills) — Community Claude skills for options traders: scanners, Greeks, spreads, PMCC screens, correlations and IBKR portfolio reports. ⭐ 427 · [details](https://tradingaihub.com/tools/options-trading-skills/)
 - ⚪ [MCP Trader](https://github.com/wshobson/mcp-trader) — Trading MCP server with technical analysis and backtesting support. ⭐ 274 · [details](https://tradingaihub.com/tools/mcp-trader/)
 - ✅ [Superior Trade skills](https://github.com/Superior-Trade/superior-skills) *(official)* — Agent skills for strategy authoring, backtesting and deployment on Superior Trade. ⭐ 235 · [details](https://tradingaihub.com/tools/superior-skills/)
 - ✅ [QuantConnect MCP](https://github.com/QuantConnect/mcp-server) *(official)* — Official QuantConnect MCP for algorithmic trading research, backtests and deployment. ⭐ 82 · [details](https://tradingaihub.com/tools/quantconnect-mcp/)
@@ -188,14 +188,14 @@ Data is CC BY 4.0; attribution is "TradingAIHub, https://tradingaihub.com". Not 
 
 ## Macro & economics
 
-- ✅ [Frankfurter (FX rates API + MCP)](https://github.com/lineofflight/frankfurter) *(official)* — Free open-source exchange-rate API with central-bank reference rates back to 1948, plus an official hosted MCP endpoint. ⭐ 2,151 · [details](https://tradingaihub.com/tools/frankfurter/)
+- ✅ [Frankfurter (FX rates API + MCP)](https://github.com/lineofflight/frankfurter) *(official)* — Free open-source exchange-rate API with central-bank reference rates back to 1948, plus an official hosted MCP endpoint. ⭐ 2,157 · [details](https://tradingaihub.com/tools/frankfurter/)
 - ✅ [FRED MCP](https://github.com/stefanoamorelli/fred-mcp-server) — MCP server for Federal Reserve Economic Data (FRED) series search and retrieval. ⭐ 135 · [details](https://tradingaihub.com/tools/fred-mcp/)
 - ✅ [DC Hub MCP](https://github.com/azmartone67/dchub-mcp-server) *(official)* — Official hosted MCP for DC Hub: data-center and energy intelligence, including daily Data Center Power Index scores for 300+ markets, grid, interconnection queues, fiber and capacity. Read-mostly research and siting data; it does not operate infrastructure. ⭐ 3 · [details](https://tradingaihub.com/tools/dchub-mcp/)
 - 🟡 [FRED API (St. Louis Fed)](https://fred.stlouisfed.org/docs/api/fred/) *(official)* — Hundreds of thousands of US and international economic time series from the Federal Reserve Bank of St. Louis. · [details](https://tradingaihub.com/tools/fred-api/)
 - ✅ [FXMacroData MCP](https://github.com/fxmacrodata/mcp-server-fxmacrodata) — Macro indicators, FX, economic calendars, COT and commodities. ⭐ 0 · [details](https://tradingaihub.com/tools/fxmacrodata-mcp/)
 - 🟡 [BLS Public Data API](https://www.bls.gov/developers/) *(official)* — US Bureau of Labor Statistics API: CPI, employment, wages, productivity and other official time series. · [details](https://tradingaihub.com/tools/bls-api/)
 - ✅ [BEA API](https://apps.bea.gov/api/signup/) *(official)* — US Bureau of Economic Analysis API: GDP/NIPA, regional, industry, international transactions and investment position data. · [details](https://tradingaihub.com/tools/bea-api/)
-- 🟡 [World Bank Indicators API](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation) *(official)* — Nearly 16,000 development and economic indicators from 45+ World Bank databases, many going back 50+ years; no key needed. · [details](https://tradingaihub.com/tools/world-bank-api/)
+- ✅ [World Bank Indicators API](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation) *(official)* — Nearly 16,000 development and economic indicators from 45+ World Bank databases, many going back 50+ years; no key needed. · [details](https://tradingaihub.com/tools/world-bank-api/)
 - ✅ [DBnomics API](https://db.nomics.world/) *(official)* — Open aggregator of macroeconomic series from 90+ providers (IMF, OECD, Eurostat, ECB, national statistics) behind one free API. · [details](https://tradingaihub.com/tools/dbnomics-api/)
 - ✅ [Clometrix API](https://www.clometrix.com/) *(official)* — Official Clometrix API, operated by Panopedia Pte. Ltd. (Singapore): an economic-release calendar (US and abroad) as JSON, with how far Bitcoin moved in the 15 minutes after each release since 2021, compared with a normal 15-minute stretch. A free account and API key are required (60 requests a minute and 1,000 a day). The data reports what prices did after past releases; it is not investment advice. Terms allow reuse with credit and a link, but not resale as a feed. · [details](https://tradingaihub.com/tools/clometrix-api/)
 
