@@ -52,7 +52,8 @@ export async function onRequest({ request, env, params }) {
       if (k === "status") {
         const r = resolveStatusFilter(v);
         if (r.err) return bad(`Unknown ${k} "${v.slice(0, 60)}".`, { parameter: k, allowed: al[k] });
-        f[k] = r.v;
+        if (r.v !== undefined) f.status = r.v;
+        if (r.risk_tier) f.risk_tier = r.risk_tier;
         continue;
       }
       if (!al[k].includes(v)) return bad(`Unknown ${k} "${v.slice(0, 60)}".`, { parameter: k, allowed: al[k] });

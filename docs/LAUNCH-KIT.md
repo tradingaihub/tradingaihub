@@ -23,10 +23,10 @@ https://tradingaihub.com 🧵
 ```
 The problem: there are hundreds of finance MCP servers on GitHub, and half of them haven't seen a commit in a year.
 
-So each tool gets a status: ✅ verified · 🟡 aging · 🔴 stale · 🗄️ archived.
+So each tool gets a status: ✅ Verified · 🟡 Under review · ⚠️ Not currently verified.
 ```
 
-[Open in X](https://x.com/intent/post?text=The%20problem%3A%20there%20are%20hundreds%20of%20finance%20MCP%20servers%20on%20GitHub%2C%20and%20half%20of%20them%20haven%27t%20seen%20a%20commit%20in%20a%20year.%0A%0ASo%20each%20tool%20gets%20a%20status%3A%20%E2%9C%85%20verified%20%C2%B7%20%F0%9F%9F%A1%20aging%20%C2%B7%20%F0%9F%94%B4%20stale%20%C2%B7%20%F0%9F%97%84%EF%B8%8F%20archived.)
+[Open in X](https://x.com/intent/post?text=The%20problem%3A%20there%20are%20hundreds%20of%20finance%20MCP%20servers%20on%20GitHub%2C%20and%20half%20of%20them%20haven%27t%20seen%20a%20commit%20in%20a%20year.%0A%0ASo%20each%20tool%20gets%20a%20status%3A%20%E2%9C%85%20Verified%20%C2%B7%20%F0%9F%9F%A1%20Under%20review%20%C2%B7%20%E2%9A%A0%EF%B8%8F%20Not%20currently%20verified.)
 
 **3/6**
 
@@ -74,7 +74,7 @@ https://tradingaihub.com
 
 **Text:**
 ```
-I kept finding finance MCP servers and agent skills that were abandoned or unofficial wrappers posing as official. So I built a static directory that re-checks every entry weekly: last commit, archived status, official vs community. Right now it has 75 tools in 9 categories (market data, brokers, crypto, accounting, SEC filings, quant, macro...).
+I kept finding finance MCP servers and agent skills that were abandoned or unofficial wrappers posing as official. So I built a static directory that re-checks every entry weekly: last commit, whether the repository is archived by its owner, official vs community. Right now it has 75 tools in 9 categories (market data, brokers, crypto, accounting, SEC filings, quant, macro...).
 
 It's built with Astro on Cloudflare Pages, uses a Python verifier and the GitHub API, and pings IndexNow after each deploy. It's in 13 languages, and the list is also published as an awesome-list on GitHub.
 
@@ -94,7 +94,7 @@ Rules note: self-promo is allowed there; describe what you built and what you le
 
 ### r/mcp
 Rules note: on-topic MCP resources are fine. Lead with value, not a launch pitch.
-**Title:** Directory of finance/trading MCP servers with weekly health checks (official vs community, stale flags)
+**Title:** Directory of finance/trading MCP servers with weekly health checks (official vs community, Verified / Not currently verified)
 **Body:** Explain the status legend, list 3–4 notable servers (Alpaca, Alpha Vantage, Financial Datasets, Maverick), and link https://tradingaihub.com/tools/ plus the GitHub awesome repo.
 
 ### r/ClaudeAI
@@ -108,7 +108,7 @@ Avoid r/algotrading's main feed. Use only its weekly self-promo/discussion threa
 
 **Name:** TradingAIHub
 **Tagline (≤60):** Verified AI tools for finance & trading, checked weekly
-**Description (≤260):** A free directory of 75+ MCP servers, agent skills and APIs for market data, brokers, crypto, accounting and quant. Every tool is re-checked weekly (activity, archived, official vs community). 13 languages. No sign-up.
+**Description (≤260):** A free directory of 75+ MCP servers, agent skills and APIs for market data, brokers, crypto, accounting and quant. Every tool is re-checked weekly (activity, whether the repository is archived by its owner, official vs community). 13 languages. No sign-up.
 **Topics:** Fintech, Artificial Intelligence, Developer Tools, Investing
 **First comment:** "Hi PH 👋 Finance MCP servers are everywhere, but many are abandoned or unofficial. TradingAIHub re-verifies each one weekly so you can pick tools that actually work. It's free, open data (awesome-list on GitHub), and available in 13 languages. What should I add next?"
 Gallery: use screenshots/home-light.png, home-dark.png, tool-alpaca-mcp.png, he-home-light.png.

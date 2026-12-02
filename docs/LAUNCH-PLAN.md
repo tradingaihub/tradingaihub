@@ -13,9 +13,9 @@
 
 ## Drafts
 **Show HN** — Title: `Show HN: TradingAIHub – a directory of finance/trading MCP servers and skills, re-verified weekly`
-> I kept hitting dead finance MCP servers (abandoned repos, packages that never got published, pricing pages that don't match). So I built a free directory that checks every entry with a script every week: is the repo alive, when was the last commit, is the npm/PyPI package real and linked back to the repo, does the remote MCP endpoint respond, and what do the free tier and paid plan actually cost (with the source linked). It has 75 tools now: 56 pass, 14 are stale and 1 is archived, all shown openly. Each page has copy-paste config for Claude, Cursor, Gemini CLI, ChatGPT and Grok. The data is also published as JSON, RSS and a CC0 awesome list. It's not investment advice; I'd really like to know which tools are missing.
+> I kept hitting dead finance MCP servers (abandoned repos, packages that never got published, pricing pages that don't match). So I built a free directory that checks every entry with a script every week: is the repo alive, when was the last commit, is the npm/PyPI package real and linked back to the repo, does the remote MCP endpoint respond, and what do the free tier and paid plan actually cost (with the source linked). It has 75 tools now: 56 are Verified and 15 are Not currently verified, all shown openly. Each page has copy-paste config for Claude, Cursor, Gemini CLI, ChatGPT and Grok. The data is also published as JSON, RSS and a CC0 awesome list. It's not investment advice; I'd really like to know which tools are missing.
 
-**Reddit r/mcp / r/ClaudeAI** — Title: `I checked 75 finance & trading MCP servers / skills — 19 are stale or archived. Free verified list + install configs`
+**Reddit r/mcp / r/ClaudeAI** — Title: `I checked 75 finance & trading MCP servers / skills — 19 are Not currently verified. Free verified list + install configs`
 > Body: what the check covers, the leaderboard link, the 3 most surprising findings (from /weekly), and "submit missing tools — free". No referral links.
 
 **r/algotrading (weekly self-promo thread)**

@@ -102,7 +102,12 @@ export const STATUS_ALIAS = {
 };
 export function resolveStatusFilter(v) {
   if (v == null || v === "") return { v: undefined };
-  const mapped = STATUS_ALIAS[String(v).toLowerCase()];
+  const key = String(v).toLowerCase();
+  // Legacy ?status=high_risk was a status value. High risk is now risk_tier=high
+  // (public status is always not_verified), so aliasing it to not_verified would
+  // also return every other not-currently-verified tool. Map it to that filter.
+  if (key === "high_risk") return { risk_tier: "high" };
+  const mapped = STATUS_ALIAS[key];
   return mapped ? { v: mapped } : { err: true };
 }
 export function allowed(data) {
@@ -112,7 +117,7 @@ export function allowed(data) {
 }
 export function filterTools(tools, f) {
   return tools.filter((t) => (!f.category || t.category === f.category) && (!f.type || t.type === f.type) && (!f.language || t.languages.includes(f.language))
-    && (!f.status || t.status === f.status) && (f.verified == null || t.verified === f.verified) && (f.official == null || t.official === f.official));
+    && (!f.status || t.status === f.status) && (!f.risk_tier || t.risk_tier === f.risk_tier) && (f.verified == null || t.verified === f.verified) && (f.official == null || t.official === f.official));
 }
 const norm = (s) => String(s ?? "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
 /** Ranked keyword search (substring, plurals folded). Tools matching every word come first, then tools matching some of

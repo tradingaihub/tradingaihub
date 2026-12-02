@@ -6,7 +6,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { onRequest as v1 } from "../functions/api/v1/[[path]].js";
 import { onRequest as openapi } from "../functions/api/openapi.json.js";
 import { onRequest as apiIndex } from "../functions/api/index.js";
-import { rateLimit, _rateLimitState, _resetDataCache, LIMITS } from "../functions/_lib/api.js";
+import { rateLimit, _rateLimitState, _resetDataCache, LIMITS, resolveStatusFilter, filterTools } from "../functions/_lib/api.js";
 import { makeAssets, freshIp, TOOLS, DISCLOSURE } from "./fixtures/public-api.mjs";
 
 const B = "https://tradingaihub.com";
@@ -98,6 +98,34 @@ test("/tools: legacy status values are aliases of the public statuses", async ()
   const bad = await call("/api/v1/tools?status=bogus");
   assert.equal(bad.res.status, 400);
   assert.equal(bad.body.error.parameter, "status");
+});
+
+test("/tools: legacy status=high_risk filters by risk_tier=high, not by status", async () => {
+  const parsed = resolveStatusFilter("high_risk");
+  assert.deepEqual(parsed, { risk_tier: "high" });
+  const rows = [
+    { slug: "high-a", status: "not_verified", risk_tier: "high" },
+    { slug: "quiet-b", status: "not_verified", risk_tier: "standard" },
+    { slug: "ok-c", status: "verified", risk_tier: "standard" },
+  ];
+  const f = {};
+  if (parsed.v !== undefined) f.status = parsed.v;
+  if (parsed.risk_tier) f.risk_tier = parsed.risk_tier;
+  assert.deepEqual(filterTools(rows, f).map((t) => t.slug), ["high-a"]);
+  assert.deepEqual(resolveStatusFilter("HIGH_RISK"), { risk_tier: "high" });
+  const nv = resolveStatusFilter("not_verified");
+  const nf = {};
+  if (nv.v !== undefined) nf.status = nv.v;
+  if (nv.risk_tier) nf.risk_tier = nv.risk_tier;
+  assert.deepEqual(filterTools(rows, nf).map((t) => t.slug), ["high-a", "quiet-b"]);
+
+  const r = await call("/api/v1/tools?status=high_risk");
+  assert.equal(r.res.status, 200);
+  // Default fixtures have no risk_tier=high tools, so the result is empty (not 400).
+  assert.equal(r.body.total, 0);
+  assert.deepEqual(r.body.tools, []);
+  const all = await call("/api/v1/tools");
+  for (const t of all.body.tools) assert.notEqual(t.status, "high_risk");
 });
 
 test("/tools/{slug} and JSON 404s", async () => {
