@@ -618,7 +618,7 @@
   "openaccountants-mcp": "OpenAccountants 的官方托管 MCP 与开放税务技能库，OpenAccountants 是 Glimpse Ltd（马耳他）的商业名称：覆盖 190 多个司法管辖区的 2,000 余项技能，税率与方法均引用官方来源，并注明是否经持证会计师审阅。通过 Streamable HTTP 连接 https://www.openaccountants.com/api/mcp。少量调用无需账户；之后需使用免费的 OpenAccountants 账户登录（个人及不超过五人的团队每月 100 次提问）。工具为只读的税务参考、增值税核验和计算器，但 get_quote（套餐信息）和 share_with_openaccountants（可选反馈）除外。不会连接券商或下单，也不是会计服务。公开仓库为 AGPL-3.0；Team 与定制方案按需报价。",
   "dilutionscan-mcp": "DilutionScan 的官方托管 MCP，由 Signal8 Inc.（怀俄明）运营，用于基于 SEC 申报文件的美国小盘股稀释只读研究：权证、可转债、shelf 与 ATM 额度、现金跑道、流通盘和反向拆股，每个数字均注明对应申报文件。通过 Streamable HTTP 连接 https://mcp.dilutionscan.com/mcp，使用 OAuth 2.1 或 Signal8 API 密钥。这些工具不会更改账户数据，也不会向券商下单。该服务器没有公开仓库；托管服务为专有软件。",
   "splitscanner-mcp": "SplitScanner 的官方托管 MCP，由 Signal8 Inc.（怀俄明）运营，用于美国反向拆股的只读研究：日程、阶段、比例、历史以及拆股后的走势，每行均注明对应的 SEC 申报或交易所公告。通过 Streamable HTTP 连接 https://mcp.splitscanner.com/mcp，使用 OAuth 2.1 或 Signal8 API 密钥。这些工具不会更改账户数据，也不会向券商下单。比例、日期和历史在网站上免费；MCP 需要 SplitScanner 套餐或 Signal8 Pro。该服务器没有公开仓库；托管服务为专有软件。",
-  "finhot-mcp": "FinHot 的官方托管 MCP，提供中英双语的中国及全球金融市场情报：精选更新、归类后的热点事件，以及带来源链接的日报、周报和月报。通过 Streamable HTTP 在 https://finhot.wangdada8208.xyz/api/mcp 匿名只读访问，无需账户或 API 密钥。共七个工具；内容部分由模型根据公开申报和电讯整理，不构成投资建议。公开仓库仅包含连接文档和 server.json，不含服务器实现（MIT）。条款中未载明法律实体、地址或管辖地；由提交该条目的维护者运营该服务。"
+  "finhot-mcp": "FinHot 的官方托管 MCP，提供中英双语的中国及全球金融市场情报：精选更新、归类后的热点事件，以及带来源链接的日报、周报和月报。通过 Streamable HTTP 在 https://finhot.wangdada8208.xyz/api/mcp 匿名只读访问，无需账户或 API 密钥。共七个工具；内容部分由模型根据公开申报和电讯整理，不构成投资建议。公开仓库仅包含连接文档和 server.json，不含服务器实现（MIT）。条款中未载明法律实体、地址或管辖地；该服务由其维护者运营。"
  },
  "faq": {
   "title": "常见问题",

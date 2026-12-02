@@ -2961,7 +2961,7 @@
     "name": "FinHot MCP",
     "type": "mcp",
     "category": "market-data",
-    "description": "Official hosted MCP from FinHot for bilingual (English and Chinese) China and global financial market intelligence: curated updates, clustered trending stories, and daily, weekly and monthly briefs with source links. Anonymous read-only access over Streamable HTTP at https://finhot.wangdada8208.xyz/api/mcp, with no account or API key. Seven tools; content is partly model-assisted from public filings and wires and is not investment advice. The public repository holds connection docs and server.json, not the server implementation (MIT). No legal entity, address or jurisdiction is stated in the terms; the submitting maintainer operates the service.",
+    "description": "Official hosted MCP from FinHot for bilingual (English and Chinese) China and global financial market intelligence: curated updates, clustered trending stories, and daily, weekly and monthly briefs with source links. Anonymous read-only access over Streamable HTTP at https://finhot.wangdada8208.xyz/api/mcp, with no account or API key. Seven tools; content is partly model-assisted from public filings and wires and is not investment advice. The public repository holds connection docs and server.json, not the server implementation (MIT). No legal entity, address or jurisdiction is stated in the terms; the service is run by its maintainer.",
     "repo": "https://github.com/wangdada8208/finhot-mcp",
     "homepage": "https://finhot.wangdada8208.xyz/en",
     "docs": "https://finhot.wangdada8208.xyz/en/agent",
