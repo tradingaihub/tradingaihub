@@ -6228,5 +6228,197 @@
         }
       ]
     }
+  },
+  {
+    "id": "openaccountants-mcp",
+    "name": "OpenAccountants",
+    "type": "mcp",
+    "category": "accounting",
+    "description": "Official hosted MCP and open tax-skill library from OpenAccountants, a trading name of Glimpse Ltd (Malta): 2,000+ skills for 190+ jurisdictions, with rates and methods cited to official sources and a note on whether a licensed accountant reviewed them. Connect at https://www.openaccountants.com/api/mcp over Streamable HTTP. A few calls work without an account; after that, sign in with a free OpenAccountants account (100 questions a month for individuals and teams of five or fewer). The tools are read-only tax reference, VAT checks and calculators, except get_quote (plan information) and share_with_openaccountants (optional feedback). It does not connect to a broker or place orders, and it is not an accounting service. The public repository is AGPL-3.0; Team and custom builds are priced on request.",
+    "repo": "https://github.com/openaccountants/openaccountants",
+    "homepage": "https://www.openaccountants.com/",
+    "docs": "https://www.openaccountants.com/connect",
+    "source_url": "https://www.openaccountants.com/pricing",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "100 questions a month for individuals and teams of 5 or fewer; a few MCP calls work without an account, then a free sign-in is required",
+      "paid_from": "Team and custom builds, priced on request",
+      "details": "Free: 100 questions a month for individuals and teams of five or fewer, including every skill and calculator, in ChatGPT, Claude, Gemini and Cursor. A few MCP calls work without an account; after that, sign in with a free OpenAccountants account. Team and custom builds have no monthly cap and are priced after a scope discussion. OpenAccountants does not provide accounting services.",
+      "source": "https://www.openaccountants.com/pricing",
+      "checked": "2026-12-02"
+    },
+    "remote_mcp_url": "https://www.openaccountants.com/api/mcp",
+    "license": "AGPL-3.0",
+    "verification": {
+      "checked_at": "2026-12-02",
+      "status": "verified",
+      "github": {
+        "reachable": true,
+        "final_url": "https://github.com/openaccountants/openaccountants",
+        "stars": 527,
+        "archived": false,
+        "license": "AGPL-3.0",
+        "last_commit": "2026-12-02T15:32:51Z"
+      },
+      "checks": [
+        {
+          "check": "repo reachable",
+          "ok": true
+        },
+        {
+          "check": "package published",
+          "ok": false
+        },
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        },
+        {
+          "check": "remote MCP endpoint responds",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "dilutionscan-mcp",
+    "name": "DilutionScan MCP",
+    "type": "mcp",
+    "category": "research-filings",
+    "description": "Official hosted MCP from DilutionScan, operated by Signal8 Inc. (Wyoming), for read-only small-cap US dilution research from SEC filings: warrants, convertibles, shelf and ATM capacity, cash runway, float and reverse splits, each figure cited to its filing. Connect at https://mcp.dilutionscan.com/mcp over Streamable HTTP with OAuth 2.1 or a Signal8 API key. The tools do not change account data or place broker orders. There is no public repository for this server; the hosted service is proprietary.",
+    "repo": null,
+    "homepage": "https://dilutionscan.com/",
+    "docs": "https://dilutionscan.com/ai-agents",
+    "source_url": "https://dilutionscan.com/pricing",
+    "official": true,
+    "pricing": {
+      "model": "paid",
+      "free_tier": "Free trial: 10 different tickers a day through the API and MCP; some Academy/glossary tools need only a signed-in account",
+      "paid_from": "$14.99/mo",
+      "details": "The DilutionScan plan is $14.99/month, billed monthly, and includes the MCP. Signal8 Pro is $29.50/month or $294/year and includes DilutionScan; upgrading from DilutionScan takes $14.99 off the monthly Pro price ($14.51/month). Through the API and MCP, dilution data is limited to 25 different tickers a day (10 during a free trial). A ticker already read that day does not count again.",
+      "source": "https://dilutionscan.com/pricing",
+      "checked": "2026-12-02"
+    },
+    "remote_mcp_url": "https://mcp.dilutionscan.com/mcp",
+    "license": "Proprietary / ToS",
+    "verification": {
+      "checked_at": "2026-12-02",
+      "status": "verified",
+      "checks": [
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        },
+        {
+          "check": "remote MCP endpoint responds",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "splitscanner-mcp",
+    "name": "SplitScanner MCP",
+    "type": "mcp",
+    "category": "research-filings",
+    "description": "Official hosted MCP from SplitScanner, operated by Signal8 Inc. (Wyoming), for read-only US reverse-stock-split research: calendar, stage, ratio, history and post-split moves, each row cited to its SEC filing or exchange notice. Connect at https://mcp.splitscanner.com/mcp over Streamable HTTP with OAuth 2.1 or a Signal8 API key. The tools do not change account data or place broker orders. Ratios, dates and history are free on the website; the MCP requires a SplitScanner plan or Signal8 Pro. There is no public repository for this server; the hosted service is proprietary.",
+    "repo": null,
+    "homepage": "https://splitscanner.com/",
+    "docs": "https://splitscanner.com/ai-agents",
+    "source_url": "https://splitscanner.com/pricing",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "Website access to ratios, dates and history, no account or card; the MCP is not included in the free website tier",
+      "paid_from": "$9.99/mo",
+      "details": "Ratios, effective dates and split history are free on the website, with no account or card. The MCP requires the SplitScanner plan at $9.99/month, billed monthly, or Signal8 Pro at $29.50/month or $294/year. Upgrading from SplitScanner to Pro takes $9.99 off the monthly Pro price ($19.51/month).",
+      "source": "https://splitscanner.com/pricing",
+      "checked": "2026-12-02"
+    },
+    "remote_mcp_url": "https://mcp.splitscanner.com/mcp",
+    "license": "Proprietary / ToS",
+    "verification": {
+      "checked_at": "2026-12-02",
+      "status": "verified",
+      "checks": [
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        },
+        {
+          "check": "remote MCP endpoint responds",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "finhot-mcp",
+    "name": "FinHot MCP",
+    "type": "mcp",
+    "category": "market-data",
+    "description": "Official hosted MCP from FinHot for bilingual (English and Chinese) China and global financial market intelligence: curated updates, clustered trending stories, and daily, weekly and monthly briefs with source links. Anonymous read-only access over Streamable HTTP at https://finhot.wangdada8208.xyz/api/mcp, with no account or API key. Seven tools; content is partly model-assisted from public filings and wires and is not investment advice. The public repository holds connection docs and server.json, not the server implementation (MIT). No legal entity, address or jurisdiction is stated in the terms; the service is run by its maintainer.",
+    "repo": "https://github.com/wangdada8208/finhot-mcp",
+    "homepage": "https://finhot.wangdada8208.xyz/en",
+    "docs": "https://finhot.wangdada8208.xyz/en/agent",
+    "source_url": "https://finhot.wangdada8208.xyz/en/agent",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Free; anonymous read-only access, no account or API key",
+      "paid_from": null,
+      "details": "Free. The remote MCP, REST API v1, llms.txt and RSS feeds are anonymous and read-only; no account or key is needed. Content is bilingual (English and Chinese), aggregated from public filings and wires, and is not investment advice.",
+      "source": "https://finhot.wangdada8208.xyz/en/agent",
+      "checked": "2026-12-02"
+    },
+    "remote_mcp_url": "https://finhot.wangdada8208.xyz/api/mcp",
+    "license": "MIT",
+    "verification": {
+      "checked_at": "2026-12-02",
+      "status": "verified",
+      "github": {
+        "reachable": true,
+        "final_url": "https://github.com/wangdada8208/finhot-mcp",
+        "stars": 0,
+        "archived": false,
+        "license": "MIT",
+        "last_commit": "2026-12-01T23:10:52Z"
+      },
+      "checks": [
+        {
+          "check": "repo reachable",
+          "ok": true
+        },
+        {
+          "check": "package published",
+          "ok": false
+        },
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        },
+        {
+          "check": "remote MCP endpoint responds",
+          "ok": true
+        }
+      ]
+    }
   }
 ]
