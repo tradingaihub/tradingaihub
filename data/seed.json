@@ -2977,5 +2977,27 @@
     },
     "remote_mcp_url": "https://finhot.wangdada8208.xyz/api/mcp",
     "remote_mcp_url_note": "The GitHub repo holds connection docs and server.json only; the server is hosted and needs no authentication."
+  },
+  {
+    "id": "commodity-radar-mcp",
+    "name": "Commodity Radar MCP",
+    "type": "mcp",
+    "category": "macro",
+    "description": "Official hosted MCP from Commodity Radar, a product of Cambrium Online GmbH (Germany). With a Premium account and a personal agent token (or OAuth), an assistant can manage the subscriber's price alerts and comparison-line settings, read triggered events, update a trade journal, and retrieve a valuation overview that compares price with the site's comparison lines, in percent. The catalogue covers commodities, cryptocurrencies, FX pairs and selected ratios. This is not a live quote feed and not a bulk market-data API: history and current values are returned only for sources whose licence allows redistribution (for example FRED, the World Bank, ECB, USDA, USGS and EIA); other prices may be withheld or limited to a few daily values. Agent access is included in Premium (€19.99/month or €191.90/year, including VAT) and is labelled beta on the vendor site. Connect at https://www.commodity-radar.com/api/agent/mcp over Streamable HTTP. It does not connect to a broker or place orders, and it is not investment advice.",
+    "repo": null,
+    "homepage": "https://www.commodity-radar.com/en",
+    "docs": "https://www.commodity-radar.com/en/developers/agents",
+    "source_url": "https://www.commodity-radar.com/en/pricing",
+    "official": true,
+    "pricing": {
+      "model": "paid",
+      "free_tier": "A 5-day Premium trial is advertised; the free site plan does not include MCP access",
+      "paid_from": "€19.99/mo",
+      "details": "Premium is €19.99 per month or €191.90 per year (20% off), including VAT, billed through Stripe, cancel anytime. AI agent access (beta) is included in Premium: a personal token or the hosted MCP. A 5-day Premium trial is advertised. The free plan does not include the MCP.",
+      "source": "https://www.commodity-radar.com/en/pricing",
+      "checked": "2026-12-02"
+    },
+    "remote_mcp_url": "https://www.commodity-radar.com/api/agent/mcp",
+    "remote_mcp_url_note": "Hosted Streamable HTTP; a Premium personal agent token (Bearer) or OAuth 2.1."
   }
 ]
