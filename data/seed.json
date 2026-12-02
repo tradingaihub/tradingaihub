@@ -2999,5 +2999,173 @@
     },
     "remote_mcp_url": "https://www.commodity-radar.com/api/agent/mcp",
     "remote_mcp_url_note": "Hosted Streamable HTTP; a Premium personal agent token (Bearer) or OAuth 2.1."
+  },
+  {
+    "id": "tastytrade-mcp",
+    "name": "tastytrade MCP",
+    "type": "mcp",
+    "category": "trading-brokers",
+    "description": "Official self-hosted MCP server from tastytrade, Inc. for the tastytrade open API: quotes, instruments, option chains, balances, positions, transactions, watchlists and order entry for equities, options, futures, futures options and cryptocurrency. Install from https://github.com/tastytrade/tastytrade-mcp (clone and build; Node.js 22 or newer). Authentication uses an OAuth client and refresh token created in the tastytrade API settings; credentials are supplied only as environment variables. With no environment configured, the server uses the production API, so every account those credentials can reach is a real brokerage account and submitted orders move real money immediately. The vendor documents a sandbox environment (`TASTYTRADE_ENV=sandbox`) that does not serve market data, and a read-only mode (`TASTYTRADE_READ_ONLY=1`) that withholds write and destructive tools. The five order-submitting tools will not act without a single-use dry-run confirmation token that expires in 60 seconds and is bound to the dry-run arguments. This is not financial advice. The server software is MIT-licensed; tastytrade's API documentation bundle in the repository is licensed separately. A community MCP for tastytrade is already listed separately.",
+    "repo": "https://github.com/tastytrade/tastytrade-mcp",
+    "homepage": "https://developer.tastytrade.com/",
+    "docs": "https://developer.tastytrade.com/",
+    "source_url": "https://developer.tastytrade.com/",
+    "official": true,
+    "pricing": {
+      "model": "account required",
+      "free_tier": "The MCP server software is open source. A tastytrade account and OAuth credentials are required to use it. A sandbox environment is documented; it does not serve market data.",
+      "paid_from": "tastytrade brokerage account (commissions and account terms are on the vendor's site)",
+      "details": "The server is self-hosted from the official repository (clone and build; nothing is published to npm). Authentication is environment-only (OAuth client id, secret and refresh token). With no environment set, the server uses the production API, so every reachable account is a real brokerage account and submitted orders move real money. The vendor documents `TASTYTRADE_ENV=sandbox` for a no-real-money environment and `TASTYTRADE_READ_ONLY=1` to withhold write and destructive tools. Order-submitting tools require a single-use dry-run confirmation token.",
+      "source": "https://developer.tastytrade.com/",
+      "checked": "2026-12-02"
+    },
+    "remote_mcp_url": null
+  },
+  {
+    "id": "kiwoom-mcp",
+    "name": "Kiwoom OpenAPI MCP",
+    "type": "mcp",
+    "category": "trading-brokers",
+    "description": "Official SDK, CLI and MCP from Kiwoom Securities for the Kiwoom OpenAPI: 337 Korean and US stock APIs, usable from Python, a command-line tool and an AI assistant. The MCP servers run locally and call the same official CLI (`kiwoomcli`, published on PyPI as `kwcli`) that a person would use in a terminal, with the same authentication and safety checks. `kiwoom-spec-mcp` searches the API specifications and returns runnable examples and does not need an app key. `kiwoom-exec-mcp` runs quotes and account queries and needs an app key stored in the operating system keychain. Order tools are off by default; if you enable them, a live order is sent only after a preview and an explicit confirmation. The SDK, samples and MCP servers in the official repository are Apache-2.0; the CLI is a separate PyPI package (kwcli) whose license is not stated, and the Kiwoom name and logo are not licensed. It is documented for macOS, Linux and Windows, without requiring Kiwoom's desktop trading terminal. This is not financial advice. A Kiwoom account and OpenAPI access are required to run live queries or orders.",
+    "repo": "https://github.com/Kiwoom-Securities/Kiwoom-REST-API",
+    "homepage": "https://openapi.kiwoom.com/main/home",
+    "docs": "https://openapi.kiwoom.com",
+    "source_url": "https://github.com/Kiwoom-Securities/Kiwoom-REST-API",
+    "official": true,
+    "pricing": {
+      "model": "account required",
+      "free_tier": "The SDK, samples and MCP servers in the official repository are Apache-2.0; the CLI is a separate PyPI package with no license stated. A Kiwoom OpenAPI app key is required for the execution server (`kiwoom-exec-mcp`). The spec server (`kiwoom-spec-mcp`) does not need an app key.",
+      "paid_from": "Kiwoom Securities account and OpenAPI access (account terms are on the vendor's site)",
+      "details": "The official repository ships two local MCP servers that call the official CLI (`kiwoomcli` / PyPI `kwcli`): a no-key spec server that searches 337 API specifications and returns example commands, and an execution server that runs quotes and account queries. Order tools are not registered unless you turn them on, and even then they require a preview and `confirm=true` before a live order is sent. App keys are stored in the operating system keychain, not in a config file or in tool arguments. macOS, Linux and Windows are documented; the Hero/eFriend desktop terminal is not required.",
+      "source": "https://github.com/Kiwoom-Securities/Kiwoom-REST-API",
+      "checked": "2026-12-02"
+    },
+    "remote_mcp_url": null
+  },
+  {
+    "id": "luxalgo-mcp",
+    "name": "LuxAlgo MCP",
+    "type": "mcp",
+    "category": "market-data",
+    "description": "Official hosted MCP from LuxAlgo for Vela, the vendor's charting platform. Ask for a market and a timeframe and a live Vela chart can open in the conversation, then change when you ask (symbol, timeframe, built-in indicators, levels and zoom). Opening a chart is documented as needing no account and no API key. Crypto candles come from Hyperliquid and Binance, including Hyperliquid's 24/7 stock perpetuals. With a LuxAlgo sign-in, the assistant can work inside the user's own Vela workspace, including the indicator library (800+ indicators and concepts, with write-ups and published Pine Script source where available), prop-firm challenge simulations, session statistics and the trade journal. The vendor states that the connection does not place trades or move money. Connect at https://mcp.luxalgo.com/mcp over Streamable HTTP. The server software is MIT-licensed (`@luxalgo/mcp` on npm). A free Vela plan is advertised with no credit card required; paid plans are listed on the vendor's pricing page. This is not financial advice, and simulations are not predictions.",
+    "repo": "https://github.com/LuxAlgo/luxalgo-mcp-server",
+    "homepage": "https://mcp.luxalgo.com",
+    "docs": "https://mcp.luxalgo.com",
+    "source_url": "https://www.luxalgo.com/pricing/",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "A Free Vela plan is advertised with no credit card required. Opening a live chart in the MCP is documented as needing no account and no API key. Signing in with a LuxAlgo account lets the assistant work in the user's own Vela workspace.",
+      "paid_from": "paid Vela plans (Essential, Premium, Ultimate, Ultra) as listed on the vendor pricing page",
+      "details": "The vendor advertises a free plan and paid charting plans billed monthly or annually, with a 30-day money-back guarantee on paid plans and cancellation from the account. Checkout is described as Stripe and PayPal. List prices change (a sale was running when checked) — confirm on the vendor's pricing page. The MCP is documented as never placing trades or moving money. Live CME futures data and some automation features are described as paid-plan additions.",
+      "source": "https://www.luxalgo.com/pricing/",
+      "checked": "2026-12-02"
+    },
+    "remote_mcp_url": "https://mcp.luxalgo.com/mcp"
+  },
+  {
+    "id": "dayzero-mcp",
+    "name": "DayZero Accounting MCP",
+    "type": "mcp",
+    "category": "accounting",
+    "description": "Official hosted MCP from DayZero for the DayZero accounting platform: books, bank reconciliation, invoices, bills, inventory, close and reports, through an AI assistant. Connect at https://mcp.ondayzero.com/mcp over Streamable HTTP. Authentication is OAuth 2.1; a DayZero account is required. The public integration and documentation repository is MIT-licensed; it is not the source of the hosted accounting engine. Self-Directed is listed at $100 per month after a 30-day free trial (a card is required at checkout; cancel before the trial ends to pay nothing), and the vendor says the MCP server is included on that plan. A free five-day pilot, with no card, is also advertised, after which Fully Managed starts from $300 per month. This is not an accounting licence or financial advice. Confirm current prices and terms on the vendor's site.",
+    "repo": "https://github.com/dayzero-eng/dayzero-mcp",
+    "homepage": "https://www.ondayzero.com/",
+    "docs": "https://www.ondayzero.com/docs/guides/mcp",
+    "source_url": "https://www.ondayzero.com/pricing",
+    "official": true,
+    "pricing": {
+      "model": "paid (trial)",
+      "free_tier": "30-day Self-Directed trial (card required, cancel before the trial ends to pay nothing). A separate free five-day pilot with the vendor's team is advertised, with no card and no commitment.",
+      "paid_from": "$100/mo (Self-Directed, billed monthly, after the trial)",
+      "details": "Self-Directed is $100 per month after a 30-day free trial; the vendor says the trial includes add-ons and unlimited AI requests, and that the MCP server is included on Self-Directed. Fully Managed starts from $300 per month, with the price set on a free five-day pilot. Optional add-ons listed on the pricing page include QoE & Due Diligence ($150/mo), AP Automation ($50/mo) and AI Pro ($50/mo). Annual billing is offered as two months free. Confirm current prices on the vendor's page.",
+      "source": "https://www.ondayzero.com/pricing",
+      "checked": "2026-12-02"
+    },
+    "remote_mcp_url": "https://mcp.ondayzero.com/mcp"
+  },
+  {
+    "id": "mobile-accounting-mcp",
+    "name": "Mobile Accounting MCP",
+    "type": "mcp",
+    "category": "accounting",
+    "description": "Official hosted MCP from Mobile Accounting, a small-business bookkeeping app: invoices, bills, receipts, payroll and reports, from the assistant you already use. Connect at https://mcp.mobileaccounting.com and sign in with a Mobile Accounting account. The vendor says you can ask the assistant to record a bill, invoice a customer or explain a month, including from a photo of a receipt, and that nothing is posted to the books until it is checked. MCP access is described as included on every edition. Pricing is listed from US$9 per month for each set of books, with 80% off the first three months (US$1.80 a month, then US$9 a month) as of 2026-12-02; confirm current prices on the vendor's page. There is no public server repository. This is not an accounting licence or financial advice.",
+    "repo": null,
+    "homepage": "https://mobileaccounting.com/",
+    "docs": "https://mobileaccounting.com/en-US/ai-assistants/",
+    "source_url": "https://mobileaccounting.com/en-US/pricing",
+    "official": true,
+    "pricing": {
+      "model": "paid (promo)",
+      "free_tier": "none listed as a lasting free plan. A first-three-months promotion is advertised.",
+      "paid_from": "US$9/mo per set of books (US$1.80/mo for the first 3 months at the advertised 80% off)",
+      "details": "From US$9 a month for each set of books, with 80% off the first 3 months (US$1.80 a month, then US$9 a month), as published on the pricing page on 2026-12-02. The vendor says MCP access for ChatGPT, Claude, Gemini, Grok and other MCP clients is included on every edition. Chatting with the in-app Mia assistant is pay-as-you-go from prepaid credits with top-ups from US$25; document scanning is described as included and not using those credits. Practice discounts and e-signature bundles are listed on the same page. Confirm current prices on the vendor's page.",
+      "source": "https://mobileaccounting.com/en-US/pricing",
+      "checked": "2026-12-02"
+    },
+    "remote_mcp_url": "https://mcp.mobileaccounting.com"
+  },
+  {
+    "id": "ine-mcp",
+    "name": "INE MCP",
+    "type": "mcp",
+    "category": "macro",
+    "description": "Official MCP server from Spain's Instituto Nacional de Estadística (INE / Statistics Spain) for the institute's public JSON API. An assistant can look up official statistical operations and tables and return figures with a link to the official INE table and the filters applied. Coverage is Spain and its territorial breakdowns. Tool descriptions are in English; data labels are in Spanish, as INE publishes them. The catalogue is documented as 166 operations (110 with tables available when checked). All tools are read-only and the data is public, with no authentication. A hosted endpoint is documented as coming later; today the server runs locally over stdio or Streamable HTTP from https://github.com/es-ine/mcp (EUPL-1.2, Python 3.11+). This is official statistical data, not financial advice.",
+    "repo": "https://github.com/es-ine/mcp",
+    "homepage": "https://www.ine.es/en/",
+    "docs": "https://github.com/es-ine/mcp",
+    "source_url": "https://github.com/es-ine/mcp",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "The data and the local MCP server are free. No account is required. A hosted public endpoint is documented as not yet published.",
+      "paid_from": null,
+      "details": "Official public statistics. Run locally today (`uv` and the official repository). No authentication.",
+      "source": "https://github.com/es-ine/mcp",
+      "checked": "2026-12-02"
+    },
+    "remote_mcp_url": null
+  },
+  {
+    "id": "seiche-mcp",
+    "name": "Seiche MCP",
+    "type": "mcp",
+    "category": "macro",
+    "description": "Official hosted MCP from Seiche, a LiquiLens public-data research terminal for US dollar funding and money-market context. Connect at https://api.seiche.info/mcp with no sign-in. Eight public research tools are documented as unauthenticated: source-rights status, money-market context, a market workbench, world-markets context, Gift City context, gold inventory and carry, a research network, and data health. The product covers dollar funding, a global money-market atlas, public FX reference series, dollar indexes and related Treasury, credit, volatility and commodity evidence, with source publication lags and rights states left explicit. The vendor states that a reading is served only while every input is a qualified public source, and that a withheld reading is not replaced with a calm, zero or last-known value. Legacy forecast, backtest and derived-narrative tools are documented as unavailable over MCP for every caller pending source-rights qualification, except Funding Pop, served as research with its published skill record. The software is AGPL-3.0-or-later. Status updates describe source freshness and permissions; they are not live market quotes. This is not financial advice.",
+    "repo": "https://github.com/beepboop2025/seiche",
+    "homepage": "https://seiche.info",
+    "docs": "https://seiche.info",
+    "source_url": "https://seiche.info",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "The site and eight public MCP research tools are documented as free and unauthenticated, using public data only.",
+      "paid_from": "none listed for the public MCP tools",
+      "details": "Free open-source software (AGPL-3.0-or-later). The vendor states that readings appear only when every input is a qualified public source, and that withheld readings are not filled with zeros or last-known values. Legacy forecast, backtest and derived-narrative tools are documented as unavailable over MCP pending source-rights qualification, except Funding Pop, served as research with its published skill record.",
+      "source": "https://seiche.info",
+      "checked": "2026-12-02"
+    },
+    "remote_mcp_url": "https://api.seiche.info/mcp"
+  },
+  {
+    "id": "bytx-skills",
+    "name": "bytx-skills",
+    "type": "mcp",
+    "category": "crypto",
+    "description": "Official MCP server, CLI and Claude skills from BYTtrade for crypto perpetual-futures research and trading on the bytx exchange library. The workflow is documented as eight steps, from scanning perps, funding and open interest through entry, exit, a session replay, position sizing and a limits check, then sending an order. Paper trading is the default and is described as using the exchange's live order book with virtual money, with no API keys and no signup. The open-source server runs locally (for example `uvx` with `bytx-trader-mcp`, or `pip install bytx-trader`). `execute` returns a ticket and a one-time token; a live or paper send requires `confirm` and a plain yes, and the risk check runs again. The vendor documents that real orders are not sent by this package and go through the hosted BYTtrade MCP, still only after confirmation. The software is MIT-licensed. Cryptocurrency trading, especially with leverage, carries a high risk of loss. This is not financial advice.",
+    "repo": "https://github.com/byttrade/bytx-skills",
+    "homepage": "https://byttrade.com",
+    "docs": null,
+    "source_url": "https://github.com/byttrade/bytx-skills",
+    "official": true,
+    "pricing": {
+      "model": "free (exchange account for live trading)",
+      "free_tier": "The MCP server, CLI and Claude skills are open source. Paper trading is documented as the default and as using the exchange's live order book with virtual money, with no keys and no signup.",
+      "paid_from": "none for the software; a funded exchange account is required only for live trading, which the vendor documents as going through the hosted BYTtrade MCP after explicit confirmation",
+      "details": "Install locally with `uvx` (`bytx-trader-mcp`) or `pip install bytx-trader`. Paper is the default. The vendor documents three gates before any order: a risk check on that exact ticket, a one-time confirm token plus a plain yes, and the client's own approval prompt. `execute` returns a ticket; `confirm` is required to send.",
+      "source": "https://github.com/byttrade/bytx-skills",
+      "checked": "2026-12-02"
+    },
+    "remote_mcp_url": null
   }
 ]
