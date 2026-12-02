@@ -151,14 +151,23 @@ class SecurityBadgeDist(unittest.TestCase):
         # Only the three public statuses are shown. "Under review" is a calm muted chip with no "!".
         status_src = (ROOT / "src" / "components" / "Status.astro").read_text()
         self.assertIn("const tone = s.tone;", status_src)
-        under_review = [t["id"] for t in _load(TOOLS) if (t.get("verification") or {}).get("status") == "under_review"]
-        self.assertEqual(len(under_review), 3)
+        listings = _load(TOOLS)
+
+        def public_status(t):
+            if t.get("risk_tier") == "high" or t.get("category") == "high-risk-crypto":
+                return "not_verified"
+            return (t.get("verification") or {}).get("status")
+
+        under_review = [t["id"] for t in listings if public_status(t) == "under_review"]
+        verified = [t["id"] for t in listings if public_status(t) == "verified"]
+        self.assertTrue(under_review, "tools.json has no Under review listings")
+        self.assertTrue(verified, "tools.json has no Verified listings")
         for tid in under_review:
             html = (self.dist / "tools" / tid / "index.html").read_text()
             self.assertRegex(html, r'class="badge muted"[^>]*>Under review')
             self.assertNotRegex(html, r">!\s*Under review")
             self.assertNotIn("Link check pending", html)
-        for tid in ("firefly-iii-api", "openbb", "mercury-mcp"):
+        for tid in verified:
             html = (self.dist / "tools" / tid / "index.html").read_text()
             self.assertIn("✓ Verified", html, f"{tid} missing Verified chip")
 

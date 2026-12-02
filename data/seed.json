@@ -951,7 +951,6 @@
     },
     "remote_mcp_url": null,
     "install_from_source": true,
-    "install_note": "Package currently unmaintained on npm; install from source",
     "capabilities": [
       "moves_funds"
     ]
@@ -1298,12 +1297,7 @@
       "source": null,
       "checked": "2026-10-29"
     },
-    "remote_mcp_url": null,
-    "manual_check": {
-      "method": "manual",
-      "date": "2026-11-11",
-      "note": "GitHub 200, a legitimate redirect to openbq-org, same repo id 323048702"
-    }
+    "remote_mcp_url": null
   },
   {
     "id": "equibles",
@@ -1779,7 +1773,6 @@
       "checked": "2026-10-29"
     },
     "remote_mcp_url": "https://mcp.paypal.com/mcp",
-    "remote_mcp_url_note": "PayPal's docs list https://mcp.paypal.com/http, which returns 404 (checked 2026-10-29); /mcp is the live endpoint (401 with valid OAuth metadata). /sse also works.",
     "capabilities": [
       "moves_funds"
     ]
@@ -2724,8 +2717,7 @@
       "source": "https://data.stalkchain.com/llms.txt",
       "checked": "2026-11-25"
     },
-    "remote_mcp_url": "https://data.stalkchain.com/mcp/directory",
-    "remote_mcp_url_note": "Scoped connector for partner directories (research data plus email-alert settings), as requested by StalkChain; the MCP Registry record com.stalkchain/data points to the general /mcp surface."
+    "remote_mcp_url": "https://data.stalkchain.com/mcp/directory"
   },
   {
     "id": "ptdata-mcp",
@@ -2788,8 +2780,7 @@
       "source": "https://alphai.io/pricing",
       "checked": "2026-11-25"
     },
-    "remote_mcp_url": "https://mcp.alphai.io/mcp",
-    "remote_mcp_url_note": "The GitHub repo holds docs and server.json only; the server is hosted and needs an OAuth sign-in or a free API key."
+    "remote_mcp_url": "https://mcp.alphai.io/mcp"
   },
   {
     "id": "hpsilab-mcp",
@@ -2835,8 +2826,7 @@
       "source": "https://valuedge.app/pricing",
       "checked": "2026-11-25"
     },
-    "remote_mcp_url": "https://valuedge.app/mcp",
-    "remote_mcp_url_note": "The GitHub repo holds connection docs only; the server is hosted and uses ValuEdge OAuth for metered and account tools."
+    "remote_mcp_url": "https://valuedge.app/mcp"
   },
   {
     "id": "vesper-mcp",
