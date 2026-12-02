@@ -19,15 +19,15 @@ As of the 2 November 2026 check, **61 of our 104 listings were official** (publi
 
 As of the 2 November 2026 verification run, a listing counted as "passing" if its repo was reachable, its links worked, and (for repos) it had a commit in the last 180 days. Here's how the two groups did:
 
-| | Listings | Passing | Stale (no commit > 1 yr) | Aging (180–365 days) | Archived | Needs review |
-|---|---|---|---|---|---|---|
-| Official | 61 | **54 (89%)** | 2 | 0 | 2 | 3 |
-| Community | 43 | **27 (63%)** | 11 | 4 | 1 | 0 |
+| | Listings | Passing | Not currently verified | Under review |
+|---|---|---|---|---|
+| Official | 61 | **54 (89%)** | 4 | 3 |
+| Community | 43 | **27 (63%)** | 16 | 0 |
 
 Two takeaways:
 
-1. **Community servers mostly fail by going quiet.** 15 of the 16 that didn't pass are stale or aging. Nothing broke loudly. The maintainer simply moved on.
-2. **"Official" is not a guarantee.** Seven official listings didn't pass. Two are archived by their own vendors (Base MCP, Ramp MCP), two are stale, and three need review. One has a repo that now redirects to a different GitHub owner, one has a hosted endpoint that returned 401 to an unauthenticated check, and one has homepage and docs that returned 403 to our checker.
+1. **Community servers mostly fail by going quiet.** 15 of the 16 that didn't pass are Not currently verified. Nothing broke loudly. The maintainer simply moved on.
+2. **"Official" is not a guarantee.** Seven official listings didn't pass. Two are Not currently verified because their repositories were archived by their own vendors (Base MCP, Ramp MCP), two are Not currently verified, and three are Under review. One has a repo that now redirects to a different GitHub owner, one has a hosted endpoint that returned 401 to an unauthenticated check, and one has homepage and docs that returned 403 to our checker.
 
 The split also varies a lot by category. Every listing in payments and banking is official (10 of 10). In quant and backtesting it's 3 of 11, in research and filings 3 of 10, and in personal finance 2 of 7. If you're building on budgeting or backtesting tools, you'll mostly be choosing between community projects, so maintenance signals matter more.
 
@@ -37,7 +37,7 @@ The split also varies a lot by category. Every listing in payments and banking i
 
 Look at the GitHub owner, not the project name. Official finance servers in the directory live under organisations such as `alpacahq`, `stripe`, `paypal`, `coinbase`, `square`, `krakenfx`, `webull-inc`, `XeroAPI` and `intuit`.
 
-The word "official" in a name proves nothing. The community Binance MCP lives under an account called `TermiX-official`. It isn't published by Binance, and it was stale on the last run (no commits for 564 days as of Nov 2, 2026).
+The word "official" in a name proves nothing. The community Binance MCP lives under an account called `TermiX-official`. It isn't published by Binance, and it was Not currently verified on the last run (no commits for 564 days as of Nov 2, 2026).
 
 ### 2. Hosted endpoints on the vendor's own domain
 
@@ -64,7 +64,7 @@ That doesn't mean the package is malicious. It means you can't tell from the reg
 
 GitHub silently redirects renamed or transferred repositories, so an old link keeps "working". That's convenient, but it also means a link can end up pointing at a different owner without anyone noticing.
 
-On the latest run, the stored link for one large, official research platform redirected to a different organisation. We flagged it as Needs review rather than verified. If `git remote -v` or your browser's URL bar shows a different owner from the one you expected, find out why before you install.
+On the latest run, the stored link for one large, official research platform redirected to a different organisation. We flagged it as Under review rather than Verified. If `git remote -v` or your browser's URL bar shows a different owner from the one you expected, find out why before you install.
 
 ### 5. "Not affiliated" disclaimers and naming
 

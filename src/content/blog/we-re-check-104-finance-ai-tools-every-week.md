@@ -18,16 +18,14 @@ The directory has **104 tools**: 73 MCP servers, 15 agent skills and 16 APIs, ac
 | Status | Count | Rule |
 |---|---|---|
 | ✅ Verified | 84 | last commit ≤ 180 days, links alive |
-| 🟡 Aging | 4 | 181–365 days since last commit |
-| 🔴 Stale | 13 | more than 365 days |
-| 📦 Archived | 3 | GitHub archived flag |
+| ⚠️ Not currently verified | 20 | no commit in more than 180 days, or the repository is archived by its owner |
 
 So 20 of 104 (19%) don't currently pass. That number is lower than you might expect, because the list is curated first and verified second. It still matters, though, because the failures aren't the obscure ones:
 
-- **Financial Datasets MCP** has 2.3k stars and an official badge, but no commit since June 2025 (510 days). Stale.
-- **MetaTrader 5 MCP** has 843 stars and has been quiet for 214 days. Aging.
-- **Base MCP** (Coinbase's Base, official, 351 stars) and **Ramp MCP** (official) are both archived.
-- **Crypto** is the roughest category: only 8 of 16 pass (5 stale, 2 aging, 1 archived). Macro is the opposite, at 8 of 8.
+- **Financial Datasets MCP** has 2.3k stars and an official badge, but no commit since June 2025 (510 days). Not currently verified.
+- **MetaTrader 5 MCP** has 843 stars and has been quiet for 214 days. Not currently verified.
+- **Base MCP** (Coinbase's Base, official, 351 stars) and **Ramp MCP** (official) are both Not currently verified (repositories archived by their owners).
+- **Crypto** is the roughest category: only 8 of 16 pass (8 Not currently verified). Macro is the opposite, at 8 of 8.
 
 Official vs community is the other split worth watching. Of the 61 tools published by the vendor, 57 pass (93%). Of the 43 community projects, 27 pass (63%). Community tools aren't worse. Plenty of the best ones are community-built, like Maverick MCP (714★), investor-agent (348★) and the unofficial TradingView MCP (5.2k★). They just go quiet more often, and you should know that before you depend on one.
 
@@ -37,21 +35,20 @@ The verifier is a single Python file (`scripts/verify.py`) run by a GitHub Actio
 
 ### 1. Is the repo still there, and is it archived?
 
-It calls the GitHub API, follows renames, and records `archived`, stars, license and the last commit date. An unreachable repo is flagged as `unreachable`. An archived one is `archived`, whatever its stars.
+It calls the GitHub API, follows renames, and records whether the repository is archived by its owner, plus stars, license and the last commit date. An unreachable repo is marked Under review. A repository archived by its owner is also Not currently verified, whatever its stars.
 
 ### 2. How long since the last commit?
 
 ```python
 days = age_days(g.get("last_commit")) if g else None
 links_ok = all(c["ok"] for c in v["checks"] if c["check"] != "package published")
-if not links_ok: status = "warning"
-elif days is None: status = "verified" if not g else "warning"
+if not links_ok: status = "under_review"
+elif days is None: status = "verified" if not g else "under_review"
 elif days <= 180: status = "verified"
-elif days <= 365: status = "aging"
-else: status = "stale"
+else: status = "not_verified"
 ```
 
-180 days is lenient on purpose. Some finance servers are thin, stable wrappers around a REST API that don't need monthly commits. "Aging" is a yellow flag, not a verdict. Whether 180 should be tighter, given how fast the MCP spec moves, is an open question.
+180 days is lenient on purpose. Some finance servers are thin, stable wrappers around a REST API that don't need monthly commits. Crossing that line is a prompt to look again, not a verdict. Whether 180 should be tighter, given how fast the MCP spec moves, is an open question.
 
 ### 3. Does the published package really belong to this repo?
 
@@ -93,11 +90,11 @@ This label is curated rather than computed. "Official" means the vendor publishe
 
 ## What we'd do differently
 
-- **Stars are a terrible proxy for maintenance.** The stale list includes Financial Datasets MCP (2.3k★), the aging list includes MetaTrader 5 MCP (843★), and Base MCP (351★) is archived.
+- **Stars are a terrible proxy for maintenance.** The Not currently verified list includes Financial Datasets MCP (2.3k★) and MetaTrader 5 MCP (843★), and Base MCP (351★) is Not currently verified because its repository was archived by its owner.
 - **Publish the rules, not just the badges.** The full table, with each tool's last commit and issues, is public at [/verification/](/verification/). The raw data is at [/tools.json](/tools.json), so you can disagree with a status and see exactly why it was assigned.
 - **Verification is a floor, not an endorsement.** A recent commit doesn't mean a server is safe to give your brokerage credentials to. Read the code, scope the API keys, and keep trading tools read-only or in paper mode until you trust them.
 
-If you maintain a finance MCP server or skill that's missing, or you think a status is wrong, we'd like to hear it in the comments. We're also curious where you'd set the staleness threshold.
+If you maintain a finance MCP server or skill that's missing, or you think a status is wrong, we'd like to hear it in the comments. We're also curious where you'd set the inactivity threshold.
 
 ---
 
