@@ -1,7 +1,8 @@
 """Every public security badge is for a clean, listed tool; no non-clean id is badged.
 
-Source results default to /workspace/security-scan/results-full-r6 (override with
-SECURITY_SCAN_RESULTS). After a build, the test also checks dist HTML when present.
+The source-results comparison runs only when SECURITY_SCAN_RESULTS points at the
+scanner's per-tool results directory; otherwise it is skipped. After a build, the
+test also checks dist HTML when present.
 
 Run: python3 -m unittest tests.test_security_badge
 """
@@ -16,7 +17,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "data" / "security-scan.json"
 TOOLS = ROOT / "data" / "tools.json"
-DEFAULT_RESULTS = Path(os.environ.get("SECURITY_SCAN_RESULTS", "/workspace/security-scan/results-full-r6"))
+_RESULTS_ENV = os.environ.get("SECURITY_SCAN_RESULTS", "").strip()
+DEFAULT_RESULTS = Path(_RESULTS_ENV) if _RESULTS_ENV else None
 LANGS = ["en", "he", "es", "pt", "de", "fr", "ja", "ko", "zh", "hi", "tr", "ar", "ru"]
 BADGE_MARK = "sec-badge"
 CARD_MARK = "sec-card"
@@ -60,6 +62,7 @@ class SecurityBadgeData(unittest.TestCase):
                 if "vt" in rec:
                     self.assertRegex(rec["vt"], r"^[a-f0-9]{64}$")
 
+    @unittest.skipUnless(DEFAULT_RESULTS, "SECURITY_SCAN_RESULTS not set")
     def test_matches_source_results(self):
         self.assertTrue(DEFAULT_RESULTS.is_dir(), f"source results not found: {DEFAULT_RESULTS}")
         statuses = _source_statuses(DEFAULT_RESULTS)
@@ -195,7 +198,7 @@ class SecurityBadgeDist(unittest.TestCase):
 
 class BuildScriptRoundTrip(unittest.TestCase):
     def test_rebuild_matches_committed_file(self):
-        if not DEFAULT_RESULTS.is_dir():
+        if not DEFAULT_RESULTS or not DEFAULT_RESULTS.is_dir():
             self.skipTest("source results not found")
         import importlib.util
         spec = importlib.util.spec_from_file_location("build_security_json", ROOT / "scripts" / "build_security_json.py")
