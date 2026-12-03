@@ -260,7 +260,16 @@
   "plans": "プラン（公開情報）",
   "source": "出典",
   "issues": "備考",
-  "category": "カテゴリ"
+  "category": "カテゴリ",
+  "accountPermissions": "口座に対して何ができるか"
+ },
+ "perm": {
+  "readOnly": "読み取り専用",
+  "changesRecords": "記録を変更",
+  "placesOrders": "注文を発注",
+  "movesMoney": "資金を移動",
+  "notDocumented": "記載なし",
+  "checked": "{date}に確認"
  },
  "tool": {
   "titleFor": "{cat}向け{type}",

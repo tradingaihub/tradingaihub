@@ -261,7 +261,16 @@
   "plans": "Plans (published)",
   "source": "Source",
   "issues": "Notes",
-  "category": "Category"
+  "category": "Category",
+  "accountPermissions": "What can it do to your account?"
+ },
+ "perm": {
+  "readOnly": "Read-only",
+  "changesRecords": "Changes records",
+  "placesOrders": "Places orders",
+  "movesMoney": "Moves money",
+  "notDocumented": "Not documented",
+  "checked": "Checked {date}"
  },
  "tool": {
   "titleFor": "{type} for {cat}",

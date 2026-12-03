@@ -260,7 +260,16 @@
   "plans": "Tarife (veröffentlicht)",
   "source": "Quelle",
   "issues": "Hinweise",
-  "category": "Kategorie"
+  "category": "Kategorie",
+  "accountPermissions": "Was kann es in Ihrem Konto tun?"
+ },
+ "perm": {
+  "readOnly": "Nur Lesen",
+  "changesRecords": "Ändert Datensätze",
+  "placesOrders": "Platziert Aufträge",
+  "movesMoney": "Bewegt Geld",
+  "notDocumented": "Nicht dokumentiert",
+  "checked": "Geprüft {date}"
  },
  "tool": {
   "titleFor": "{type} für {cat}",

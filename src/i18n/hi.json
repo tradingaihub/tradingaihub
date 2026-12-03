@@ -260,7 +260,16 @@
   "plans": "प्लान (प्रकाशित)",
   "source": "स्रोत",
   "issues": "टिप्पणियाँ",
-  "category": "श्रेणी"
+  "category": "श्रेणी",
+  "accountPermissions": "यह आपके खाते में क्या कर सकता है?"
+ },
+ "perm": {
+  "readOnly": "केवल पढ़ने के लिए",
+  "changesRecords": "रिकॉर्ड बदलता है",
+  "placesOrders": "आदेश देता है",
+  "movesMoney": "पैसे स्थानांतरित करता है",
+  "notDocumented": "प्रलेखित नहीं",
+  "checked": "{date} को जाँचा गया"
  },
  "tool": {
   "titleFor": "{cat} के लिए {type}",

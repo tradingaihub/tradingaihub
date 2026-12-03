@@ -260,7 +260,16 @@
   "plans": "套餐（公开）",
   "source": "来源",
   "issues": "备注",
-  "category": "分类"
+  "category": "分类",
+  "accountPermissions": "可以对您的账户做什么？"
+ },
+ "perm": {
+  "readOnly": "只读",
+  "changesRecords": "更改记录",
+  "placesOrders": "下单",
+  "movesMoney": "转移资金",
+  "notDocumented": "未记载",
+  "checked": "核实于 {date}"
  },
  "tool": {
   "titleFor": "面向{cat}的{type}",

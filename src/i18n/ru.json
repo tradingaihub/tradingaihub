@@ -260,7 +260,16 @@
   "plans": "Тарифы (опубликованные)",
   "source": "Источник",
   "issues": "Примечания",
-  "category": "Категория"
+  "category": "Категория",
+  "accountPermissions": "Что инструмент может сделать с вашим счётом?"
+ },
+ "perm": {
+  "readOnly": "Только чтение",
+  "changesRecords": "Изменяет записи",
+  "placesOrders": "Выставляет заявки",
+  "movesMoney": "Перемещает средства",
+  "notDocumented": "Не документировано",
+  "checked": "Проверено {date}"
  },
  "tool": {
   "titleFor": "{type} — {cat}",
