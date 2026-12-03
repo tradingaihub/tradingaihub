@@ -440,7 +440,7 @@
   "draft": "Taslak — lansmandan önce gözden geçirilecek.",
   "p1": "{site} statik bir web sitesidir. Hesap gerektirmeyiz ve reklam çerezleri kullanmayız. Dil ve tema tercihleriniz yalnızca tarayıcınızda (localStorage) saklanır.",
   "collect": "Ne topluyoruz",
-  "c1": "Toplu, gizliliğe saygılı, çerezsiz analizler (sayfa görüntülemeleri, yönlendirenler, ülke).",
+  "c1": "Onayınızla, toplu, gizliliğe saygılı, çerezsiz analizler (sayfa görüntülemeleri, yönlendirenler, ülke).",
   "c2": "Bir araç gönderirken veya bize ulaşırken gönderdiğiniz bilgiler (örneğin adınız, e-posta adresiniz ve araç ayrıntıları).",
   "use": "Nasıl kullanıyoruz",
   "useP": "Gönderimleri incelemek ve listelemeniz hakkında sizinle iletişim kurmak için. Kişisel verileri satmayız.",
