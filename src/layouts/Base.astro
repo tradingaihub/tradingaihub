@@ -7,6 +7,7 @@ import FeaturedOn from "../components/FeaturedOn.astro";
 import CookieBanner from "../components/CookieBanner.astro";
 import CookieLinks from "../components/CookieLinks.astro";
 import { SITE } from "../config";
+import { clip, fitTitle, TITLE_MAX, DESC_MAX } from "../lib/meta";
 import { LOCALES, CODES, useT, basePath, pathFor, localeOf } from "../i18n";
 // `langs`: locales this page exists in (default: all). English-only pages (blog posts) pass ["en"] so hreflang and the language
 // menu never point at a translation that doesn't exist. `article` adds og:type=article and the published/modified times.
@@ -18,12 +19,12 @@ const { title, description, jsonld = [], noindex = false, og = "home", ogImage, 
 const avail = langs ?? CODES;
 const { t, p, dir } = useT(lang);
 const tagline = t("meta.tagline");
-const desc = description ?? t("meta.description");
+const desc = clip(description ?? t("meta.description"), DESC_MAX);
 const ogUrl = new URL(ogImage ?? `/og/${og}.png`, SITE.url).href;
 const isNotFound = /\/404(\.html|\/)?$/.test(Astro.url.pathname);
 const base = isNotFound ? "/" : basePath(Astro.url.pathname);
 const canonical = canonicalUrl ?? new URL(pathFor(lang, base), SITE.url).href;
-const fullTitle = title === SITE.name ? `${SITE.name} — ${tagline}` : `${title} | ${SITE.name}`;
+const fullTitle = title === SITE.name ? clip(`${SITE.name} — ${tagline}`, TITLE_MAX) : fitTitle(title, SITE.name);
 // Sitewide entity graph, identical on every page and locale (stable @ids), so Organization/WebSite are never duplicated.
 // No SearchAction: Google retired the sitelinks search box. logo-512.png is the 512px "Verified t" app icon (logo 6, from public/brand/).
 const org = { "@context": "https://schema.org", "@graph": [
