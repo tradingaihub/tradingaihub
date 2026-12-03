@@ -1,22 +1,40 @@
-/* Cookie consent bar: compact, non-modal, in normal flow directly below the sticky header.
-   Because it is not position:fixed it pushes the page down instead of floating over it, so it never
-   covers the TradingView partner CTA, the accessibility button or anything else, at any width or scroll.
-   Accept and Reject are deliberately styled identically (equal prominence). */
-.ck-bar{position:relative;z-index:5;background:var(--panel);color:var(--text);border-bottom:1px solid var(--line);box-shadow:0 6px 18px rgba(15,23,42,.08)}
-[data-theme=dark] .ck-bar{box-shadow:0 6px 18px rgba(0,0,0,.35)}
+/* Cookie consent bar: fixed floating card at the bottom, visually distinct from the header.
+   Only the bar surface is translucent (rgba background + backdrop-filter); text and buttons stay
+   fully opaque, with no opacity on the container. html.ck-open reserves body padding-bottom via
+   --ck-h (set by the banner script) so the card does not cover page CTAs.
+   Below 720px the card is compact (3-line text, 44px actions) so above-the-fold CTAs stay visible. The bar is position:fixed,
+   so showing it does not reflow content above. Accept stays green; Reject is a neutral grey. Both keep the same size and weight. */
+.ck-bar{position:fixed;z-index:50;bottom:12px;inset-inline:8px;width:auto;max-width:min(42rem,calc(100% - 16px));min-width:0;margin-inline:auto;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 8px 28px rgba(15,23,42,.18);padding-bottom:env(safe-area-inset-bottom,0px);overflow-wrap:anywhere}
+@media(min-width:720px){.ck-bar{inset-inline-start:12px;inset-inline-end:auto;width:min(42rem,calc(100% - 24px));margin-inline:0}}
+[data-theme=dark] .ck-bar{box-shadow:0 8px 28px rgba(0,0,0,.45)}
+@supports ((-webkit-backdrop-filter:blur(10px)) or (backdrop-filter:blur(10px))){
+  .ck-bar{background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  [data-theme=dark] .ck-bar{background:rgba(18,24,38,.92)}
+}
+html.a11y-contrast .ck-bar,html.a11y-contrast[data-theme=dark] .ck-bar{background:var(--panel);-webkit-backdrop-filter:none;backdrop-filter:none}
 .ck-bar[hidden]{display:none}
 .ck-bar:focus{outline:none}
-.ck-in{max-width:1160px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap}
-.ck-text{margin:0;flex:1 1 420px;font-size:.875rem;line-height:1.45}
+html.ck-open body{padding-bottom:var(--ck-h,0px)}
+.ck-in{max-width:1160px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;min-width:0}
+.ck-text{margin:0;flex:1 1 420px;min-width:0;font-size:.875rem;line-height:1.45;overflow-wrap:anywhere}
 .ck-text a{text-decoration:underline;text-underline-offset:2px;font-weight:600}
-.ck-act{display:flex;gap:8px;flex-wrap:wrap}
-.ck-btn{padding:8px 16px;font-size:.875rem;white-space:nowrap;min-width:7.5em;min-height:40px}
+.ck-act{display:flex;gap:8px;flex-wrap:wrap;min-width:0}
+.ck-btn{padding:8px 16px;font-size:.875rem;white-space:nowrap;min-width:7.5em;min-height:40px;border:1px solid transparent}
+.ck-btn[data-ck="reject"]{background:#e5e7eb;color:var(--text);border-color:var(--muted)}
+[data-theme=dark] .ck-btn[data-ck="reject"]{background:#2a3448;border-color:var(--muted)}
 .ck-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .ck-links{margin:10px 0 0;font-size:.8125rem}
 .ck-links a{text-decoration:underline;text-underline-offset:2px}
 .ck-linkbtn{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .ck-linkbtn:hover{color:var(--text)}
-@media(max-width:640px){.ck-in{padding:8px 12px;gap:6px 10px}.ck-text{flex-basis:100%;font-size:.8125rem;line-height:1.4}.ck-act{width:100%}.ck-btn{flex:1 1 0;min-width:0;white-space:normal;padding:7px 10px}}
+html.ck-open aside.partner,html.ck-open a.partner-btn{scroll-margin-bottom:calc(var(--ck-h,0px) + 8px)}
+@media(max-width:719px){
+  .ck-bar{bottom:6px;inset-inline:8px;max-width:calc(100% - 16px)}
+  .ck-in{padding:2px 8px;gap:0 8px}
+  .ck-text{flex-basis:100%;font-size:.8125rem;line-height:1.15}
+  .ck-act{width:100%;gap:6px}
+  .ck-btn{flex:1 1 0;min-width:0;min-height:44px;white-space:normal;padding:6px 8px;font-size:.8125rem;overflow-wrap:anywhere}
+}
 @media print{.ck-bar{display:none}}
 .cktable{width:100%;border-collapse:collapse;font-size:.875rem}.cktable th,.cktable td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}.cktable th{background:var(--panel2)}
 .cktable code{white-space:nowrap}
