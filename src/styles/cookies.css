@@ -2,7 +2,7 @@
    Only the bar surface is translucent (rgba background + backdrop-filter); text and buttons stay
    fully opaque, with no opacity on the container. html.ck-open reserves body padding-bottom via
    --ck-h (set by the banner script) so the card does not cover page CTAs. The bar is position:fixed,
-   so showing it does not reflow content above. Accept and Reject are styled identically (equal prominence). */
+   so showing it does not reflow content above. Accept stays green; Reject is a neutral grey. Both keep the same size and weight. */
 .ck-bar{position:fixed;z-index:50;bottom:12px;inset-inline:12px;width:auto;max-width:42rem;margin-inline:auto;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 8px 28px rgba(15,23,42,.18);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(min-width:720px){.ck-bar{inset-inline-start:12px;inset-inline-end:auto;width:min(42rem,calc(100% - 24px));margin-inline:0}}
 [data-theme=dark] .ck-bar{box-shadow:0 8px 28px rgba(0,0,0,.45)}
@@ -18,7 +18,9 @@ html.ck-open body{padding-bottom:var(--ck-h,0px)}
 .ck-text{margin:0;flex:1 1 420px;font-size:.875rem;line-height:1.45}
 .ck-text a{text-decoration:underline;text-underline-offset:2px;font-weight:600}
 .ck-act{display:flex;gap:8px;flex-wrap:wrap}
-.ck-btn{padding:8px 16px;font-size:.875rem;white-space:nowrap;min-width:7.5em;min-height:40px}
+.ck-btn{padding:8px 16px;font-size:.875rem;white-space:nowrap;min-width:7.5em;min-height:40px;border:1px solid transparent}
+.ck-btn[data-ck="reject"]{background:#e5e7eb;color:var(--text);border-color:var(--muted)}
+[data-theme=dark] .ck-btn[data-ck="reject"]{background:#2a3448;border-color:var(--muted)}
 .ck-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .ck-links{margin:10px 0 0;font-size:.8125rem}
 .ck-links a{text-decoration:underline;text-underline-offset:2px}
