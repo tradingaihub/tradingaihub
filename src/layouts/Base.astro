@@ -14,8 +14,8 @@ import { LOCALES, CODES, useT, basePath, pathFor, localeOf } from "../i18n";
 // `ogImage`: a site path to use instead of /og/<og>.png (blog posts with a custom image).
 // `canonical`: absolute URL overriding rel=canonical/og:url (a blog post first published elsewhere). `langFallback`: where the
 // language menu sends a locale this page doesn't exist in (default: that locale's home; blog posts use its /blog/ index).
-interface Props { title: string; description?: string; jsonld?: any[]; noindex?: boolean; og?: string; ogImage?: string; lang?: string; langs?: string[]; article?: { published: string; modified: string }; canonical?: string; langFallback?: string }
-const { title, description, jsonld = [], noindex = false, og = "home", ogImage, canonical: canonicalUrl, langFallback = "/", lang = "en", langs, article } = Astro.props;
+interface Props { title: string; fitted?: boolean; description?: string; jsonld?: any[]; noindex?: boolean; og?: string; ogImage?: string; lang?: string; langs?: string[]; article?: { published: string; modified: string }; canonical?: string; langFallback?: string }
+const { title, fitted = false, description, jsonld = [], noindex = false, og = "home", ogImage, canonical: canonicalUrl, langFallback = "/", lang = "en", langs, article } = Astro.props;
 const avail = langs ?? CODES;
 const { t, p, dir } = useT(lang);
 const tagline = t("meta.tagline");
@@ -24,7 +24,7 @@ const ogUrl = new URL(ogImage ?? `/og/${og}.png`, SITE.url).href;
 const isNotFound = /\/404(\.html|\/)?$/.test(Astro.url.pathname);
 const base = isNotFound ? "/" : basePath(Astro.url.pathname);
 const canonical = canonicalUrl ?? new URL(pathFor(lang, base), SITE.url).href;
-const fullTitle = title === SITE.name ? clip(`${SITE.name} — ${tagline}`, TITLE_MAX) : fitTitle(title, SITE.name);
+const fullTitle = fitted ? title : title === SITE.name ? clip(`${SITE.name} — ${tagline}`, TITLE_MAX) : fitTitle(title, SITE.name);
 // Sitewide entity graph, identical on every page and locale (stable @ids), so Organization/WebSite are never duplicated.
 // No SearchAction: Google retired the sitelinks search box. logo-512.png is the 512px "Verified t" app icon (logo 6, from public/brand/).
 const org = { "@context": "https://schema.org", "@graph": [

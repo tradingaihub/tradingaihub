@@ -15,7 +15,7 @@ import Share from "../../../components/Share.astro";
 import DateInText from "../../../components/DateInText.astro";
 import TitleText from "../../../components/TitleText.astro";
 import { SITE } from "../../../config";
-import { DESC_MAX, pickToolTitleParts } from "../../../lib/meta";
+import { DESC_MAX, fitToolTitle } from "../../../lib/meta";
 import { tools, catBySlug, snippets, pkgOf, starsOf, lastCommit, fmtStars, isHighRisk, isVerified, publicStatus } from "../../../lib/data";
 import { softwareLd } from "../../../lib/jsonld";
 import { langParams, useT } from "../../../i18n";
@@ -47,9 +47,9 @@ const metaFull = `${tool.name}: ${desc} ${t("tool.descSuffix")}`;
 const metaDesc = Array.from(metaFull).length <= DESC_MAX ? metaFull : `${tool.name}: ${desc}`;
 const typ = t(`type.${tool.type}`);
 const catLabel = lang === "en" ? cshort.toLowerCase() : cshort;
-const parts = pickToolTitleParts(tool.name, typ, catLabel, t("tool.titleFor", { type: typ, cat: catLabel }), SITE.name);
+const pageTitle = fitToolTitle(tool.name, typ, catLabel, t("tool.titleFor", { type: typ, cat: catLabel }), SITE.name);
 ---
-<Base title={`${parts.head} — ${parts.qualifier}`} description={metaDesc} jsonld={ld} og={`tool-${tool.id}`} lang={lang}>
+<Base title={pageTitle} fitted description={metaDesc} jsonld={ld} og={`tool-${tool.id}`} lang={lang}>
 <div class="wrap page">
   <div class="crumbs"><a href={p("/")}>{t("common.home")}</a> / <a href={p(`/category/${cat.slug}/`)}>{cname}</a> / <bdi>{tool.name}</bdi></div>
   <div class="xp-scope"><div class="tool-head-meta"><div class="meta"><button type="button" class="badge type" data-xp-toggle data-xp="type" aria-expanded="false" aria-controls="xp-type" aria-describedby="xp-type">{t(`type.${tool.type}`)}</button>{tool.official && <button type="button" class="badge off" data-xp-toggle data-xp="official" aria-expanded="false" aria-controls="xp-official" aria-describedby="xp-official">{t("common.officialVendor")}</button>}{!highRisk && <Status status={publicStatus(tool)} lang={lang} xp="page" />}</div><button type="button" class="pill tool-checked" data-xp-toggle data-xp="checked" aria-expanded="false" aria-controls="xp-checked" aria-describedby="xp-checked"><DateInText text={t("tool.lastChecked", { date: v.checked_at })} date={v.checked_at} /></button></div><span class="xp-tips">{(highRisk ? (["type", "official", "checked"] as const) : (["type", "official", "status", "checked"] as const)).map((k) => <XpTip k={k} id={`xp-${k}`} html={explain(tool, k, lang)} />)}</span></div>

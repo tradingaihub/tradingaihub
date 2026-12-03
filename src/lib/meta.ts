@@ -69,46 +69,80 @@ export function qualifierCandidates(type: string, cat: string, titleFor: string)
   return out;
 }
 
-export function pickToolTitleParts(name: string, type: string, cat: string, titleFor: string, site: string): { head: string; qualifier: string } {
-  const budget = TITLE_MAX - len(suffixOf(site));
-  const [core, paren] = splitParen(name.trim());
-  const candidates = qualifierCandidates(type, cat, titleFor);
-  const attempt = (q: string, minH: number, p: string): { head: string; qualifier: string } | null => {
-    const tail = p + SEP + q;
-    const room = budget - len(tail);
-    if (room < minH) return null;
-    const head = len(core) <= room ? core + p : clip(core, room) + p;
-    if (len(head) + len(SEP) + len(q) > budget) return null;
-    return { head, qualifier: q };
+// Shorten "(community, unofficial)" to "(community)", as approved, so a long marker yields room before the brand is dropped.
+export function shortenCommunityMarker(name: string): string {
+  return name.replace(/\s*\(community,\s*unofficial\)\s*$/iu, " (community)").replace(/\s+/g, " ").trim();
+}
+
+// Tool page <title>. Never truncate the tool name (it is the search term). When the line is over 60
+// characters, cut in this order:
+// (1) shorten or drop the descriptor: full "type for category", then "type, category", then the
+//     longer of type-only and category-only (category is preferred when it is longer, because type
+//     words like "API" and "Servidor MCP" are shared across locales);
+// (2) shorten "(community, unofficial)" to "(community)";
+// (3) drop " | TradingAIHub".
+// A distinctive localized descriptor is kept without the brand before a shared type-only title with
+// the brand, so locale titles do not collapse and the duplicate-title count does not rise. Only a
+// bare name that cannot fit in 60 characters on its own may exceed 60.
+export function fitToolTitle(name: string, type: string, cat: string, titleFor: string, site: string): string {
+  const n = name.replace(/\s+/g, " ").trim();
+  const short = shortenCommunityMarker(n);
+  const names = short !== n ? [n, short] : [n];
+  const suffix = suffixOf(site);
+  const norm = (s: string) => s.replace(/\s+/g, " ").trim();
+  const titleForQ = norm(titleFor);
+  const typeCatQ = norm(`${type}, ${cat}`);
+  const typeQ = norm(type);
+  const catQ = norm(cat);
+  const uniq = (xs: string[]) => xs.filter((q, i, a) => q && a.indexOf(q) === i);
+  const informative = uniq([titleForQ, typeCatQ]);
+  const shortQ = uniq([catQ, typeQ]).filter((q) => !informative.includes(q));
+  const build = (nm: string, q: string, brand: boolean) => {
+    const core = q ? `${nm}${SEP}${q}` : nm;
+    return brand ? core + suffix : core;
   };
-
-  const typeCat = `${type}, ${cat}`.replace(/\s+/g, " ").trim();
-  const informative = candidates.filter((q) => q === titleFor.trim() || q === typeCat);
-  const rest = candidates.filter((q) => !informative.includes(q));
-
-  const tryQs = (qs: string[], minHs: number[]) => {
-    for (const q of qs) {
-      for (const minH of minHs) {
-        const variants = paren ? parenVariants(paren, budget - minH - len(SEP) - len(q)) : [""];
-        if (paren && !variants.length) continue;
-        for (const p of variants) {
-          const built = attempt(q, minH, p);
-          if (built) return built;
-        }
+  const tryNames = (nms: string[], qs: string[], brand: boolean): string | null => {
+    for (const nm of nms) {
+      for (const q of qs) {
+        const t = build(nm, q, brand);
+        if (len(t) <= TITLE_MAX) return t;
       }
     }
     return null;
   };
+  const firstFit = (q: string): string | null =>
+    q
+      ? tryNames([n], [q], true) || tryNames(names, [q], true) || tryNames(names, [q], false)
+      : null;
+  // Prefer a category-only title when it is distinctive enough (8+ characters, or at least as
+  // long as the type) or when the type does not fit. Short shared type words ("API", "Servidor MCP")
+  // would otherwise collapse locales; a short category like "Quant" yields to a type that still fits
+  // ("Agent-Skill") so those locales stay distinct.
+  const tryBestShort = (): string | null => {
+    const catTitle = firstFit(shortQ.find((q) => q === catQ) ?? "");
+    const typeTitle = firstFit(shortQ.find((q) => q === typeQ) ?? "");
+    const last = typeQ.split(" ").pop() || "";
+    const typeTail = last && last !== typeQ && len(last) >= 5 ? firstFit(last) : null;
+    if (catTitle && (len(catQ) >= 8 || len(catQ) >= len(typeQ) || (!typeTitle && !typeTail))) return catTitle;
+    return typeTitle || typeTail || catTitle;
+  };
 
-  // Informative qualifier at a 12-character name floor first, then a slightly shorter name, then
-  // a category- or type-only qualifier. This keeps locales and similar names distinct.
-  return tryQs(informative, [MIN_HEAD, 12]) || tryQs(informative, [8]) || tryQs(rest, [MIN_HEAD, 12])
-    || { head: name.trim(), qualifier: candidates[0] };
+  return tryNames([n], informative, true)
+    || tryNames(names, informative, true)
+    || tryNames(names, informative, false)
+    || tryBestShort()
+    || tryNames(names, [""], true)
+    || tryNames(names, [""], false)
+    || n;
 }
 
-// Back-compat helper used by tests and any caller that already chose the qualifier.
-export function pickQualifier(name: string, type: string, cat: string, titleFor: string, site: string): string {
-  return pickToolTitleParts(name, type, cat, titleFor, site).qualifier;
+export function pickToolTitleParts(name: string, type: string, cat: string, titleFor: string, site: string): { head: string; qualifier: string } {
+  const fitted = fitToolTitle(name, type, cat, titleFor, site);
+  const suffix = suffixOf(site);
+  const core = fitted.endsWith(suffix) ? fitted.slice(0, fitted.length - suffix.length) : fitted;
+  const dash = core.indexOf(SEP);
+  if (dash > 0) return { head: core.slice(0, dash), qualifier: core.slice(dash + SEP.length) };
+  return { head: core, qualifier: "" };
 }
 
 export function fitNamedTitle(name: string, qualifier: string, site: string): string {

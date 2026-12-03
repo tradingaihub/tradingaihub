@@ -1,15 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { clip, fitTitle, fitNamedTitle, pickToolTitleParts, TITLE_MAX } from "../src/lib/meta.ts";
+import { clip, fitTitle, fitToolTitle, shortenCommunityMarker, TITLE_MAX } from "../src/lib/meta.ts";
 
 const site = "TradingAIHub";
 const suffix = " | TradingAIHub";
 const len = (s) => Array.from(s).length;
-
-function toolTitle(name, type, cat, titleFor) {
-  const { head, qualifier } = pickToolTitleParts(name, type, cat, titleFor, site);
-  return fitTitle(`${head} — ${qualifier}`, site);
-}
 
 test("clip leaves short strings alone", () => {
   assert.equal(clip("Hello world", 20), "Hello world");
@@ -30,57 +25,67 @@ test("fitTitle keeps the brand suffix and stays within 60 characters", () => {
   assert.ok(len(out) <= TITLE_MAX, out);
 });
 
-test("fitTitle reserves the localized descriptor so locales stay distinct", () => {
+test("fitToolTitle never truncates the tool name", () => {
   const name = "TradingView MCP (community, unofficial)";
-  const en = fitTitle(`${name} — MCP server for quant`, site);
-  const he = fitTitle(`${name} — שרת MCP לקוונט`, site);
-  const ja = fitTitle(`${name} — クオンツ向けMCPサーバー`, site);
-  const ru = fitTitle(`${name} — MCP-сервер — Квант`, site);
-  assert.equal(new Set([en, he, ja, ru]).size, 4, [en, he, ja, ru].join("\n"));
-  assert.ok(en.includes("MCP server") || en.includes("quant"), en);
-  assert.ok(he.includes("שרת MCP") || he.includes("קוונט"), he);
-  assert.ok(ja.includes("MCPサーバー") || ja.includes("クオンツ"), ja);
-  for (const t of [en, he, ja, ru]) {
-    assert.ok(t.endsWith(suffix), t);
-    assert.ok(len(t) <= TITLE_MAX, t);
-    assert.ok(!/—\s*MCP…/.test(t), t);
-  }
-});
-
-test("tool titles keep a trailing parenthetical so similar names stay distinct", () => {
-  const community = toolTitle("Financial Modeling Prep MCP (community)", "MCP server", "market data", "MCP server for market data");
-  const official = toolTitle("Financial Modeling Prep MCP (official)", "MCP server", "market data", "MCP server for market data");
-  assert.notEqual(community, official);
-  assert.ok(community.includes("(community)"), community);
-  assert.ok(official.includes("(official)"), official);
-  assert.ok(len(community) <= TITLE_MAX && len(official) <= TITLE_MAX);
-});
-
-test("fitTitle does not emit a dangling em-dash fragment", () => {
-  const out = fitTitle("Interactive Brokers MCP (hosted) — MCP server for trading & brokers", site);
+  const out = fitToolTitle(name, "MCP server", "quant", "MCP server for quant", site);
+  assert.ok(out.startsWith(name) || out.startsWith(shortenCommunityMarker(name)), out);
+  assert.ok(!out.includes("TradingView…"), out);
   assert.ok(!/—\s*MCP…/.test(out), out);
-  assert.ok(out.includes("MCP server") || out.includes("trading"), out);
-  assert.ok(out.endsWith(suffix), out);
+});
+
+test("a long unofficial name drops the brand to keep type, category and the full marker", () => {
+  const name = "TradingView MCP (community, unofficial)";
+  const out = fitToolTitle(name, "MCP server", "quant", "MCP server for quant", site);
+  assert.equal(out, "TradingView MCP (community, unofficial) — MCP server, quant");
+  assert.ok(out.startsWith(name), out);
+  assert.ok(!out.endsWith(suffix), out);
   assert.ok(len(out) <= TITLE_MAX, out);
 });
 
-test("es/pt titles keep complete category words so they stay distinct", () => {
-  const name = "Interactive Brokers MCP (hosted)";
-  const es = toolTitle(name, "Servidor MCP", "Trading y brókers", "Servidor MCP para Trading y brókers");
-  const pt = toolTitle(name, "Servidor MCP", "Trading e corretoras", "Servidor MCP para Trading e corretoras");
-  assert.notEqual(es, pt, `${es} vs ${pt}`);
-  assert.ok(len(es) <= TITLE_MAX && len(pt) <= TITLE_MAX);
-  assert.ok(!/—\s*MCP…/.test(es) && !/—\s*MCP…/.test(pt));
-  assert.ok(es.includes("brókers") || es.includes("Trading y"), es);
-  assert.ok(pt.includes("corretoras") || pt.includes("Trading e"), pt);
+test("shortening the unofficial marker can keep a localized titleFor when the full marker does not fit", () => {
+  const name = "TradingView MCP (community, unofficial)";
+  const out = fitToolTitle(name, "Servidor MCP", "Quant", "Servidor MCP para Quant", site);
+  assert.equal(out, "TradingView MCP (community) — Servidor MCP para Quant");
+  assert.ok(!out.includes("unofficial"), out);
+  assert.ok(len(out) <= TITLE_MAX, out);
 });
 
-test("es/pt titles keep Datos vs Dados on long market-data names", () => {
-  const name = "Financial Modeling Prep MCP (official)";
-  const es = toolTitle(name, "Servidor MCP", "Datos de mercado", "Servidor MCP para Datos de mercado");
-  const pt = toolTitle(name, "Servidor MCP", "Dados de mercado", "Servidor MCP para Dados de mercado");
-  assert.notEqual(es, pt, `${es} vs ${pt}`);
-  assert.ok(es.includes("Datos"), es);
-  assert.ok(pt.includes("Dados"), pt);
-  assert.ok(es.includes("(official)") && pt.includes("(official)"));
+test("Interactive Brokers English keeps a distinctive category when the full descriptor does not fit", () => {
+  const name = "Interactive Brokers MCP (hosted)";
+  const out = fitToolTitle(name, "MCP server", "trading & brokers", "MCP server for trading & brokers", site);
+  assert.equal(out, "Interactive Brokers MCP (hosted) — trading & brokers");
+  assert.ok(out.startsWith(name), out);
+  assert.ok(!out.endsWith(suffix), out);
+  assert.ok(len(out) <= TITLE_MAX, out);
+});
+
+test("a type that is just over the limit shortens to its last word before a short shared category", () => {
+  const name = "Trading Skills for options traders (community)";
+  const es = fitToolTitle(name, "Skill de agente", "Quant", "Skill de agente para Quant", site);
+  const fr = fitToolTitle(name, "Skill d'agent", "Quant", "Skill d'agent pour Quant", site);
+  assert.equal(es, `${name} — agente`);
+  assert.equal(fr, `${name} — d'agent`);
+  assert.notEqual(es, fr);
+  assert.ok(es.startsWith(name) && fr.startsWith(name));
+});
+
+test("a 46-character name drops the brand and keeps a short type when that fits", () => {
+  const name = "Trading Skills for options traders (community)";
+  const out = fitToolTitle(name, "Agent skill", "quant", "Agent skill for quant", site);
+  assert.ok(out.startsWith(name), out);
+  assert.ok(!out.includes(suffix), out);
+  assert.ok(out.includes("Agent skill"), out);
+  assert.equal(len(out), 60, out);
+});
+
+test("shortenCommunityMarker only rewrites the unofficial community phrase", () => {
+  assert.equal(shortenCommunityMarker("TradingView MCP (community, unofficial)"), "TradingView MCP (community)");
+  assert.equal(shortenCommunityMarker("YNAB MCP Server (community)"), "YNAB MCP Server (community)");
+});
+
+test("a bare name longer than 60 is returned uncut", () => {
+  const name = "X".repeat(61);
+  const out = fitToolTitle(name, "API", "macro", "API for macro", site);
+  assert.equal(out, name);
+  assert.ok(len(out) > TITLE_MAX);
 });
