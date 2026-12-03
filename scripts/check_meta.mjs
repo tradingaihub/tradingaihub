@@ -5,8 +5,10 @@
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 const TITLE_MAX = 60, DESC_MAX = 160;
-// Duplicate-title baseline on main (d1fdadab, the base of this sitemap/meta change).
-const DUP_GROUPS_MAX = 54, DUP_PAGES_MAX = 112;
+// Duplicate-title baseline after adding the accepted brand group
+// "Fair Value Calculator Skills | TradingAIHub" (13 locale pages).
+// Main was 54/112; this group raises it to exactly the counts the build produces.
+const DUP_GROUPS_MAX = 55, DUP_PAGES_MAX = 125;
 const dist = process.argv[2] || "dist";
 const nameById = new Map(JSON.parse(readFileSync("data/tools.json", "utf8")).map((t) => [t.id, t.name]));
 const walk = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : [p]; });
