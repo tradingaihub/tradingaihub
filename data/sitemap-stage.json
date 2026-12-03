@@ -1,0 +1,13 @@
+{
+  "_note": "Sitemap staging. Pages stay live and hreflang is unchanged; only sitemap membership changes. Widen in January by moving locales to \"full\" (or set SITEMAP_FULL_LOCALES=en,fr,es at build time). Utility and tag pages are excluded from every locale.",
+  "full": ["en"],
+  "partial": ["fr", "es", "ja", "ko", "zh"],
+  "hubsOnly": ["de", "he", "pt", "hi", "tr", "ar", "ru"],
+  "nativeTools": {
+    "ko": ["kospi-kosdaq-mcp", "kiwoom-mcp"],
+    "zh": ["china-a-share-stock-mcp", "lianxiaozhi-mcp", "hk-finance-mcp"],
+    "ja": []
+  },
+  "excludePaths": ["/about/", "/accessibility/", "/badges/", "/cookies/", "/disclaimer/", "/get-featured/", "/privacy/", "/security/", "/terms/", "/weekly/"],
+  "excludePrefixes": ["/blog/tag/"]
+}
