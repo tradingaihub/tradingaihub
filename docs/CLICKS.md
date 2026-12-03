@@ -9,7 +9,7 @@
   No IP, user agent, cookie or other personal data is stored.
 - Bot / own traffic is written with is_bot=1 and excluded by reports:
   - UA matching the bot regex (crawlers, headless, curl, wget, python, puppeteer/playwright/selenium, …), missing UA, Cloudflare verified bots;
-  - **QA: our QA and test scripts must send the header `x-tah-qa: 1`** on every request to /api/click (and may send it site-wide).
+  - **Test traffic: test scripts must send the header `x-tah-qa: 1`** on every request to /api/click (and may send it site-wide).
   - The header is public and anyone can send it, but it can only cause **under-counting**: it moves a click from human to qa (is_bot=1),
     it can never add human clicks or change any other dimension. Inflation attempts are bounded by the allowlist and the write cap.
 - Client debounce: a repeat click on the same href within 300 ms is sent once; clicks on different links are never dropped.

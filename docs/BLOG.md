@@ -1,4 +1,4 @@
-# Blog: how it works (for Growth)
+# Blog: how it works
 
 Step-by-step authoring (frontmatter, links, partner links, drafts, PRs) is in [CONTRIBUTING-BLOG.md](../CONTRIBUTING-BLOG.md). This page explains the structure around it: URLs, languages, SEO, comments and the community.
 
