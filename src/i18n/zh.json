@@ -39,7 +39,8 @@
   "fullDisclaimer": "完整免责声明",
   "short": "不构成投资建议。部分链接为合作伙伴链接，我们可能因此获得佣金。",
   "cookies": "Cookie",
-  "getFeatured": "展示您的工具"
+  "getFeatured": "展示您的工具",
+  "new": "新增与更新"
  },
  "common": {
   "copy": "复制",
@@ -214,7 +215,10 @@
   "seeAll": "查看全部",
   "boardNote": "星标最多的已验证工具，验证于 {date}。",
   "grabBadge": "开发者：免费领取徽章",
-  "recent": "最近更新"
+  "recent": "最近更新",
+  "recentlyVerified": "近期已验证",
+  "allNew": "全部新增和更新的工具",
+  "recentlyAdded": "最近新增"
  },
  "tools": {
   "title": "全部金融与交易 AI 工具",
@@ -305,7 +309,8 @@
   "movesFundsNote": "可以转移资金 — 请使用沙盒或权限受限的密钥。",
   "deprecatedNote": "供应商已将其标记为弃用。请参阅替代文档。",
   "more": "{cat}中的更多工具",
-  "pricingDataNote": "价格详情以英文原文引自厂商页面。"
+  "pricingDataNote": "价格详情以英文原文引自厂商页面。",
+  "otherLangs": "其他语言："
  },
  "checks": {
   "repo reachable": "仓库可访问",
@@ -787,5 +792,19 @@
  "risk": {
   "banner": "TradingAIHub 不推荐 — 高风险：模因币 / 自有代币 / 跟单交易",
   "noBadge": "高风险条目不适用 Verified 徽章。"
+ },
+ "new": {
+  "title": "新增和更新的工具",
+  "desc": "最近 30 天内新增或变更的金融 AI 工具，含日期：新收录、版本发布和状态变化。",
+  "lead": "最近 30 天内新增或变更的工具。每项都链接到其页面，可查看当前状态。",
+  "added": "新增",
+  "updated": "更新",
+  "empty": "最近 30 天没有新内容。",
+  "k": {
+   "new": "新收录",
+   "launch": "已上线",
+   "release": "新版本",
+   "status": "状态：{status}"
+  }
  }
 }

@@ -39,7 +39,8 @@
   "fullDisclaimer": "Avertissement complet",
   "short": "Ceci n'est pas un conseil en investissement. Certains liens sont des liens partenaires et peuvent nous rapporter une commission.",
   "cookies": "Cookies",
-  "getFeatured": "Mettre votre outil en avant"
+  "getFeatured": "Mettre votre outil en avant",
+  "new": "Nouveautés et mises à jour"
  },
  "common": {
   "copy": "Copier",
@@ -214,7 +215,10 @@
   "boardNote": "Outils vérifiés les plus étoilés, vérifiés le {date}.",
   "grabBadge": "Créateurs : récupérez votre badge gratuit",
   "recent": "Mis à jour récemment",
-  "h1sep": ","
+  "h1sep": ",",
+  "recentlyVerified": "Récemment vérifiés",
+  "allNew": "Tous les outils nouveaux et mis à jour",
+  "recentlyAdded": "Ajoutés récemment"
  },
  "tools": {
   "title": "Tous les outils d'IA pour la finance et le trading",
@@ -305,7 +309,8 @@
   "movesFundsNote": "Peut déplacer des fonds — utilisez le mode bac à sable ou des clés à périmètre limité",
   "deprecatedNote": "Déprécié par l’éditeur. Consultez la documentation de remplacement.",
   "more": "Plus dans {cat}",
-  "pricingDataNote": "Les détails tarifaires sont cités en anglais depuis la page de l'éditeur."
+  "pricingDataNote": "Les détails tarifaires sont cités en anglais depuis la page de l'éditeur.",
+  "otherLangs": "Aussi en :"
  },
  "checks": {
   "repo reachable": "dépôt accessible",
@@ -787,5 +792,19 @@
  "risk": {
   "banner": "Non recommandé par TradingAIHub — risque élevé : memecoins / jeton propriétaire / copy trading",
   "noBadge": "Les fiches à haut risque ne sont pas éligibles au badge Verified."
+ },
+ "new": {
+  "title": "Outils nouveaux et mis à jour",
+  "desc": "Outils d'IA pour la finance ajoutés ou modifiés ces 30 derniers jours, avec les dates : nouvelles fiches, versions et changements de statut.",
+  "lead": "Outils ajoutés ou modifiés ces 30 derniers jours. Chacun renvoie à sa page avec le statut actuel.",
+  "added": "Ajoutés",
+  "updated": "Mis à jour",
+  "empty": "Rien de nouveau ces 30 derniers jours.",
+  "k": {
+   "new": "Nouvelle fiche",
+   "launch": "Lancé",
+   "release": "Nouvelle version",
+   "status": "Statut : {status}"
+  }
  }
 }

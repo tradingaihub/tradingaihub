@@ -39,7 +39,8 @@
   "fullDisclaimer": "Tam sorumluluk reddi",
   "short": "Yatırım tavsiyesi değildir. Bazı bağlantılar iş ortağı bağlantılarıdır ve bize komisyon kazandırabilir.",
   "cookies": "Çerezler",
-  "getFeatured": "Aracınızı öne çıkarın"
+  "getFeatured": "Aracınızı öne çıkarın",
+  "new": "Yeni ve güncellenen"
  },
  "common": {
   "copy": "Kopyala",
@@ -214,7 +215,10 @@
   "seeAll": "Tümünü gör",
   "boardNote": "En çok yıldızlı doğrulanmış araçlar, {date} tarihinde doğrulandı.",
   "grabBadge": "Geliştiriciler: ücretsiz rozetinizi alın",
-  "recent": "Son güncellenenler"
+  "recent": "Son güncellenenler",
+  "recentlyVerified": "Yakın zamanda doğrulananlar",
+  "allNew": "Tüm yeni ve güncellenen araçlar",
+  "recentlyAdded": "Yakın zamanda eklenenler"
  },
  "tools": {
   "title": "Tüm finans ve trading yapay zekâ araçları",
@@ -305,7 +309,8 @@
   "movesFundsNote": "Fon taşıyabilir — sanal alan modunu veya kapsamı sınırlı anahtarları kullanın.",
   "deprecatedNote": "Sağlayıcı tarafından kullanımdan kaldırıldı. Yerine geçen belgelere bakın.",
   "more": "{cat} kategorisinde diğer araçlar",
-  "pricingDataNote": "Fiyat ayrıntıları sağlayıcı sayfasından İngilizce olarak alıntılanmıştır."
+  "pricingDataNote": "Fiyat ayrıntıları sağlayıcı sayfasından İngilizce olarak alıntılanmıştır.",
+  "otherLangs": "Diğer diller:"
  },
  "checks": {
   "repo reachable": "depo erişilebilir",
@@ -787,5 +792,19 @@
  "risk": {
   "banner": "TradingAIHub tarafından önerilmez — yüksek risk: memecoin'ler / kendi token'ı / kopya alım satım",
   "noBadge": "Yüksek riskli kayıtlar Verified rozetine hak kazanmaz."
+ },
+ "new": {
+  "title": "Yeni ve güncellenen araçlar",
+  "desc": "Son 30 günde eklenen veya değişen finans yapay zekâ araçları, tarihleriyle: yeni kayıtlar, sürümler ve durum değişiklikleri.",
+  "lead": "Son 30 günde eklenen veya değişen araçlar. Her biri güncel durumun yer aldığı sayfasına bağlanır.",
+  "added": "Eklenenler",
+  "updated": "Güncellenenler",
+  "empty": "Son 30 günde yeni bir şey yok.",
+  "k": {
+   "new": "Yeni kayıt",
+   "launch": "Yayınlandı",
+   "release": "Yeni sürüm",
+   "status": "Durum: {status}"
+  }
  }
 }

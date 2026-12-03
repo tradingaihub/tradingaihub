@@ -39,7 +39,8 @@
   "fullDisclaimer": "Aviso legal completo",
   "short": "Não é aconselhamento de investimento. Alguns links são de parceiros e podemos receber comissão.",
   "cookies": "Cookies",
-  "getFeatured": "Destaque sua ferramenta"
+  "getFeatured": "Destaque sua ferramenta",
+  "new": "Novo e atualizado"
  },
  "common": {
   "copy": "Copiar",
@@ -214,7 +215,10 @@
   "boardNote": "Ferramentas verificadas com mais estrelas, verificadas em {date}.",
   "grabBadge": "Criadores: peguem seu selo grátis",
   "recent": "Atualizadas recentemente",
-  "h1sep": ","
+  "h1sep": ",",
+  "recentlyVerified": "Verificadas recentemente",
+  "allNew": "Todas as ferramentas novas e atualizadas",
+  "recentlyAdded": "Adicionadas recentemente"
  },
  "tools": {
   "title": "Todas as ferramentas de IA para finanças e trading",
@@ -305,7 +309,8 @@
   "movesFundsNote": "Pode mover fundos — use o modo sandbox ou chaves com permissões limitadas",
   "deprecatedNote": "Descontinuado pelo fornecedor. Consulte a documentação de substituição.",
   "more": "Mais em {cat}",
-  "pricingDataNote": "Os detalhes de preços são citados em inglês a partir da página do fornecedor."
+  "pricingDataNote": "Os detalhes de preços são citados em inglês a partir da página do fornecedor.",
+  "otherLangs": "Também em:"
  },
  "checks": {
   "repo reachable": "repositório acessível",
@@ -787,5 +792,19 @@
  "risk": {
   "banner": "Não recomendado pela TradingAIHub — alto risco: memecoins / token próprio / copy trading",
   "noBadge": "Listagens de alto risco não são elegíveis para o selo Verified."
+ },
+ "new": {
+  "title": "Ferramentas novas e atualizadas",
+  "desc": "Ferramentas de IA para finanças adicionadas ou alteradas nos últimos 30 dias, com datas: novos registros, versões e mudanças de status.",
+  "lead": "Ferramentas adicionadas ou alteradas nos últimos 30 dias. Cada uma leva à sua página com o status atual.",
+  "added": "Adicionadas",
+  "updated": "Atualizadas",
+  "empty": "Nada de novo nos últimos 30 dias.",
+  "k": {
+   "new": "Novo registro",
+   "launch": "Lançada",
+   "release": "Nova versão",
+   "status": "Status: {status}"
+  }
  }
 }
