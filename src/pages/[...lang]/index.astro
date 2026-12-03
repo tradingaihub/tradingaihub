@@ -19,7 +19,8 @@ const verified = tools.filter((x) => isVerified(x)).length;
 const recent = [...tools].filter((x)=>x.verification.github?.last_commit && !isHighRisk(x)).sort((a,b)=>b.verification.github.last_commit.localeCompare(a.verification.github.last_commit)).slice(0,6);
 const ld = [{ "@context": "https://schema.org", "@type": "ItemList", name: t("home.picks"), itemListElement: picks.map((x, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}${p(`/tools/${x.id}/`)}`, name: x.name })) }];
 const faq = homeFaq(lang); ld.push(faqLd(faq, lang) as any);
-const rv = recentlyVerified(10), nw = recentlyAdded(10);
+const rv = recentlyVerified(10);
+const nw = recentlyAdded(20).filter((r) => !rv.some((v) => v.id === r.id)).slice(0, 10);
 const cat = (slug: string) => t(`cat.${slug}`);
 ---
 <Base title={SITE.name} jsonld={ld} lang={lang}>
