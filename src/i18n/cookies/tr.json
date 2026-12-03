@@ -42,7 +42,6 @@
   "whyP": "Analitik betiği siteyi kullanmak için gerekli değildir ve kullanım verilerini üçüncü bir tarafa gönderir. Bu nedenle çerez ayarlamamasına dayanmak yerine onu isteğe bağlı sayar ve yalnızca onayınızdan sonra yükleriz.",
   "otherH": "Diğer işlemeler",
   "other": [
-   "Bülten: Abone olursanız bülteni gönderebilmek için e-posta adresinizi ve dilinizi Cloudflare'de saklarız. İstek sınırlaması için IP adresinizin tuzlanmış bir özeti kısa süreliğine kullanılır. Çerez kullanılmaz.",
    "Barındırma ve güvenlik: Her web sitesinde olduğu gibi barındırma sağlayıcımız Cloudflare, sayfaları sunmak ve kötüye kullanıma karşı korumak için IP adresinizi ve istek ayrıntılarını işler. Bu, sitenin çalışması için gereklidir.",
    "Dış bağlantılar: TradingView, GitHub ve bağlantı verdiğimiz diğer siteler, ziyaret ettiğinizde kendi politikalarına göre kendi çerezlerini ayarlar. TradingView bağlantılarımız ortaklık bağlantılarıdır; yönlendirmeyi biz değil TradingView kaydeder."
   ],

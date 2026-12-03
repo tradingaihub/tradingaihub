@@ -42,7 +42,6 @@
   "whyP": "The analytics script is not needed to use the site, and it sends usage data to a third party. We therefore treat it as optional and load it only after you opt in, rather than relying on the fact that it sets no cookies.",
   "otherH": "Other processing",
   "other": [
-   "Newsletter: if you subscribe, your email address and language are stored by us on Cloudflare so we can send the newsletter. A salted hash of your IP address is used briefly for rate limiting. No cookies are used.",
    "Hosting and security: like any website, our host Cloudflare processes your IP address and request details to deliver pages and protect against abuse. This is necessary to run the site.",
    "Outbound links: TradingView, GitHub and other sites we link to set their own cookies when you visit them, under their own policies. Our TradingView links are affiliate links; the referral is recorded by TradingView, not by us."
   ],

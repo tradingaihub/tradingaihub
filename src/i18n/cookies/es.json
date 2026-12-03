@@ -42,7 +42,6 @@
   "whyP": "El script de analítica no es necesario para usar el sitio y envía datos de uso a un tercero. Por eso lo tratamos como opcional y solo lo cargamos si das tu consentimiento, en lugar de ampararnos en que no instala cookies.",
   "otherH": "Otros tratamientos",
   "other": [
-   "Boletín: si te suscribes, guardamos tu correo y tu idioma en Cloudflare para enviarte el boletín. Un hash con sal de tu IP se usa brevemente para limitar el número de solicitudes. No se usan cookies.",
    "Alojamiento y seguridad: como cualquier web, nuestro proveedor Cloudflare trata tu IP y los datos de la solicitud para servir las páginas y protegerlas contra abusos. Es necesario para que el sitio funcione.",
    "Enlaces externos: TradingView, GitHub y otros sitios que enlazamos instalan sus propias cookies cuando los visitas, según sus políticas. Nuestros enlaces a TradingView son de afiliado; la referencia la registra TradingView, no nosotros."
   ],

@@ -42,7 +42,6 @@
   "whyP": "Das Analyseskript ist für die Nutzung der Website nicht erforderlich und sendet Nutzungsdaten an einen Dritten. Deshalb behandeln wir es als optional und laden es erst nach Ihrer Einwilligung, statt uns darauf zu berufen, dass es keine Cookies setzt.",
   "otherH": "Weitere Verarbeitung",
   "other": [
-   "Newsletter: Wenn Sie sich anmelden, speichern wir Ihre E-Mail-Adresse und Sprache bei Cloudflare, um Ihnen den Newsletter zu senden. Ein gesalzener Hash Ihrer IP-Adresse wird kurzzeitig zur Begrenzung von Anfragen genutzt. Es werden keine Cookies verwendet.",
    "Hosting und Sicherheit: Wie bei jeder Website verarbeitet unser Hoster Cloudflare Ihre IP-Adresse und Anfragedaten, um Seiten auszuliefern und vor Missbrauch zu schützen. Das ist für den Betrieb erforderlich.",
    "Externe Links: TradingView, GitHub und andere verlinkte Websites setzen beim Besuch eigene Cookies nach ihren eigenen Richtlinien. Unsere TradingView-Links sind Affiliate-Links; die Vermittlung erfasst TradingView, nicht wir."
   ],

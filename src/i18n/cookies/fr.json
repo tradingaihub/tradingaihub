@@ -42,7 +42,6 @@
   "whyP": "Le script de mesure n'est pas nécessaire pour utiliser le site et il envoie des données d'usage à un tiers. Nous le traitons donc comme facultatif et ne le chargeons qu'après votre accord, plutôt que de nous appuyer sur le fait qu'il ne dépose pas de cookies.",
   "otherH": "Autres traitements",
   "other": [
-   "Newsletter : si vous vous abonnez, votre adresse e-mail et votre langue sont conservées chez Cloudflare pour vous envoyer la newsletter. Un hachage salé de votre adresse IP sert brièvement à limiter le nombre de requêtes. Aucun cookie n'est utilisé.",
    "Hébergement et sécurité : comme tout site, notre hébergeur Cloudflare traite votre adresse IP et les détails de la requête pour servir les pages et les protéger contre les abus. C'est nécessaire au fonctionnement du site.",
    "Liens externes : TradingView, GitHub et les autres sites vers lesquels nous renvoyons déposent leurs propres cookies lors de votre visite, selon leurs politiques. Nos liens TradingView sont des liens d'affiliation ; le parrainage est enregistré par TradingView, pas par nous."
   ],

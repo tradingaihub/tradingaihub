@@ -4,7 +4,7 @@ import en from "./cookies/en.json";
 const files = import.meta.glob("./cookies/*.json", { eager: true }) as Record<string, any>;
 const get = (o: any, k: string) => k.split(".").reduce((a, p) => (a == null ? a : a[p]), o);
 /** Date the cookie policy was last updated (ISO, UTC). */
-export const COOKIE_POLICY_DATE = "2026-10-29";
+export const COOKIE_POLICY_DATE = "2026-12-03";
 /** Bump when the policy changes materially; stored choices with an older version are asked again. */
 export const CONSENT_VERSION = 1;
 /** Stored choices older than this are asked again. */
