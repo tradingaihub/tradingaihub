@@ -27,5 +27,5 @@ export function recentChanges(opts: { kinds?: string[]; days?: number } = {}): R
 }
 /** Tools that are Verified now and changed recently (home "Recently verified"). */
 export const recentlyVerified = (n = 10) => recentChanges().filter((r) => isVerified(r.tool)).slice(0, n);
-/** Tools first listed in the latest 14 days of snapshots (home "New this week"). */
-export const newThisWeek = (n = 10) => recentChanges({ kinds: ["new", "launch"], days: 14 }).slice(0, n);
+/** Tools first listed in the latest 14 days of snapshots (home "Recently added"). */
+export const recentlyAdded = (n = 10) => recentChanges({ kinds: ["new", "launch"], days: 14 }).slice(0, n);

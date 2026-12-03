@@ -218,8 +218,8 @@
   "recent": "Recently updated",
   "h1sep": ",",
   "recentlyVerified": "Recently verified",
-  "newThisWeek": "New this week",
-  "allNew": "All new and updated tools"
+  "allNew": "All new and updated tools",
+  "recentlyAdded": "Recently added"
  },
  "tools": {
   "title": "All finance & trading AI tools",
