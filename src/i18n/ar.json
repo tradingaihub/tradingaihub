@@ -265,7 +265,7 @@
  },
  "perm": {
   "readOnly": "قراءة فقط",
-  "changesRecords": "يعدّל السجلات",
+  "changesRecords": "يعدّل السجلات",
   "placesOrders": "يضع أوامر",
   "movesMoney": "ينقل الأموال",
   "notDocumented": "غير موثّق",
