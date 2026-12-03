@@ -2,6 +2,7 @@
 // Windows are measured from the newest snapshot, not from the build clock, so a rebuild with no new data changes nothing.
 import changelog from "../../data/changelog.json";
 import { tools, isHighRisk, isVerified } from "./data";
+import { selectRecentlyVerified } from "./recent-verified";
 
 export type Recent = { id: string; date: string; kind: "new" | "launch" | "release" | "status"; to?: string; tool: any };
 const KINDS = new Set(["new", "launch", "release", "status"]);
@@ -27,6 +28,7 @@ export function recentChanges(opts: { kinds?: string[]; days?: number } = {}): R
 }
 /** Home "Recently verified": only a status change to verified, and only if the tool is still Verified now. */
 export const recentlyVerified = (n = 10) =>
-  recentChanges({ kinds: ["status"] }).filter((r) => r.to === "verified" && isVerified(r.tool)).slice(0, n);
+  selectRecentlyVerified(recentChanges({ kinds: ["status"] }), isVerified, n);
+export { selectRecentlyVerified } from "./recent-verified";
 /** Tools first listed in the latest 14 days of snapshots (home "Recently added"). */
 export const recentlyAdded = (n = 10) => recentChanges({ kinds: ["new", "launch"], days: 14 }).slice(0, n);

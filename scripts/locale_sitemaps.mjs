@@ -11,11 +11,11 @@ const pages = walk(dist).filter((f) => f.endsWith("/index.html")).map((f) => "/"
   // noindex pages (blog drafts in a BLOG_DRAFTS=1 preview, tag pages with only drafts) are never listed.
   .filter((p) => !/<meta name="robots" content="noindex/.test(readFileSync(join(dist, p.slice(1), "index.html"), "utf8")));
 // Staging (data/sitemap-stage.json): full locales list every page; partial locales list hubs, compare pages and their native tools;
-// hub-only locales list home, /tools/, /categories/ and /category/*. Utility and blog tag pages are listed nowhere. Pages stay live.
+// hub-only locales list home, /tools/, /categories/, /category/* and /new/. Utility and blog tag pages are listed nowhere. Pages stay live.
 const stage = JSON.parse(readFileSync("data/sitemap-stage.json", "utf8"));
 const fullLocales = process.env.SITEMAP_FULL_LOCALES ? process.env.SITEMAP_FULL_LOCALES.split(",").map((x) => x.trim()).filter(Boolean) : stage.full;
 const isExcluded = (b) => stage.excludePaths.includes(b) || stage.excludePrefixes.some((x) => b.startsWith(x));
-const isHub = (b) => b === "/" || b === "/tools/" || b === "/categories/" || b.startsWith("/category/");
+const isHub = (b) => b === "/" || b === "/tools/" || b === "/categories/" || b.startsWith("/category/") || b === "/new/";
 const listed = (c, b) => {
   if (isExcluded(b)) return false;
   if (fullLocales.includes(c)) return true;
