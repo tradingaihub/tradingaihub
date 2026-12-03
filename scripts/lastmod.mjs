@@ -18,6 +18,12 @@ const git = (...a) => execFileSync("git", a, { encoding: "utf8", maxBuffer: 256 
 export function toolLastmods(buildDate, file = "data/tools.json") {
   const out = {};
   try {
+    // A shallow clone only has the tip commit, so every tool would be stamped with that date.
+    // Omit lastmod in that case (valid in the sitemap protocol) rather than inventing a batch date.
+    if (git("rev-parse", "--is-shallow-repository").trim() === "true") {
+      console.warn("lastmod: git clone is shallow; omitting tool lastmod dates");
+      return out;
+    }
     const commits = git("log", "--format=%H %cs", "--", file).trim().split("\n").filter(Boolean).map((l) => l.split(" "));
     if (!commits.length) return out;
     const snaps = commits.map(([h, d]) => ({ d, m: maps(JSON.parse(git("show", `${h}:${file}`))) }));
