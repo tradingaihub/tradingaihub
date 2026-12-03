@@ -20,3 +20,5 @@
 @media print{.ck-bar{display:none}}
 .cktable{width:100%;border-collapse:collapse;font-size:.875rem}.cktable th,.cktable td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}.cktable th{background:var(--panel2)}
 .cktable code{white-space:nowrap}
+
+[data-ck-open][hidden],[data-ck-sep][hidden]{display:none}

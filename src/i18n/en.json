@@ -441,7 +441,7 @@
   "draft": "Draft — to be reviewed before launch.",
   "p1": "{site} is a static website. We do not require accounts and do not set advertising cookies. Your language and theme choices are stored only in your browser (localStorage).",
   "collect": "What we collect",
-  "c1": "Privacy-friendly, cookie-less aggregate analytics (page views, referrers, country).",
+  "c1": "With your consent, privacy-friendly, cookie-less aggregate analytics (page views, referrers, country).",
   "c2": "Information you send us when you submit a tool or contact us (for example your name, email and tool details).",
   "use": "How we use it",
   "useP": "To review submissions and contact you about your listing. We don't sell personal data.",

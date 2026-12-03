@@ -6,4 +6,4 @@ const { lang } = Astro.props;
 const { p } = useT(lang);
 const ck = useCookieT(lang);
 ---
-<p class="ck-links"><a href={p("/cookies/")}>{ck("b.policy")}</a><span aria-hidden="true"> · </span><button type="button" class="ck-linkbtn" data-ck-open aria-controls="ck-bar">{ck("b.settings")}</button></p>
+<p class="ck-links"><a href={p("/cookies/")}>{ck("b.policy")}</a><span aria-hidden="true" data-ck-sep hidden> · </span><button type="button" class="ck-linkbtn" data-ck-open aria-controls="ck-bar" hidden>{ck("b.settings")}</button></p>

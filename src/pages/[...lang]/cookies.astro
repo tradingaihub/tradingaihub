@@ -49,7 +49,8 @@ const rows = [
   <h2>{t("cookies.affH")}</h2><p>{t("cookies.affP")}</p>
   <p>{pBefore}<a href={p("/privacy/")}>{t("cookies.privacyLink")}</a>{pAfter}</p>
   <h2>{ck("pg.manageH")}</h2><p>{ck("pg.manageP")}</p>
-  <p><button type="button" class="btn" data-ck-open aria-controls="ck-bar">{ck("pg.manageBtn")}</button></p>
-  <h2>{ck("pg.contactH")}</h2><p>{cBefore}<a href={`mailto:${email}?subject=Cookies`} dir="ltr">{email}</a>{cAfter}</p>
+  <p>{t("cookies.manageP")}</p>
+  <p><button type="button" class="btn" data-ck-open aria-controls="ck-bar" hidden>{ck("pg.manageBtn")}</button></p>
+  <h2>{ck("pg.contactH")}</h2><p>{cBefore}<a href={`mailto:${email}?subject=${encodeURIComponent(String(ck("pg.title")))}`} dir="ltr">{email}</a>{cAfter}</p>
 </div>
 </Base>
