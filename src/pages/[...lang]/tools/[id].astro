@@ -46,10 +46,15 @@ const hasFunds = caps.includes("moves_funds");
 const capNote = hasLive && hasFunds ? "tool.liveFundsNote" : hasLive ? "tool.liveTradingNote" : hasFunds ? "tool.movesFundsNote" : null;
 const metaFull = `${tool.name}: ${desc} ${t("tool.descSuffix")}`;
 // Keep the status/pricing suffix only when the whole line fits in a search snippet; otherwise lead with the description.
-const metaDesc = Array.from(metaFull).length <= DESC_MAX ? metaFull : `${tool.name}: ${desc}`;
 const typ = t(`type.${tool.type}`);
 const catLabel = lang === "en" ? cshort.toLowerCase() : cshort;
-const pageTitle = fitToolTitle(tool.name, typ, catLabel, t("tool.titleFor", { type: typ, cat: catLabel }), SITE.name);
+// Optional seo_title: a short page title that already fits with " | TradingAIHub". It wins so the tool name is never truncated.
+const pageTitle = tool.seo_title
+  ? `${tool.seo_title} | ${SITE.name}`
+  : fitToolTitle(tool.name, typ, catLabel, t("tool.titleFor", { type: typ, cat: catLabel }), SITE.name);
+const metaDesc = tool.seo_title
+  ? desc
+  : (Array.from(metaFull).length <= DESC_MAX ? metaFull : `${tool.name}: ${desc}`);
 ---
 <Base title={pageTitle} fitted description={metaDesc} jsonld={ld} og={`tool-${tool.id}`} lang={lang}>
 <div class="wrap page">
