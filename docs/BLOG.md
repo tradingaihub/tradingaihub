@@ -50,4 +50,4 @@ Moderation rules are in the repo README and Code of Conduct (Contributor Covenan
 
 ## Seed posts (Nov 2026)
 
-`read-an-s1-with-sec-edgar-apis-and-ai`, `weekly-verification-report-2026-11-09`, `occ-ai-agent-risk-tiers-trading-agents`, `brokers-ai-agents-mcp-permissions`, `free-api-and-mcp-server-for-finance-ai-tools`, `official-vs-community-finance-mcp-servers`, `we-re-check-104-finance-ai-tools-every-week`. Converted from `/workspace/growth/blog/` and `outreach/crossposts/article-3.md`: our frontmatter, the fixed byline, links to tradingaihub.com made internal (so the build checks them), wording unchanged.
+`read-an-s1-with-sec-edgar-apis-and-ai`, `weekly-verification-report-2026-11-09`, `occ-ai-agent-risk-tiers-trading-agents`, `brokers-ai-agents-mcp-permissions`, `free-api-and-mcp-server-for-finance-ai-tools`, `official-vs-community-finance-mcp-servers`, `we-re-check-104-finance-ai-tools-every-week`. Converted from the editorial drafts: our frontmatter, the fixed byline, links to tradingaihub.com made internal (so the build checks them), wording unchanged.

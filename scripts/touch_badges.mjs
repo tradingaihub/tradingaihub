@@ -9,7 +9,15 @@
 // not horizontally overflowed (scrollWidth <= clientWidth). An open tip must stay inside the viewport vertically
 // too (top >= 0, bottom <= vh), including when its badge is parked near the bottom of the 375x667 viewport.
 // Network: /api/click and tradingview.com are aborted (no beacons, no partner hits). Exit code 1 on any failure.
-const PW = process.env.PW_CORE || "/workspace/qa/visual-2026-11-11/node_modules/playwright-core/index.mjs";
+import { createRequire } from "node:module";
+import { existsSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const fromPkg = () => { try { return createRequire(import.meta.url).resolve("playwright-core", { paths: [root] }); } catch { return null; } };
+const fromLocal = ["index.mjs", "index.js"].map((f) => join(root, "node_modules/playwright-core", f)).find(existsSync);
+const PW = process.env.PW_CORE || fromLocal || fromPkg();
+if (!PW) { console.error("playwright-core not found: set PW_CORE or install devDependencies"); process.exit(1); }
 const { chromium } = await import(PW);
 const BASE = (process.env.BASE || "https://tradingaihub.com").replace(/\/$/, "");
 const LOCALES = (process.env.LOCALES || "en,he,es,pt,de,fr,ja,ko,zh,hi,tr,ar,ru").split(",");
