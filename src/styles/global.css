@@ -180,3 +180,6 @@ aside.partner .partner-tag{position:relative;z-index:2}
 .comments{max-width:740px;margin-top:28px}.comments-note{color:var(--muted);font-size:14px}.comments-act{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .comments .giscus{margin-top:12px}
 .blog-community{margin:22px 0;padding:14px 18px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius)}.blog-community h2{margin:0 0 6px;font-size:17px}.blog-community p{margin:0}
+.linklist{list-style:none;padding:0;margin:0 0 8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px 18px}
+.linklist time{color:var(--muted);font-size:.875rem;margin-inline-start:6px}
+.langlinks{margin-top:18px}

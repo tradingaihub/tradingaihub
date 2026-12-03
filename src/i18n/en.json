@@ -39,7 +39,8 @@
   "fullDisclaimer": "Full disclaimer",
   "short": "Not investment advice. Some links are partner links and may earn us a commission.",
   "cookies": "Cookies",
-  "getFeatured": "Get featured"
+  "getFeatured": "Get featured",
+  "new": "New and updated"
  },
  "common": {
   "copy": "Copy",
@@ -215,7 +216,10 @@
   "boardNote": "Most-starred verified tools, re-checked {date}.",
   "grabBadge": "Tool makers: grab your free badge",
   "recent": "Recently updated",
-  "h1sep": ","
+  "h1sep": ",",
+  "recentlyVerified": "Recently verified",
+  "newThisWeek": "New this week",
+  "allNew": "All new and updated tools"
  },
  "tools": {
   "title": "All finance & trading AI tools",
@@ -306,7 +310,8 @@
   "movesFundsNote": "Can move funds — use sandbox mode or scoped keys",
   "deprecatedNote": "Deprecated by the vendor. See the replacement docs.",
   "more": "More in {cat}",
-  "pricingDataNote": "Pricing details are quoted in English from the vendor's page."
+  "pricingDataNote": "Pricing details are quoted in English from the vendor's page.",
+  "otherLangs": "Also in:"
  },
  "checks": {
   "repo reachable": "repo reachable",
@@ -788,5 +793,19 @@
  "risk": {
   "banner": "Not recommended by TradingAIHub — high risk: memecoins / own token / copy-trading",
   "noBadge": "High-risk listings are not eligible for the Verified badge."
+ },
+ "new": {
+  "title": "New and updated tools",
+  "desc": "Finance AI tools added or changed in the last 30 days, with dates: new listings, releases and status changes.",
+  "lead": "Tools added or changed in the last 30 days. Each links to its page with the current status.",
+  "added": "Added",
+  "updated": "Updated",
+  "empty": "Nothing new in the last 30 days.",
+  "k": {
+   "new": "New listing",
+   "launch": "Launched",
+   "release": "New release",
+   "status": "Status: {status}"
+  }
  }
 }

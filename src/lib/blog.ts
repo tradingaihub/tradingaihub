@@ -87,7 +87,7 @@ export const postUrl = (p: Post) => `${SITE.url}/blog/${p.slug}/`;
 /** rel=canonical for the post: its own URL unless frontmatter canonical says it was first published elsewhere. */
 export const canonicalOf = (p: Post) => p.canonical ?? postUrl(p);
 
-const STATIC = ["/", "/tools/", "/categories/", "/compare/", "/blog/", "/about/", "/disclaimer/", "/privacy/", "/terms/", "/weekly/", "/badges/", "/verification/", "/submit/", "/accessibility/", "/advertise/", "/security/", "/developers/",
+const STATIC = ["/", "/new/", "/tools/", "/categories/", "/compare/", "/blog/", "/about/", "/disclaimer/", "/privacy/", "/terms/", "/weekly/", "/badges/", "/verification/", "/submit/", "/accessibility/", "/advertise/", "/security/", "/developers/",
   "/compare/best-ai-tools-for-stock-analysis/", "/compare/best-ai-tools-for-options-trading/"];
 const PAGES = new Set([
   ...STATIC, ...tools.map((t) => `/tools/${t.id}/`), ...CATEGORIES.map((c) => `/category/${c.slug}/`), ...COMPARISONS.map((c) => `/compare/${c.slug}/`),

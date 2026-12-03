@@ -39,7 +39,8 @@
   "fullDisclaimer": "Vollständiger Haftungsausschluss",
   "short": "Keine Anlageberatung. Einige Links sind Partnerlinks, für die wir eine Provision erhalten können.",
   "cookies": "Cookies",
-  "getFeatured": "Ihr Tool vorstellen"
+  "getFeatured": "Ihr Tool vorstellen",
+  "new": "Neu und aktualisiert"
  },
  "common": {
   "copy": "Kopieren",
@@ -214,7 +215,10 @@
   "boardNote": "Geprüfte Tools mit den meisten Sternen, geprüft am {date}.",
   "grabBadge": "Entwickler: Holen Sie sich Ihr kostenloses Badge",
   "recent": "Kürzlich aktualisiert",
-  "h1sep": ","
+  "h1sep": ",",
+  "recentlyVerified": "Zuletzt geprüft",
+  "newThisWeek": "Neu diese Woche",
+  "allNew": "Alle neuen und aktualisierten Tools"
  },
  "tools": {
   "title": "Alle KI-Tools für Finanzen und Trading",
@@ -305,7 +309,8 @@
   "movesFundsNote": "Kann Gelder bewegen — nutzen Sie den Sandbox-Modus oder Schlüssel mit eingeschränkten Rechten",
   "deprecatedNote": "Vom Anbieter als veraltet gekennzeichnet. Siehe die Ersatzdokumentation.",
   "more": "Mehr in {cat}",
-  "pricingDataNote": "Preisdetails werden auf Englisch von der Anbieterseite zitiert."
+  "pricingDataNote": "Preisdetails werden auf Englisch von der Anbieterseite zitiert.",
+  "otherLangs": "Auch auf:"
  },
  "checks": {
   "repo reachable": "Repository erreichbar",
@@ -787,5 +792,19 @@
  "risk": {
   "banner": "Von TradingAIHub nicht empfohlen — hohes Risiko: Memecoins / eigener Token / Copy-Trading",
   "noBadge": "Hochrisiko-Einträge erhalten das Verified-Abzeichen nicht."
+ },
+ "new": {
+  "title": "Neue und aktualisierte Tools",
+  "desc": "KI-Tools für Finanzen, die in den letzten 30 Tagen hinzukamen oder sich änderten, mit Datum: neue Einträge, Releases und Statusänderungen.",
+  "lead": "Tools, die in den letzten 30 Tagen hinzukamen oder sich geändert haben. Jedes verlinkt auf seine Seite mit dem aktuellen Status.",
+  "added": "Hinzugefügt",
+  "updated": "Aktualisiert",
+  "empty": "In den letzten 30 Tagen gab es nichts Neues.",
+  "k": {
+   "new": "Neuer Eintrag",
+   "launch": "Gestartet",
+   "release": "Neues Release",
+   "status": "Status: {status}"
+  }
  }
 }

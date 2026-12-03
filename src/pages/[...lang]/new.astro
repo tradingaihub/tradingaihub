@@ -1,0 +1,23 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE } from "../../config";
+import { recentChanges } from "../../lib/recent";
+import { langParams, useT } from "../../i18n";
+export function getStaticPaths() { return langParams().map((params) => ({ params })); }
+const lang = Astro.params.lang ?? "en"; const { t, p } = useT(lang);
+const rows = recentChanges({ days: 30 });
+const added = rows.filter((r) => r.kind === "new" || r.kind === "launch");
+const updated = rows.filter((r) => r.kind === "release" || r.kind === "status");
+const label = (r: any) => r.kind === "status" && r.to ? t("new.k.status", { status: t(`status.${r.to}`)?.[0] ?? r.to }) : t(`new.k.${r.kind}`);
+const ld = [{ "@context": "https://schema.org", "@type": "ItemList", name: t("new.title"), itemListElement: rows.map((r, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}${p(`/tools/${r.id}/`)}`, name: r.tool.name })) }];
+---
+<Base title={t("new.title")} description={t("new.desc")} jsonld={ld} lang={lang}>
+<div class="wrap page">
+  <div class="crumbs"><a href={p("/")}>{t("common.home")}</a> / {t("new.title")}</div>
+  <h1>{t("new.title")}</h1>
+  <p class="note">{t("new.lead")}</p>
+  {rows.length === 0 && <p>{t("new.empty")}</p>}
+  {added.length > 0 && <><h2 class="sec">{t("new.added")}</h2><ul class="linklist">{added.map((r) => <li><a href={p(`/tools/${r.id}/`)}>{r.tool.name}</a> <time datetime={r.date}>{r.date}</time> · {label(r)}</li>)}</ul></>}
+  {updated.length > 0 && <><h2 class="sec">{t("new.updated")}</h2><ul class="linklist">{updated.map((r) => <li><a href={p(`/tools/${r.id}/`)}>{r.tool.name}</a> <time datetime={r.date}>{r.date}</time> · {label(r)}</li>)}</ul></>}
+</div>
+</Base>
