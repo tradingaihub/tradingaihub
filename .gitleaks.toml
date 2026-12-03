@@ -1,5 +1,9 @@
-# Extends the default rules. The allowlist covers the public Cloudflare Web Analytics
-# beacon token (a frontend site token shipped in the page, not an API secret).
+# Extends the default rules.
+# The allowlist covers the public Cloudflare Web Analytics beacon token (a frontend
+# site token shipped in the page, not an API secret). Only CookieBanner.astro still
+# carries that token; Base.astro no longer does, so it is not allowlisted.
+# The ntfy rule flags a hardcoded topic in an ntfy URL or a YAML/JSON assignment;
+# environment-variable expansions are ignored.
 title = "tradingaihub"
 
 [extend]
@@ -10,10 +14,15 @@ description = "Public Cloudflare Web Analytics beacon token (frontend site token
 condition = "AND"
 paths = [
   '''(^|/)src/components/CookieBanner\.astro$''',
-  '''(^|/)src/layouts/Base\.astro$''',
 ]
 regexTarget = "line"
 regexes = [
   '''CF_BEACON_TOKEN''',
   '''data-cf-beacon''',
 ]
+
+[[rules]]
+id = "ntfy-hardcoded-topic"
+description = "Hardcoded ntfy topic; topics must come from a secret or environment variable, not an inline URL or assignment"
+regex = '''(?i)(?:(?:https?://)?ntfy\.[^/\s\"']+/|NTFY_TOPIC(?:_NEW)?\s*[:=]\s*['\"]?)([A-Za-z0-9_-]{16,64})'''
+tags = ["secret", "ntfy"]

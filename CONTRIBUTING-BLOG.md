@@ -1,6 +1,6 @@
 # Writing for the TradingAIHub blog
 
-For Growth and anyone else writing posts. **Every post goes through a pull request and QA before it goes live.** Nothing is published by pushing to `main` directly, and nothing is published from a CMS.
+For anyone writing posts. **Every post goes through a pull request and a review before it goes live.** Nothing is published by pushing to `main` directly, and nothing is published from a CMS.
 
 ## 1. Create the post
 
@@ -43,7 +43,7 @@ npm run test:blog                  # checks the draft handling
 ## 4. Open the PR
 
 - Open a PR titled `blog: <title>`. Leave `draft: true` in place until the content is approved.
-- QA reviews facts, links, partner disclosure, the OG card and the rendered page on the preview deploy (`npx wrangler pages deploy dist --project-name=tradingaihub --branch=<branch>`).
+- A reviewer checks facts, links, partner disclosure, the OG card and the rendered page on the preview deploy (`npx wrangler pages deploy dist --project-name=tradingaihub --branch=<branch>`).
 - After approval, set `draft: false` (or delete the line) in the same PR. CI and the build gates have to pass: check_aff, OG, sitemaps and tests.
 - A maintainer merges and deploys. Merging is what publishes the post. It then shows up on `/blog/`, `/blog/rss.xml`, `sitemap-en.xml` and `llms.txt`.
 
