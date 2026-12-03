@@ -4,6 +4,8 @@ import "../styles/global.css";
 import A11yWidget from "../components/A11yWidget.astro";
 import { useA11yT } from "../i18n/a11y";
 import FeaturedOn from "../components/FeaturedOn.astro";
+import CookieBanner from "../components/CookieBanner.astro";
+import CookieLinks from "../components/CookieLinks.astro";
 import { SITE } from "../config";
 import { LOCALES, CODES, useT, basePath, pathFor, localeOf } from "../i18n";
 // `langs`: locales this page exists in (default: all). English-only pages (blog posts) pass ["en"] so hreflang and the language
@@ -92,6 +94,7 @@ const at = useA11yT(lang);
     </details>
   </div>
 </div></header>
+<CookieBanner lang={lang} />
 <main id="content" tabindex="-1"><Fragment set:html="<!--email_off-->" /><slot /><Fragment set:html="<!--/email_off-->" /></main>
 <footer class="site"><div class="wrap">
   <div class="cols">
@@ -102,6 +105,7 @@ const at = useA11yT(lang);
     <div><b>{t("footer.api")}</b><br/><a href="/developers/" hreflang={lang === "en" ? undefined : "en"}>{t("footer.apiDocs")}</a><br/><a href="/api/openapi.json">OpenAPI</a> · <a href="/llms.txt">llms.txt</a></div>
   </div>
   <p class="disclaimer"><Fragment set:html={t("footer.disclaimer", { site: SITE.name })} /> <a href={p("/disclaimer/")}>{t("footer.fullDisclaimer")}</a></p>
+  <CookieLinks lang={lang} />
   <FeaturedOn lang={lang} />
 </div></footer>
 <A11yWidget lang={lang} />
@@ -193,6 +197,5 @@ document.addEventListener("click",function(e){document.querySelectorAll("details
   document.addEventListener("click",on,true);document.addEventListener("auxclick",on,true);
 })();
 </script>
-    <!-- Cloudflare Web Analytics (cookieless) -->
-    <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "cde00777b33549fd85679e7d4c050fc6"}'></script>
+    <!-- Cloudflare Web Analytics (cookieless) is loaded by CookieBanner (below the header) only after the visitor clicks Accept. -->
   </body></html>
