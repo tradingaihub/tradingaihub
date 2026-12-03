@@ -18,6 +18,7 @@ import { SITE } from "../../../config";
 import { tools, catBySlug, snippets, pkgOf, starsOf, lastCommit, fmtStars, isHighRisk, isVerified, publicStatus } from "../../../lib/data";
 import { softwareLd } from "../../../lib/jsonld";
 import { langParams, useT } from "../../../i18n";
+import SchwabPilotSection from "../../../components/SchwabPilotSection.astro";
 export function getStaticPaths() { return langParams().flatMap((lp) => tools.map((t) => ({ params: { ...lp, id: t.id }, props: { tool: t } }))); }
 const lang = Astro.params.lang ?? "en"; const { t, p, desc: dsc, installLead } = useT(lang);
 const { tool } = Astro.props; const v = tool.verification; const cat = catBySlug[tool.category];
@@ -61,6 +62,7 @@ const metaDesc = `${tool.name}: ${desc} ${t("tool.descSuffix")}`;
   {partnerPath && <PartnerCTA variant="tool" lang={lang} path={partnerPath} />}
   {mentionsTV && <TradingView context="integration" lang={lang} />}
   <Share path={p(`/tools/${tool.id}/`)} text={`${tool.name} — ${isVerified(tool) ? t("tool.shareVerified") : t("tool.shareStatus")} ${t("tool.on")} ${SITE.name}`} lang={lang} />
+  {tool.id === "schwab-mcp" && <SchwabPilotSection />}
   <div class="two">
     <div>
       {tool.install_lead?.url && (
