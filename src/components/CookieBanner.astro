@@ -47,7 +47,8 @@ const CF_BEACON_TOKEN = "cde00777b33549fd85679e7d4c050fc6";
   bar.addEventListener("keydown",function(e){if(e.key==="Escape"&&window.__ckReturn&&read()){var back=window.__ckReturn;hide();back.focus();window.__ckReturn=null}});
   document.addEventListener("click",function(e){var o=e.target.closest("[data-ck-open]");if(!o)return;e.preventDefault();window.__ckReturn=o;show(true)});
   /* Settings buttons need JS: they stay hidden until this script runs. */
-  function unhide(){document.querySelectorAll("[data-ck-open],[data-ck-sep]").forEach(function(e){e.hidden=false})}
+  function clearCta(){if(!bar||bar.hidden)return;setH();var box=document.querySelector("aside.partner"),cta=document.querySelector("a.partner-btn")||box;if(!cta)return;var cr=cta.getBoundingClientRect(),br=bar.getBoundingClientRect(),pr=box?box.getBoundingClientRect():cr;if(cr.height<=0||br.height<=0)return;if(cr.top>=window.innerHeight||cr.bottom<=0)return;var bottom=Math.max(cr.bottom,pr.bottom);var delta=Math.ceil(bottom-br.top+8);if(delta>0){try{window.scrollBy({top:delta,left:0,behavior:"auto"})}catch(e){window.scrollBy(0,delta)}setH()}}
+  function unhide(){document.querySelectorAll("[data-ck-open],[data-ck-sep]").forEach(function(e){e.hidden=false});clearCta()}
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",unhide);else unhide();
   var c=read();
   if(!NEED){loadAnalytics();if(!c)show(false)}

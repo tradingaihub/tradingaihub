@@ -1,7 +1,8 @@
 /* Cookie consent bar: fixed floating card at the bottom, visually distinct from the header.
    Only the bar surface is translucent (rgba background + backdrop-filter); text and buttons stay
    fully opaque, with no opacity on the container. html.ck-open reserves body padding-bottom via
-   --ck-h (set by the banner script) so the card does not cover page CTAs. The bar is position:fixed,
+   --ck-h (set by the banner script) so the card does not cover page CTAs.
+   Below 720px the card is compact (3-line text, 44px actions) so above-the-fold CTAs stay visible. The bar is position:fixed,
    so showing it does not reflow content above. Accept stays green; Reject is a neutral grey. Both keep the same size and weight. */
 .ck-bar{position:fixed;z-index:50;bottom:12px;inset-inline:12px;width:auto;max-width:42rem;margin-inline:auto;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 8px 28px rgba(15,23,42,.18);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(min-width:720px){.ck-bar{inset-inline-start:12px;inset-inline-end:auto;width:min(42rem,calc(100% - 24px));margin-inline:0}}
@@ -26,7 +27,14 @@ html.ck-open body{padding-bottom:var(--ck-h,0px)}
 .ck-links a{text-decoration:underline;text-underline-offset:2px}
 .ck-linkbtn{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
 .ck-linkbtn:hover{color:var(--text)}
-@media(max-width:640px){.ck-in{padding:8px 12px;gap:6px 10px}.ck-text{flex-basis:100%;font-size:.8125rem;line-height:1.4}.ck-act{width:100%}.ck-btn{flex:1 1 0;min-width:0;white-space:normal;padding:7px 10px}}
+html.ck-open aside.partner,html.ck-open a.partner-btn{scroll-margin-bottom:calc(var(--ck-h,0px) + 8px)}
+@media(max-width:719px){
+  .ck-bar{bottom:8px}
+  .ck-in{padding:6px 10px;gap:4px 8px}
+  .ck-text{flex-basis:100%;font-size:13px;line-height:1.3;max-height:3.9em;overflow-y:auto}
+  .ck-act{width:100%;gap:6px}
+  .ck-btn{flex:1 1 0;min-width:0;min-height:44px;white-space:normal;padding:6px 8px;font-size:13px}
+}
 @media print{.ck-bar{display:none}}
 .cktable{width:100%;border-collapse:collapse;font-size:.875rem}.cktable th,.cktable td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}.cktable th{background:var(--panel2)}
 .cktable code{white-space:nowrap}
