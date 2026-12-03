@@ -2321,7 +2321,7 @@
     "name": "Fair Value Calculator MCP",
     "type": "mcp",
     "category": "research-filings",
-    "description": "Official hosted MCP for Fair Value Calculator: model fair value, valuation status and quality score for 40,000+ listed stocks. Verdict, screening and portfolio-check tools are read-only research; watchlist tools can change a signed-in account's watchlist. A free account (OAuth) is enough; Pro adds exact fair values and higher limits.",
+    "description": "Official hosted MCP for Fair Value Calculator: model fair value, valuation status and quality score for 40,000+ listed stocks. Verdict, screening and portfolio-check tools are read-only research; watchlist tools can change a signed-in account's watchlist. A free account (OAuth) is enough: fair value is always free, with 3 full verdicts a day; Pro raises that to 50 and adds alerts and a larger watchlist.",
     "repo": "https://github.com/petz00711/fair-value-calculator-mcp",
     "homepage": "https://www.fairvalue-calculator.com/",
     "docs": "https://www.fairvalue-calculator.com/mcp",
@@ -2329,11 +2329,11 @@
     "official": true,
     "pricing": {
       "model": "freemium",
-      "free_tier": "Free account (OAuth); monthly verdict limits",
+      "free_tier": "Free account (OAuth); fair value is free, 3 full verdicts a day",
       "paid_from": "$9.90/mo",
-      "details": "Pro is $1 for the first month, then $9.90/mo or $99/year. Free accounts get verdict tools with monthly limits; exact fair values, comparisons of up to five stocks, alerts and watchlist suggestions are part of Pro.",
+      "details": "Pro is $1 for the first month, then $9.90/mo or $99/year. Fair value and quality for every stock, and Compare stocks, are free. Free accounts get 3 full verdicts a day; Pro gets 50, plus alerts and a larger watchlist.",
       "source": "https://www.fairvalue-calculator.com/pro",
-      "checked": "2026-11-18"
+      "checked": "2026-12-03"
     },
     "remote_mcp_url": "https://www.fairvalue-calculator.com/mcp"
   },
@@ -3173,7 +3173,7 @@
     "name": "Fair Value Calculator Skills",
     "type": "skill",
     "category": "research-filings",
-    "description": "Official agent skills for the hosted Fair Value Calculator MCP: stock check, portfolio check, market check, watchlist check and a tool guide. They report fair value per share, distance to the price and quality score for 40,000+ stocks as model estimates, not as buy or sell calls. Watchlist changes need a yes for each change. The skills are free (CC BY 4.0); the MCP tools they use need a free account, with monthly limits. Pro is $1 for the first month, then $9.90/month or $99/year.",
+    "description": "Official Fair Value Calculator skills: stock, portfolio, market, watchlist, tool guide. Model estimates, not buy/sell calls; a yes per change. Free (CC BY 4.0).",
     "repo": "https://github.com/petz00711/fair-value-calculator-mcp/tree/main/plugins/fair-value-calculator/skills",
     "homepage": "https://www.fairvalue-calculator.com/",
     "docs": "https://www.fairvalue-calculator.com/mcp",
@@ -3181,13 +3181,14 @@
     "official": true,
     "pricing": {
       "model": "freemium",
-      "free_tier": "Skills are free (CC BY 4.0). A free MCP account (OAuth) has monthly verdict limits",
+      "free_tier": "Skills are free (CC BY 4.0). A free MCP account (OAuth) includes fair value and 3 full verdicts a day",
       "paid_from": "$9.90/mo",
-      "details": "The skills are free. The MCP tools they call need a free account; Pro is $1 for the first month, then $9.90/mo or $99/year. Free accounts get verdict tools with monthly limits; exact fair values, comparisons of up to five stocks, alerts and watchlist suggestions are part of Pro.",
+      "details": "The skills are free. The MCP tools they call need a free account; Pro is $1 for the first month, then $9.90/mo or $99/year. Fair value and quality for every stock, and Compare stocks, are free. Free accounts get 3 full verdicts a day; Pro gets 50, plus alerts and a larger watchlist.",
       "source": "https://www.fairvalue-calculator.com/pro",
       "checked": "2026-12-03"
     },
     "remote_mcp_url": null,
-    "repo_is_collection": true
+    "repo_is_collection": true,
+    "seo_title": "Fair Value Calculator Skills"
   }
 ]

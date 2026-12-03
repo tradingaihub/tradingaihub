@@ -603,7 +603,7 @@
   "options-trading-skills": "面向期权交易者的社区 Claude 技能：扫描器、希腊值、价差、PMCC 筛选、相关性和 IBKR 持仓报告。",
   "sure": "自托管个人理财应用（we-promise 维护的 Maybe Finance 社区分支）：账户、交易、预算和净资产，并提供官方 MCP 服务器和 REST API。",
   "coinboss-api": "官方加密衍生品与市场数据 REST API：清算、未平仓合约、资金费率、多空比和 ETF 资金流。仅提供市场数据；目前免费。",
-  "fair-value-calculator-mcp": "Fair Value Calculator 的官方托管 MCP：为 4 万多只上市股票提供模型公允价值、估值状态和质量评分。裁决、筛选和组合检查工具为只读研究；观察清单工具可更改已登录账户的清单。免费账户（OAuth）即可使用；Pro 提供精确公允价值和更高额度。",
+  "fair-value-calculator-mcp": "Fair Value Calculator 的官方托管 MCP：为 4 万多只上市股票提供模型公允价值、估值状态和质量评分。裁决、筛选和组合检查工具为只读研究；观察清单工具可更改已登录账户的清单。免费账户（OAuth）即可使用：公允价值始终免费，每天 3 次完整裁决；Pro 将上限提至 50 次，并提供提醒和更大的观察清单。",
   "lava-mcp": "Lava（熔岩）的官方托管 MCP 与 REST API：只读的 A 股与概念板块消息热度数据、结构化摘要，以及匿名化的机构 ID。不下达交易。",
   "dchub-mcp": "DC Hub 的官方托管 MCP：数据中心与能源情报，包括 300 多个市场的每日数据中心电力指数、电网、并网队列、光纤和容量。主要为研究和选址数据；不运营基础设施。",
   "siebly-agent-skills": "Siebly 开源 JavaScript/TypeScript 交易所 SDK 的代理技能，覆盖 Binance、Bybit、OKX、Gate、Bitget、KuCoin、Coinbase、Kraken、HTX 和 Hyperliquid。若用户提供 API 密钥，可以下实时订单；在明确选择实时模式之前，默认是演练（dry-run）。",
@@ -643,7 +643,7 @@
   "ine-mcp": "西班牙国家统计局（Instituto Nacional de Estadística，INE / Statistics Spain）官方提供的 MCP 服务器，对接该机构的公开 JSON API。助手可以查询官方统计操作和表格，并返回数据，同时附上官方 INE 表格的链接和所应用的筛选条件。覆盖范围为西班牙及其地区细分。工具描述为英文；数据标签为西班牙文，与 INE 发布的一致。文档记载目录共有 166 项操作（核查时其中 110 项有可用表格）。所有工具均为只读，数据公开，无需认证。文档说明托管端点将于稍后推出；目前该服务器通过 stdio 或 Streamable HTTP 在本地运行，来源为 https://github.com/es-ine/mcp（EUPL-1.2，Python 3.11+）。这是官方统计数据，不构成投资建议。",
   "seiche-mcp": "Seiche 官方提供的托管 MCP。Seiche 是 LiquiLens 的公共数据研究终端，聚焦美元融资和货币市场背景。无需登录即可连接 https://api.seiche.info/mcp。文档说明有八个公开研究工具无需认证：数据源权利状态、货币市场背景、市场工作台、全球市场背景、Gift City 背景、黄金库存与持有收益、研究网络和数据健康度。该产品涵盖美元融资、全球货币市场图谱、公开外汇参考序列、美元指数，以及相关的国债、信用、波动率和大宗商品佐证，并明确标注数据源的发布滞后和权利状态。厂商声明，只有当每项输入都是合格的公开数据源时才会提供读数，被暂缓的读数不会用平静值、零或最近已知值替代。旧版的预测、回测和衍生叙述工具，在数据源权利获得认定之前，文档说明对所有调用方均不通过 MCP 提供，但 Funding Pop 除外，它作为研究内容提供，并附有已发布的 skill 记录。该软件采用 AGPL-3.0-or-later 许可。状态更新描述的是数据源的新鲜度和权限，并非实时行情报价。这不构成投资建议。",
   "bytx-skills": "BYTtrade 官方提供的 MCP 服务器、CLI 和 Claude skills，用于在 bytx 交易所库上研究和交易加密货币永续合约。文档将工作流程分为八个步骤：从扫描永续合约、资金费率和未平仓量，到入场、出场、会话回放、仓位大小计算和限额检查，再到发送订单。默认是模拟交易，文档描述其使用交易所的实时订单簿和虚拟资金，无需 API 密钥，也无需注册。开源服务器在本地运行（例如使用 `uvx` 运行 `bytx-trader-mcp`，或 `pip install bytx-trader`）。`execute` 返回一张票据和一个一次性令牌；真实或模拟发送都需要 `confirm` 和明确的“是”，并会再次运行风险检查。厂商文档说明，该软件包不会发送真实订单，真实订单通过托管的 BYTtrade MCP 发送，同样只有在确认后才会进行。该软件采用 MIT 许可。加密货币交易，尤其是杠杆交易，存在较高的亏损风险。这不构成投资建议。",
-  "fair-value-calculator-skills": "Fair Value Calculator 托管 MCP 的官方智能体技能：个股检查、组合检查、市场检查、观察清单检查以及工具指南。以模型估计形式报告 4 万多只股票的每股公允价值、与价格的差距和质量评分，而非买卖建议。观察清单的每次更改都需要一次确认。技能本身免费（CC BY 4.0）；它们调用的 MCP 工具需要免费账户，并有每月限额。Pro 首月 $1，之后为每月 $9.90 或每年 $99。"
+  "fair-value-calculator-skills": "Fair Value Calculator 官方技能：个股、组合、市场、观察清单检查和工具指南。模型估计，非买卖建议。每次更改需确认。免费（CC BY 4.0）。"
  },
  "faq": {
   "title": "常见问题",
