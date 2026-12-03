@@ -1,0 +1,13 @@
+# Public Cloudflare Web Analytics beacon token (frontend site token, not an API secret).
+# Fingerprints of historical hits; history is not rewritten.
+289be4907fb3738c6536bf8a4a626a934a9bbfdd:src/components/CookieBanner.astro:generic-api-key:17
+39f53fb7242fdaeac36de8d82219abe5309dd892:src/components/CookieBanner.astro:generic-api-key:17
+10479c09ea0ab1b6297c46619d641778a3dc960f:src/layouts/Base.astro:generic-api-key:197
+2c7a5ee5f90d7d8545df665c80e557c39e669c2c:src/layouts/Base.astro:generic-api-key:197
+e3beca5b9219d0bc69feac51161935164ebd4f95:src/components/CookieBanner.astro:generic-api-key:17
+d8d8c490888524e4d68fbbe942f2bb2072e2f0bf:src/components/CookieBanner.astro:generic-api-key:17
+47bcedd6a64b8f0f2f8eca144250534c10aa4427:src/components/CookieBanner.astro:generic-api-key:17
+eb4f7a8004158aebd1466059a8243f56743fff07:src/components/CookieBanner.astro:generic-api-key:13
+3d8ac0a37d73aaeb802916e9717d074e3c4f5572:src/components/CookieBanner.astro:generic-api-key:13
+ae7f42ed6d78e94eb26adb740d2170a1e54d6c23:src/layouts/Base.astro:generic-api-key:71
+8e2a48a62aa4ef08e6e3438e4833f248ddabfd27:src/layouts/Base.astro:generic-api-key:71

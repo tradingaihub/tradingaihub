@@ -1,0 +1,19 @@
+# Extends the default rules. The allowlist covers the public Cloudflare Web Analytics
+# beacon token (a frontend site token shipped in the page, not an API secret).
+title = "tradingaihub"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Public Cloudflare Web Analytics beacon token (frontend site token)"
+condition = "AND"
+paths = [
+  '''(^|/)src/components/CookieBanner\.astro$''',
+  '''(^|/)src/layouts/Base\.astro$''',
+]
+regexTarget = "line"
+regexes = [
+  '''CF_BEACON_TOKEN''',
+  '''data-cf-beacon''',
+]
