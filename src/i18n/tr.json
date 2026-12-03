@@ -260,7 +260,16 @@
   "plans": "Planlar (yayımlanan)",
   "source": "Kaynak",
   "issues": "Notlar",
-  "category": "Kategori"
+  "category": "Kategori",
+  "accountPermissions": "Hesabınızda ne yapabilir?"
+ },
+ "perm": {
+  "readOnly": "Salt okunur",
+  "changesRecords": "Kayıtları değiştirir",
+  "placesOrders": "Emir iletir",
+  "movesMoney": "Para taşır",
+  "notDocumented": "Belgelenmemiş",
+  "checked": "{date} tarihinde kontrol edildi"
  },
  "tool": {
   "titleFor": "{cat} için {type}",

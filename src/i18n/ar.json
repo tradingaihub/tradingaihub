@@ -260,7 +260,16 @@
   "plans": "الخطط (المنشورة)",
   "source": "المصدر",
   "issues": "ملاحظات",
-  "category": "الفئة"
+  "category": "الفئة",
+  "accountPermissions": "ماذا يمكنه أن يفعل في حسابك؟"
+ },
+ "perm": {
+  "readOnly": "قراءة فقط",
+  "changesRecords": "يعدّל السجلات",
+  "placesOrders": "يضع أوامر",
+  "movesMoney": "ينقل الأموال",
+  "notDocumented": "غير موثّق",
+  "checked": "فُحص في {date}"
  },
  "tool": {
   "titleFor": "{type} لفئة {cat}",

@@ -260,7 +260,16 @@
   "plans": "Planes (publicados)",
   "source": "Fuente",
   "issues": "Notas",
-  "category": "Categoría"
+  "category": "Categoría",
+  "accountPermissions": "¿Qué puede hacer en su cuenta?"
+ },
+ "perm": {
+  "readOnly": "Solo lectura",
+  "changesRecords": "Modifica registros",
+  "placesOrders": "Coloca órdenes",
+  "movesMoney": "Mueve dinero",
+  "notDocumented": "No documentado",
+  "checked": "Revisado el {date}"
  },
  "tool": {
   "titleFor": "{type} para {cat}",

@@ -260,7 +260,16 @@
   "plans": "מסלולים (כפי שפורסמו)",
   "source": "מקור",
   "issues": "הערות",
-  "category": "קטגוריה"
+  "category": "קטגוריה",
+  "accountPermissions": "מה זה יכול לעשות בחשבון שלכם?"
+ },
+ "perm": {
+  "readOnly": "קריאה בלבד",
+  "changesRecords": "משנה רשומות",
+  "placesOrders": "מבצע פקודות",
+  "movesMoney": "מעביר כסף",
+  "notDocumented": "לא מתועד",
+  "checked": "נבדק {date}"
  },
  "tool": {
   "titleFor": "{type} ל{cat}",

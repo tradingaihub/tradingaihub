@@ -5,14 +5,17 @@ import Status from "../../../components/Status.astro";
 import Share from "../../../components/Share.astro";
 import Newsletter from "../../../components/Newsletter.astro";
 import { SITE } from "../../../config";
-import { isAff } from "../../../lib/aff";
+import { affUrl, isAff } from "../../../lib/aff";
 import AffTag from "../../../components/AffTag.astro";
 import { tools, COMPARISONS, pkgOf, fmtStars, starsOf, byStars, lastCommit, verificationReport as r } from "../../../lib/data";
+import DateInText from "../../../components/DateInText.astro";
 import { langParams, useT } from "../../../i18n";
+import { ACCOUNT_PERM_PAGES, permOf } from "../../../lib/accountPermissions";
 const TV: Record<string,any> = { "market-data-api-pricing": "charts", "best-stock-market-mcp-servers": "charts", "crypto-mcp-servers": "crypto", "trading-skills-for-claude": "backtest" };
 export function getStaticPaths() { return langParams().flatMap((lp) => COMPARISONS.map((c) => ({ params: { ...lp, slug: c.slug }, props: { slug: c.slug } }))); }
 const lang = Astro.params.lang ?? "en"; const { t, p } = useT(lang);
 const c = COMPARISONS.find((x) => x.slug === Astro.props.slug)!; const [title, intro] = t(`cmp.${c.slug}`);
+const showPerm = ACCOUNT_PERM_PAGES.has(c.slug);
 const list = tools.filter(c.filter).sort(byStars);
 const pageUrl = `${SITE.url}${p(`/compare/${c.slug}/`)}`;
 const ld = [{ "@context": "https://schema.org", "@type": "ItemList", name: title, url: pageUrl, numberOfItems: list.length, itemListElement: list.map((x, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE.url}${p(`/tools/${x.id}/`)}`, name: x.name })) },
@@ -31,10 +34,10 @@ const ld = [{ "@context": "https://schema.org", "@type": "ItemList", name: title
     <thead><tr><th>{t("th.api")}</th><th>{t("th.freeTier")}</th><th>{t("th.paidFrom")}</th><th>{t("th.plans")}</th><th>{t("th.status")}</th><th>{t("th.source")}</th></tr></thead>
     <tbody>{list.map((x) => <tr><td><a href={p(`/tools/${x.id}/`)}>{x.name}</a></td><td class="ltr" dir="ltr"><bdi dir="ltr">{x.pricing.free_tier}</bdi></td><td class="ltr" dir="ltr"><bdi dir="ltr">{x.pricing.paid_from ?? "—"}</bdi></td><td class="note ltr" dir="ltr" lang="en"><bdi dir="ltr">{x.pricing.details}</bdi></td><td><Status status={x.verification.status} lang={lang} /></td><td>{x.pricing.source ? <><a href={x.pricing.source} rel={isAff(x.pricing.source) ? "sponsored noopener" : "nofollow noopener"} target="_blank" aria-describedby={isAff(x.pricing.source) ? "aff-note" : undefined}>{t("compare.pricingPage")}</a><AffTag url={x.pricing.source} lang={lang} /></> : "—"}</td></tr>)}</tbody>
   </>) : (<>
-    <thead><tr><th>{t("th.tool")}</th><th>{t("th.type")}</th><th>{t("th.status")}</th><th>{t("th.stars")}</th><th>{t("th.lastCommit")}</th><th>{t("th.license")}</th><th>{t("th.install")}</th><th>{t("th.pricing")}</th></tr></thead>
-    <tbody>{list.map((x) => { const pk = pkgOf(x); return <tr><td><a href={p(`/tools/${x.id}/`)}>{x.name}</a>{x.official && <> <span class="badge off">{t("common.official")}</span></>}</td><td>{t(`type.${x.type}`)}</td><td><Status status={x.verification.status} lang={lang} /></td><td>{fmtStars(starsOf(x))}</td><td class="ltr" dir="ltr">{lastCommit(x) ?? "—"}</td><td class="ltr" dir="ltr">{x.license}</td><td class="note">{x.remote_mcp_url ? t("compare.hosted") : pk ? <bdi class="ltr" dir="ltr">{`${x.verification.npm ? "npm" : "PyPI"}: ${pk.name}`}</bdi> : x.type === "skill" ? t("compare.skillRepo") : t("compare.fromSource")}</td><td class="note ltr" dir="ltr"><bdi dir="ltr">{x.pricing.free_tier}</bdi></td></tr>; })}</tbody>
+    <thead><tr><th>{t("th.tool")}</th><th>{t("th.type")}</th>{showPerm && <th>{t("th.accountPermissions")}</th>}<th>{t("th.status")}</th><th>{t("th.stars")}</th><th>{t("th.lastCommit")}</th><th>{t("th.license")}</th><th>{t("th.install")}</th><th>{t("th.pricing")}</th></tr></thead>
+    <tbody>{list.map((x) => { const pk = pkgOf(x); const perm = showPerm ? permOf(x.id) : null; return <tr><td><a href={p(`/tools/${x.id}/`)}>{x.name}</a>{x.official && <> <span class="badge off">{t("common.official")}</span></>}</td><td>{t(`type.${x.type}`)}</td>{showPerm && <td>{perm ? <><div>{t(`perm.${perm.kind}`)}</div>{perm.row.detail && <div class="note ltr" dir="ltr" lang="en"><bdi dir="ltr">{perm.row.detail}</bdi></div>}<div class="note"><a href={affUrl(perm.row.source_url)} rel={isAff(perm.row.source_url) ? "sponsored noopener" : "nofollow noopener"} target="_blank" aria-describedby={isAff(perm.row.source_url) ? "aff-note" : undefined}>{t("th.source")}</a><AffTag url={perm.row.source_url} lang={lang} />{" "}(<DateInText text={t("perm.checked", { date: perm.row.check_date })} date={perm.row.check_date} />)</div></> : "—"}</td>}<td><Status status={x.verification.status} lang={lang} /></td><td>{fmtStars(starsOf(x))}</td><td class="ltr" dir="ltr">{lastCommit(x) ?? "—"}</td><td class="ltr" dir="ltr">{x.license}</td><td class="note">{x.remote_mcp_url ? t("compare.hosted") : pk ? <bdi class="ltr" dir="ltr">{`${x.verification.npm ? "npm" : "PyPI"}: ${pk.name}`}</bdi> : x.type === "skill" ? t("compare.skillRepo") : t("compare.fromSource")}</td><td class="note ltr" dir="ltr"><bdi dir="ltr">{x.pricing.free_tier}</bdi></td></tr>; })}</tbody>
   </>)}
-  </table>{c.cols === "pricing" && list.some((x) => isAff(x.pricing.source)) && <span id="aff-note" hidden>{t("common.affTitle")}</span>}</div>
+  </table>{((c.cols === "pricing" && list.some((x) => isAff(x.pricing.source))) || (showPerm && list.some((x) => { const perm = permOf(x.id); return !!(perm && isAff(perm.row.source_url)); }))) && <span id="aff-note" hidden>{t("common.affTitle")}</span>}</div>
   <p class="note" style="margin-top:14px">{t("compare.order")}</p>
   {TV[c.slug] && <TradingView context={TV[c.slug]} lang={lang} />}
   <Newsletter lang={lang} level={2} />

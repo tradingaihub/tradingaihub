@@ -260,7 +260,16 @@
   "plans": "Offres (publiées)",
   "source": "Source",
   "issues": "Remarques",
-  "category": "Catégorie"
+  "category": "Catégorie",
+  "accountPermissions": "Que peut-il faire sur votre compte ?"
+ },
+ "perm": {
+  "readOnly": "Lecture seule",
+  "changesRecords": "Modifie des enregistrements",
+  "placesOrders": "Passe des ordres",
+  "movesMoney": "Déplace des fonds",
+  "notDocumented": "Non documenté",
+  "checked": "Vérifié le {date}"
  },
  "tool": {
   "titleFor": "{type} pour {cat}",
