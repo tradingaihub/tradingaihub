@@ -1,11 +1,19 @@
-/* Cookie consent bar: compact, non-modal, in normal flow directly below the sticky header.
-   Because it is not position:fixed it pushes the page down instead of floating over it, so it never
-   covers the TradingView partner CTA, the accessibility button or anything else, at any width or scroll.
-   Accept and Reject are deliberately styled identically (equal prominence). */
-.ck-bar{position:relative;z-index:5;background:var(--panel);color:var(--text);border-bottom:1px solid var(--line);box-shadow:0 6px 18px rgba(15,23,42,.08)}
-[data-theme=dark] .ck-bar{box-shadow:0 6px 18px rgba(0,0,0,.35)}
+/* Cookie consent bar: fixed floating card at the bottom, visually distinct from the header.
+   Only the bar surface is translucent (rgba background + backdrop-filter); text and buttons stay
+   fully opaque, with no opacity on the container. html.ck-open reserves body padding-bottom via
+   --ck-h (set by the banner script) so the card does not cover page CTAs. The bar is position:fixed,
+   so showing it does not reflow content above. Accept and Reject are styled identically (equal prominence). */
+.ck-bar{position:fixed;z-index:50;bottom:12px;inset-inline:12px;width:auto;max-width:42rem;margin-inline:auto;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 8px 28px rgba(15,23,42,.18);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(min-width:720px){.ck-bar{inset-inline-start:12px;inset-inline-end:auto;width:min(42rem,calc(100% - 24px));margin-inline:0}}
+[data-theme=dark] .ck-bar{box-shadow:0 8px 28px rgba(0,0,0,.45)}
+@supports ((-webkit-backdrop-filter:blur(10px)) or (backdrop-filter:blur(10px))){
+  .ck-bar{background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  [data-theme=dark] .ck-bar{background:rgba(18,24,38,.92)}
+}
+html.a11y-contrast .ck-bar,html.a11y-contrast[data-theme=dark] .ck-bar{background:var(--panel);-webkit-backdrop-filter:none;backdrop-filter:none}
 .ck-bar[hidden]{display:none}
 .ck-bar:focus{outline:none}
+html.ck-open body{padding-bottom:var(--ck-h,0px)}
 .ck-in{max-width:1160px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap}
 .ck-text{margin:0;flex:1 1 420px;font-size:.875rem;line-height:1.45}
 .ck-text a{text-decoration:underline;text-underline-offset:2px;font-weight:600}
