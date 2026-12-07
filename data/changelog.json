@@ -1,5 +1,159 @@
 [
   {
+    "date": "2026-12-07",
+    "counts": {
+      "verified": 121,
+      "under_review": 5,
+      "not_verified": 21
+    },
+    "changes": [
+      {
+        "kind": "stars",
+        "id": "alpaca-mcp",
+        "text": "Alpaca MCP Server gained 30 stars"
+      },
+      {
+        "kind": "release",
+        "id": "tradingview-mcp",
+        "text": "TradingView MCP (community, unofficial) released 1.0.0 (was 0.8.1)"
+      },
+      {
+        "kind": "stars",
+        "id": "anthropic-financial-services",
+        "text": "Anthropic Financial Services Plugins gained 131 stars"
+      },
+      {
+        "kind": "release",
+        "id": "optionsahoy-mcp",
+        "text": "OptionsAhoy MCP released 1.11.2 (was 1.11.1)"
+      },
+      {
+        "kind": "stars",
+        "id": "openbb",
+        "text": "OpenBB Platform (MCP) gained 216 stars"
+      },
+      {
+        "kind": "stars",
+        "id": "claude-trading-skills",
+        "text": "Claude Trading Skills gained 956 stars"
+      },
+      {
+        "kind": "status",
+        "id": "razorpay-mcp",
+        "from": "verified",
+        "to": "under_review",
+        "text": "Razorpay MCP Server: Verified \u2192 Under review"
+      },
+      {
+        "kind": "release",
+        "id": "ynab-mcp",
+        "text": "YNAB MCP Server (community) released 0.11.0 (was 0.10.0)"
+      },
+      {
+        "kind": "stars",
+        "id": "firefly-iii-api",
+        "text": "Firefly III API gained 46 stars"
+      },
+      {
+        "kind": "stars",
+        "id": "sure",
+        "text": "Sure gained 761 stars"
+      },
+      {
+        "kind": "status",
+        "id": "world-bank-api",
+        "from": "under_review",
+        "to": "verified",
+        "text": "World Bank Indicators API: Under review \u2192 Verified"
+      },
+      {
+        "kind": "release",
+        "id": "webull-openapi-mcp",
+        "text": "Webull OpenAPI MCP released 1.2.10 (was 1.2.9)"
+      },
+      {
+        "kind": "stars",
+        "id": "kraken-cli",
+        "text": "Kraken CLI (MCP + skills) gained 45 stars"
+      },
+      {
+        "kind": "stars",
+        "id": "lava-mcp",
+        "text": "Lava MCP gained 29 stars"
+      },
+      {
+        "kind": "new",
+        "id": "openaccountants-mcp",
+        "text": "New: OpenAccountants added."
+      },
+      {
+        "kind": "new",
+        "id": "dilutionscan-mcp",
+        "text": "New: DilutionScan MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "splitscanner-mcp",
+        "text": "New: SplitScanner MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "finhot-mcp",
+        "text": "New: FinHot MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "commodity-radar-mcp",
+        "text": "New: Commodity Radar MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "tastytrade-mcp",
+        "text": "New: tastytrade MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "kiwoom-mcp",
+        "text": "New: Kiwoom OpenAPI MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "luxalgo-mcp",
+        "text": "New: LuxAlgo MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "dayzero-mcp",
+        "text": "New: DayZero Accounting MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "mobile-accounting-mcp",
+        "text": "New: Mobile Accounting MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "ine-mcp",
+        "text": "New: INE MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "seiche-mcp",
+        "text": "New: Seiche MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "bytx-skills",
+        "text": "New: bytx-skills added."
+      },
+      {
+        "kind": "new",
+        "id": "fair-value-calculator-skills",
+        "text": "New: Fair Value Calculator Skills added."
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "counts": {
       "verified": 108,
