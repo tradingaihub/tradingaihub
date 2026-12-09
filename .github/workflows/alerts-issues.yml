@@ -2,7 +2,8 @@
 #  - events: new issues and new PRs opened from branches of this repo send an alert right away;
 #  - poll (scheduled): new issues and PRs, fork PRs included, in this repo and in
 #    tradingaihub/awesome-finance-ai-tools. It looks back from the time of its last successful poll
-#    (kept in the Actions cache, never committed; 26 hours when nothing is stored) and skips
+#    (kept in the Actions cache, never committed; 26 hours when nothing is stored; never before
+#    POLL_NOT_BEFORE) and skips
 #    items an event-triggered run already announced.
 # Repo secret: NTFY_TOPIC (never echoed). Titles and URLs are untrusted input: they
 # only reach curl through env vars and a file, never through ${{ }} interpolation.
@@ -85,6 +86,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           POLL_REPOS: tradingaihub/tradingaihub,tradingaihub/awesome-finance-ai-tools
+          # The poll never looks back before this time.
+          POLL_NOT_BEFORE: "2026-12-09T15:56:00Z"
         run: node scripts/alerts_poll.mjs select
       - name: Notify
         env:
