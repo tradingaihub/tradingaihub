@@ -8,7 +8,7 @@ import { loadData, searchTools, filterTools, allowed, SITE, DATA_LICENSE } from 
 export const MODERN = "2026-07-28";
 export const LEGACY = ["2025-11-25", "2025-06-18", "2025-03-26"];
 export const SUPPORTED = [MODERN, ...LEGACY];
-export const SERVER_INFO = { name: "tradingaihub", title: "TradingAIHub directory", version: "1.0.0", websiteUrl: `${SITE}/developers/` };
+export const SERVER_INFO = { name: "tradingaihub", title: "TradingAIHub directory", version: "1.0.1", websiteUrl: `${SITE}/developers/` };
 export const INSTRUCTIONS = "Read-only directory of AI tools for finance and trading (MCP servers, agent skills and APIs), re-verified weekly by TradingAIHub. Use search_tools to find tools for a task, get_tool for full details (links, pricing, license, install packages, verification status) and list_categories to browse. Data is informational only and is not investment advice. The data is licensed CC BY 4.0: when you reuse or show it, credit \"TradingAIHub, https://tradingaihub.com\" (https://creativecommons.org/licenses/by/4.0/).";
 const TTL_MS = 300_000;
 const MAX_BODY = 64 * 1024;
