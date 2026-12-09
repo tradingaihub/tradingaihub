@@ -1,0 +1,59 @@
+---
+// Official-pilot vs community section for /tools/schwab-mcp/.
+// "Last checked" must be updated on the day this section is published, after the two sources are re-opened.
+const lastChecked = "9 December 2026";
+const press = "https://pressroom.aboutschwab.com/news-details/2026/Schwab-Announces-Platform-Enhancements-Including-MCP-Server-to-Connect-Clients-AI-Platforms-With-Their-Schwab-Accounts/default.aspx";
+const readme = "https://github.com/jkoelker/schwab-mcp";
+---
+<section class="schwab-pilot" lang="en" dir="ltr">
+  <h2 class="sec">Schwab's official MCP server (pilot) vs this community server</h2>
+  <p class="note">
+    <i>Last checked: {lastChecked}. Sources: <a href={press} rel="noopener" target="_blank">Schwab press release, 12 November 2026</a> and the <a href={readme} rel="noopener" target="_blank">community server's README</a>.</i>
+  </p>
+  <p>Two different things share the name "Schwab MCP". This page lists the second one.</p>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th>Schwab MCP Server (official)</th>
+          <th>Schwab MCP (community, listed on this page)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Publisher</th>
+          <td>Charles Schwab</td>
+          <td>An independent developer (<a href={readme} rel="noopener" target="_blank">jkoelker/schwab-mcp</a>); not published by Schwab</td>
+        </tr>
+        <tr>
+          <th scope="row">Status</th>
+          <td>Announced 12 November 2026; "currently available in pilot to a select group of clients using Anthropic's Claude"</td>
+          <td>Open source (MIT licence); you run it yourself</td>
+        </tr>
+        <tr>
+          <th scope="row">What Schwab or the README says it can do</th>
+          <td>Market data and research, position performance, portfolio summaries, alerts, organising investment information; on thinkorswim-enabled accounts, "prepare, place, and manage trades, all with the client in-the-loop"</td>
+          <td>Accounts, quotes, option chains, orders. Read-only by default</td>
+        </tr>
+        <tr>
+          <th scope="row">Trades</th>
+          <td>Only on thinkorswim-enabled accounts, "with the client in-the-loop"</td>
+          <td>Trading tools need an approval step (Discord or Signal) by default; the README documents a flag that bypasses the approval and labels it dangerous</td>
+        </tr>
+        <tr>
+          <th scope="row">What you need</th>
+          <td>Schwab says access is by pilot and that it will expand access and supported AI platforms "over the coming months"</td>
+          <td>A Schwab brokerage account and an app key from the Schwab developer portal (per our directory record)</td>
+        </tr>
+        <tr>
+          <th scope="row">Public endpoint or setup guide</th>
+          <td>Not stated in the press release</td>
+          <td>Install steps in the README</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p><b>What this means in practice.</b> If you are a Schwab client, the press release is the place to follow the official server; we will update this section when Schwab publishes setup details. If you use the community server, you are connecting your own brokerage credentials to software that Schwab does not publish, so read its README, keep the approval step on, and remember that trades placed by software carry the same risk as trades you place yourself. Anthropic is not affiliated with Charles Schwab, per Schwab's own disclosure.</p>
+  <p class="note"><i>This is information about software, not investment advice.</i></p>
+</section>
