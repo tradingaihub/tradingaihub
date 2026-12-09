@@ -1,12 +1,18 @@
-# Phone alert (ntfy) for new issues and PRs on this repo, and (on a short schedule)
-# for new issues and PRs on tradingaihub/awesome-finance-ai-tools.
+# Phone alert (ntfy) for new issues and PRs. Two paths:
+#  - events: new issues and new PRs opened from branches of this repo send an alert right away;
+#  - poll (scheduled): new issues and PRs, fork PRs included, in this repo and in
+#    tradingaihub/awesome-finance-ai-tools. It looks back from the time of its last successful poll
+#    (kept in the Actions cache, never committed; 26 hours when nothing is stored) and skips
+#    items an event-triggered run already announced.
 # Repo secret: NTFY_TOPIC (never echoed). Titles and URLs are untrusted input: they
 # only reach curl through env vars and a file, never through ${{ }} interpolation.
 name: alerts-issues
+# The number lets the poll match an item to the event-triggered run that announced it.
+run-name: alerts-issues ${{ github.event.issue.number || github.event.pull_request.number }}
 on:
   issues:
     types: [opened]
-  pull_request_target:
+  pull_request:
     types: [opened]
   schedule:
     - cron: "7,22,37,52 * * * *"
@@ -14,7 +20,10 @@ on:
 permissions: {}
 jobs:
   notify-site:
-    if: github.event_name == 'issues' || github.event_name == 'pull_request_target'
+    # Fork PRs get no secrets under the pull_request trigger; the scheduled poll announces them.
+    if: >-
+      github.event_name == 'issues' ||
+      (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
@@ -30,7 +39,7 @@ jobs:
           [ -n "$NTFY_TOPIC" ] || { echo "NTFY_TOPIC missing"; exit 1; }
           title_hdr="New issue"
           tags="inbox"
-          if [ "$EVENT_NAME" = "pull_request_target" ]; then
+          if [ "$EVENT_NAME" = "pull_request" ]; then
             title_hdr="New pull request"
             tags="mailbox_with_mail"
           elif printf '%s' "$ISSUE_TITLE" | grep -q '^\[Submit\]'; then
@@ -47,60 +56,82 @@ jobs:
           echo "ntfy http $code"
           [ "$code" = 200 ]
 
-  poll-awesome:
+  poll:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 5
+    # contents: read only to fetch the poll script; actions: read to see which items an event run already announced.
+    # The stored poll time lives in the Actions cache, which needs no token permission.
+    permissions:
+      contents: read
+      actions: read
+    concurrency:
+      group: alerts-issues-poll
+      cancel-in-progress: false
     steps:
-      - name: Notify new awesome-list issues and PRs
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/alerts_poll.mjs
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      # Newest cache whose key starts with the prefix = the last stored poll state.
+      - name: Restore last poll time
+        uses: actions/cache/restore@v4
+        with:
+          path: .alerts-poll
+          key: alerts-poll-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: alerts-poll-
+      - name: Find new issues and PRs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          POLL_REPOS: tradingaihub/tradingaihub,tradingaihub/awesome-finance-ai-tools
+        run: node scripts/alerts_poll.mjs select
+      - name: Notify
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          set -euo pipefail
+          set -uo pipefail
           [ -n "$NTFY_TOPIC" ] || { echo "NTFY_TOPIC missing"; exit 1; }
-          [ -n "$GITHUB_TOKEN" ] || { echo "GITHUB_TOKEN missing"; exit 1; }
-          # 20-minute lookback for a ~15-minute schedule, so a late runner does not miss an item.
-          since=$(date -u -d '20 minutes ago' +'%Y-%m-%dT%H:%M:%SZ')
-          # Authenticate so this uses the 5,000/hour Actions limit, not the
-          # unauthenticated 60/hour per-IP limit. GitHub-hosted runners share
-          # IPs, so the unauthenticated poll intermittently got HTTP 403.
-          # awesome-finance-ai-tools is public, so GITHUB_TOKEN needs no extra
-          # scopes (workflow permissions stay empty). Do not echo the token.
-          code=$(curl -sS --max-time 30 --retry 2 -o items.json -w '%{http_code}' \
-            -H "Accept: application/vnd.github+json" \
-            -H "Authorization: Bearer $GITHUB_TOKEN" \
-            -H "X-GitHub-Api-Version: 2022-11-28" \
-            -H "User-Agent: tradingaihub-alerts" \
-            "https://api.github.com/repos/tradingaihub/awesome-finance-ai-tools/issues?state=all&sort=created&direction=desc&per_page=50")
-          if [ "$code" != 200 ]; then
-            echo "GitHub issues API HTTP $code"
-            head -c 500 items.json || true
-            echo
-            exit 1
-          fi
-          jq -c --arg since "$since" '.[] | select(.created_at >= $since)' items.json > new.jsonl || true
-          [ -s new.jsonl ] || { echo "no new awesome items"; exit 0; }
+          : > failed.txt
           while IFS= read -r row; do
-            url=$(printf '%s' "$row" | jq -r .html_url | tr -d '\r\n')
-            user=$(printf '%s' "$row" | jq -r .user.login | tr -d '\r\n')
+            repo=$(printf '%s' "$row" | jq -r .repo)
+            key=$(printf '%s' "$row" | jq -r .key)
+            url=$(printf '%s' "$row" | jq -r .url | tr -d '\r\n')
+            user=$(printf '%s' "$row" | jq -r .user | tr -d '\r\n')
             raw_title=$(printf '%s' "$row" | jq -r .title)
-            is_pr=$(printf '%s' "$row" | jq -r 'has("pull_request")')
+            is_pr=$(printf '%s' "$row" | jq -r .is_pr)
             name="$(printf '%s' "$raw_title" | tr -d '\r\n' | cut -c1-120)"
-            if [ "$is_pr" = "true" ]; then
-              hdr="New awesome-list PR"
-              tags="mailbox_with_mail"
+            if [ "$repo" = "$GITHUB_REPOSITORY" ]; then
+              if [ "$is_pr" = "true" ]; then
+                hdr="New pull request"; tags="mailbox_with_mail"
+              elif printf '%s' "$raw_title" | grep -q '^\[Submit\]'; then
+                hdr="New tool submission"; tags="toolbox"
+              else
+                hdr="New issue"; tags="inbox"
+              fi
+            elif [ "$is_pr" = "true" ]; then
+              hdr="New awesome-list PR"; tags="mailbox_with_mail"
             elif printf '%s' "$raw_title" | grep -q '^\[Submit\]'; then
-              hdr="New awesome-list submission"
-              tags="toolbox"
+              hdr="New awesome-list submission"; tags="toolbox"
             else
-              hdr="New awesome-list issue"
-              tags="inbox"
+              hdr="New awesome-list issue"; tags="inbox"
             fi
             printf '%s\nby @%s\n%s\n' "$name" "$user" "$url" > msg.txt
             code=$(curl -sS --max-time 20 --retry 2 -o /dev/null -w '%{http_code}' \
               -H "Title: $hdr" -H "Tags: $tags" -H "Priority: 3" -H "Click: $url" \
               --data-binary @msg.txt "https://ntfy.sh/$NTFY_TOPIC")
             echo "ntfy http $code"
-            [ "$code" = 200 ]
+            [ "$code" = 200 ] || printf '%s\n' "$key" >> failed.txt
           done < new.jsonl
+          [ ! -s failed.txt ] || { echo "$(wc -l < failed.txt) alert(s) not delivered; they are retried on the next poll"; exit 1; }
+      # Runs even when a delivery failed, so the stored time stops just before the first undelivered item.
+      - name: Store poll time
+        id: finalize
+        if: ${{ !cancelled() && hashFiles('alerts-window.json') != '' }}
+        run: node scripts/alerts_poll.mjs finalize
+      - name: Save last poll time
+        if: ${{ !cancelled() && steps.finalize.outcome == 'success' }}
+        uses: actions/cache/save@v4
+        with:
+          path: .alerts-poll
+          key: alerts-poll-${{ github.run_id }}-${{ github.run_attempt }}
