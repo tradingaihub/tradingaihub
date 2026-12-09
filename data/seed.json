@@ -1681,7 +1681,7 @@
       "model": "account required",
       "free_tier": "Requires a Robinhood individual investing account",
       "paid_from": "None",
-      "details": "No separate MCP fee found. OAuth (PKCE); trades only in a dedicated MCP account; market/limit/stop orders, no multi-leg; trade approvals are off by default. Commission-free trading per Robinhood (other fees may apply).",
+      "details": "No separate MCP fee found. OAuth (PKCE); trades only in a dedicated MCP account; market/limit/stop orders, no multi-leg; trade approvals are turned off by default for MCP accounts (external agents), per Robinhood support (https://robinhood.com/us/en/support/articles/trading-with-your-agent/). Commission-free trading per Robinhood (other fees may apply).",
       "source": "https://robinhood.com/us/en/support/articles/trading-fees-on-robinhood/",
       "checked": "2026-10-29"
     },
@@ -3192,5 +3192,159 @@
     "repo_is_collection": true,
     "seo_title": "Fair Value Calculator Skills",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "siftingio-mcp",
+    "name": "SiftingIO Market Data MCP",
+    "type": "mcp",
+    "category": "market-data",
+    "description": "Official local MCP server from SiftingIO, published on npm as siftingio-mcp (MIT), for read-only market prices, historical OHLCV, company fundamentals, SEC filings and market calendars. It needs a SiftingIO API key in SIFTING_API_KEY (free tier: no card, 10,000 REST calls a month; paid plans per market). The submitter lists 36 tools for this local server. A separate hosted OAuth connector is a 10-tool edition available through supported directories, with no general URL for other clients. The MIT license covers the server code, not redistribution of SiftingIO market data.",
+    "repo": "https://github.com/SiftingIO/siftingio-mcp",
+    "homepage": "https://sifting.io/",
+    "docs": "https://sifting.io/integrations/mcp",
+    "source_url": "https://sifting.io/pricing",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "Free with no card: 10,000 REST calls/month, 60 req/min (internal non-commercial use)",
+      "paid_from": "$79/mo",
+      "details": "The server is MIT-licensed. Data access follows the SiftingIO plan: free with no card (10,000 REST calls a month, 60 requests a minute, internal non-commercial use), then paid plans per market from $79/month billed annually. The MIT license does not grant redistribution rights to market data.",
+      "source": "https://sifting.io/pricing",
+      "checked": "2026-12-09"
+    },
+    "remote_mcp_url": null,
+    "license": "MIT"
+  },
+  {
+    "id": "tilla-mcp",
+    "name": "TILLA",
+    "type": "mcp",
+    "category": "market-data",
+    "description": "Official MCP server from TILLA (TillaCrypto) for read-only market data on one UTC clock: US stocks and ETFs, coins, futures, FX, rates, macro, spot ETF flows and TILLA's own Bitcoin node. Use the hosted server at https://mcp.tillacrypto.com/mcp or run it locally with pip install tilla-mcp (MIT, 22 tools). A free key needs no card; paid plans add history and higher limits.",
+    "repo": "https://github.com/TillaCrypto/tilla",
+    "homepage": "https://tillacrypto.com/",
+    "docs": "https://tillacrypto.com/docs",
+    "source_url": "https://tillacrypto.com/pricing",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "Free key, no card: all datapoints, 30 days of history",
+      "paid_from": "$49/mo",
+      "details": "Free $0 with no card (all datapoints, 30 days of history). Builder $49/month (1.2 years of history), Pro $199/month (3 years), Max $349/month (6 years), as listed on the pricing page on 2026-12-09. Plans differ by history, limits, download files and data licence.",
+      "source": "https://tillacrypto.com/pricing",
+      "checked": "2026-12-09"
+    },
+    "remote_mcp_url": "https://mcp.tillacrypto.com/mcp",
+    "license": "MIT"
+  },
+  {
+    "id": "money-plays-mcp",
+    "name": "Money Plays",
+    "type": "mcp",
+    "category": "research-filings",
+    "description": "Official remote MCP from Money Plays at https://themoneyplays.com/mcp: stock and ETF ideas collected from finance creators on YouTube, X and investor communities, each with its sources and SEC-filing checks. The tools are read-only and need no key or sign-up. Free. Research, not investment advice.",
+    "repo": null,
+    "homepage": "https://themoneyplays.com/",
+    "docs": "https://themoneyplays.com/ai",
+    "source_url": "https://themoneyplays.com/terms",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Free; read-only, no key",
+      "paid_from": null,
+      "details": "The MCP server is free and read-only, with no key, as stated on the vendor's AI setup page.",
+      "source": "https://themoneyplays.com/ai",
+      "checked": "2026-12-09"
+    },
+    "remote_mcp_url": "https://themoneyplays.com/mcp",
+    "license": "Proprietary / ToS"
+  },
+  {
+    "id": "briefcase-mcp",
+    "name": "Briefcase MCP",
+    "type": "mcp",
+    "category": "accounting",
+    "description": "Official hosted MCP and plugin from Briefcase for UK accounting, at https://api.briefcase.so/mcp (Streamable HTTP, OAuth 2.1). From Claude, ChatGPT or Copilot it reads and writes the user's own books: submitting costs, raising invoices, posting journals and pulling P&L, balance sheet and aged debtors. Every change is previewed and approved by the user before it is posted. Included with a Briefcase subscription.",
+    "repo": "https://github.com/Briefcase-AI/briefcase-plugin",
+    "homepage": "https://briefcase.so/",
+    "docs": "https://github.com/Briefcase-AI/briefcase-plugin",
+    "source_url": "https://briefcase.so/terms-of-service",
+    "official": true,
+    "pricing": {
+      "model": "paid",
+      "free_tier": "Requires a Briefcase subscription",
+      "paid_from": null,
+      "details": "Included with a Briefcase subscription. The pricing page offers quotes on request rather than a public price list (checked 2026-12-09).",
+      "source": "https://briefcase.so/pricing",
+      "checked": "2026-12-09"
+    },
+    "remote_mcp_url": "https://api.briefcase.so/mcp",
+    "license": "MIT (plugin repo); proprietary hosted service"
+  },
+  {
+    "id": "send21-mcp",
+    "name": "send21 MCP",
+    "type": "mcp",
+    "category": "payments-banking",
+    "description": "Official remote MCP from send21 at https://send21.io/mcp (API key or OAuth) for crypto pay links and payment requests in BTC (on-chain and Lightning), USDC, USDT, EURC, SOL and ETH. An agent prepares the payment; a person approves, then signs and sends it from their own wallet. send21 never holds keys or funds. Free account; one fee per payment, charged only when a payment is paid.",
+    "repo": "https://github.com/send21io/mcp",
+    "homepage": "https://send21.io/",
+    "docs": "https://send21.io/llms.txt",
+    "source_url": "https://send21.io/pricing",
+    "official": true,
+    "pricing": {
+      "model": "free account, fee per payment",
+      "free_tier": "Free account, no subscription",
+      "paid_from": null,
+      "details": "Free account, no subscription, setup fee or monthly minimum. One fee per payment, charged only when a payment is paid: 0.49% on small payments down to 0.01% above $100,000, minimum $0.01, maximum $100.",
+      "source": "https://send21.io/pricing",
+      "checked": "2026-12-09"
+    },
+    "remote_mcp_url": "https://send21.io/mcp",
+    "license": "MIT"
+  },
+  {
+    "id": "backtestingmax-mcp",
+    "name": "BacktestingMax",
+    "type": "mcp",
+    "category": "quant-backtesting",
+    "description": "Official hosted MCP from BacktestingMax at https://mcp.backtestingmax.com/mcp. With a BacktestingMax Pro plan and a browser sign-in with an Allow step, an assistant can run backtests, look up market statistics and review or change the user's own saved strategies, sessions and projects. It does not connect to a broker or place orders.",
+    "repo": null,
+    "homepage": "https://www.backtestingmax.com/",
+    "docs": "https://www.backtestingmax.com/docs/connect-ai-apps",
+    "source_url": "https://www.backtestingmax.com/pricing",
+    "official": true,
+    "pricing": {
+      "model": "paid",
+      "free_tier": "The MCP connection needs the Pro plan",
+      "paid_from": "$20.75/mo (Pro, billed yearly)",
+      "details": "Connecting an AI app needs the Pro plan: $20.75/month billed yearly ($249/year) or $34.99 billed monthly, as listed on 2026-12-09. A free plan exists for bar replay but does not include the MCP.",
+      "source": "https://www.backtestingmax.com/pricing",
+      "checked": "2026-12-09"
+    },
+    "remote_mcp_url": "https://mcp.backtestingmax.com/mcp",
+    "license": "Proprietary / ToS"
+  },
+  {
+    "id": "moat-daily-mcp",
+    "name": "Moat Daily",
+    "type": "mcp",
+    "category": "research-filings",
+    "description": "Official remote MCP from Moat Daily at https://www.moatdaily.com/mcp, with no API key or account: read-only U.S. equity research grounded in SEC EDGAR filings, Owner-Earnings DCF valuations, macro indicators and archived daily editions (8 read-only tools), plus a free REST API. Free. Informational only, not investment advice.",
+    "repo": null,
+    "homepage": "https://www.moatdaily.com/",
+    "docs": "https://www.moatdaily.com/developers",
+    "source_url": "https://www.moatdaily.com/disclosures",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Free; no API key or account",
+      "paid_from": null,
+      "details": "Free, open-access, zero-authentication, read-only access to the MCP server and REST API, as stated in the vendor's developer docs.",
+      "source": "https://www.moatdaily.com/developers",
+      "checked": "2026-12-09"
+    },
+    "remote_mcp_url": "https://www.moatdaily.com/mcp",
+    "license": "Proprietary / ToS"
   }
 ]
