@@ -15,7 +15,7 @@ TradingAIHub tracks finance-related AI tools: MCP servers, APIs and agent skills
 - a **read-only REST API** (JSON, no key, CORS enabled)
 - a **remote MCP server** you can add to Claude, Cursor, VS Code or ChatGPT, so your assistant looks things up instead of guessing
 
-Both are free and need no sign-up. The MCP server is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=tradingaihub) as `com.tradingaihub/directory` v1.0.0. The data is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (credit "TradingAIHub, https://tradingaihub.com"); the API and MCP server code is MIT. Here is how to use them, and what their limits are.
+Both are free and need no sign-up. The MCP server is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=tradingaihub) as `com.tradingaihub/directory`. The data is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (credit "TradingAIHub, https://tradingaihub.com"); the API and MCP server code is MIT. Here is how to use them, and what their limits are.
 
 ## What's in the data
 
@@ -135,7 +135,7 @@ The codes are `invalid_parameter` (400), `not_found` (404), `method_not_allowed`
 
 ## MCP server quickstart
 
-The endpoint is `https://tradingaihub.com/mcp`. It uses Streamable HTTP, is stateless, answers `POST` only and needs no auth. It is registered in the official MCP Registry as `com.tradingaihub/directory` v1.0.0. Clients that support discovery can also find it through its server card at `/mcp/server-card`.
+The endpoint is `https://tradingaihub.com/mcp`. It uses Streamable HTTP, is stateless, answers `POST` only and needs no auth. It is registered in the official MCP Registry as `com.tradingaihub/directory`. Clients that support discovery can also find it through its server card at `/mcp/server-card`.
 
 It exposes three read-only tools:
 
