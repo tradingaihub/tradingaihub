@@ -3212,8 +3212,7 @@
       "source": "https://sifting.io/pricing",
       "checked": "2026-12-09"
     },
-    "remote_mcp_url": null,
-    "license": "MIT"
+    "remote_mcp_url": null
   },
   {
     "id": "tilla-mcp",
@@ -3234,8 +3233,7 @@
       "source": "https://tillacrypto.com/pricing",
       "checked": "2026-12-09"
     },
-    "remote_mcp_url": "https://mcp.tillacrypto.com/mcp",
-    "license": "MIT"
+    "remote_mcp_url": "https://mcp.tillacrypto.com/mcp"
   },
   {
     "id": "money-plays-mcp",
@@ -3256,15 +3254,14 @@
       "source": "https://themoneyplays.com/ai",
       "checked": "2026-12-09"
     },
-    "remote_mcp_url": "https://themoneyplays.com/mcp",
-    "license": "Proprietary / ToS"
+    "remote_mcp_url": "https://themoneyplays.com/mcp"
   },
   {
     "id": "briefcase-mcp",
     "name": "Briefcase MCP",
     "type": "mcp",
     "category": "accounting",
-    "description": "Official hosted MCP and plugin from Briefcase for UK accounting, at https://api.briefcase.so/mcp (Streamable HTTP, OAuth 2.1). From Claude, ChatGPT or Copilot it reads and writes the user's own books: submitting costs, raising invoices, posting journals and pulling P&L, balance sheet and aged debtors. Every change is previewed and approved by the user before it is posted. Included with a Briefcase subscription.",
+    "description": "Official hosted MCP and plugin from Briefcase for UK accounting, at https://api.briefcase.so/mcp (Streamable HTTP, OAuth 2.1). From Claude, ChatGPT or Copilot it reads and writes the user's own books: submitting costs, raising invoices, posting journals and pulling P&L, balance sheet and aged debtors. Every change is previewed and approved by the user before it is posted. Included with a Briefcase subscription. The plugin files in the public repo are MIT-licensed; the hosted service is proprietary.",
     "repo": "https://github.com/Briefcase-AI/briefcase-plugin",
     "homepage": "https://briefcase.so/",
     "docs": "https://github.com/Briefcase-AI/briefcase-plugin",
@@ -3278,8 +3275,7 @@
       "source": "https://briefcase.so/pricing",
       "checked": "2026-12-09"
     },
-    "remote_mcp_url": "https://api.briefcase.so/mcp",
-    "license": "MIT (plugin repo); proprietary hosted service"
+    "remote_mcp_url": "https://api.briefcase.so/mcp"
   },
   {
     "id": "send21-mcp",
@@ -3300,8 +3296,7 @@
       "source": "https://send21.io/pricing",
       "checked": "2026-12-09"
     },
-    "remote_mcp_url": "https://send21.io/mcp",
-    "license": "MIT"
+    "remote_mcp_url": "https://send21.io/mcp"
   },
   {
     "id": "backtestingmax-mcp",
@@ -3323,7 +3318,10 @@
       "checked": "2026-12-09"
     },
     "remote_mcp_url": "https://mcp.backtestingmax.com/mcp",
-    "license": "Proprietary / ToS"
+    "seo_titles": {
+      "es": "BacktestingMax — Servidor MCP para backtests",
+      "pt": "BacktestingMax — Servidor MCP de backtesting"
+    }
   },
   {
     "id": "moat-daily-mcp",
@@ -3344,7 +3342,49 @@
       "source": "https://www.moatdaily.com/developers",
       "checked": "2026-12-09"
     },
-    "remote_mcp_url": "https://www.moatdaily.com/mcp",
-    "license": "Proprietary / ToS"
+    "remote_mcp_url": "https://www.moatdaily.com/mcp"
+  },
+  {
+    "id": "polycool-polymarket-mcp",
+    "name": "Polycool Polymarket MCP",
+    "type": "mcp",
+    "category": "high-risk-crypto",
+    "description": "Official free, read-only MCP server and REST API from Polycool for Polymarket data: top traders by category, smart money moves, whale trades, PnL leaderboards and market stats. No API key, sign-up or wallet; it places no orders. The public docs repo is MIT-licensed, and the server is listed in the official MCP Registry as com.polycoolapp/polymarket. Polycool LLC, which operates Polycool, also operates copy.top.",
+    "repo": "https://github.com/polycoolapp-mcp/polymarket-mcp",
+    "homepage": "https://polycoolapp.com/",
+    "docs": "https://polycoolapp.com/polymarket-mcp",
+    "source_url": "https://polycoolapp.com/polymarket-mcp",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Free; no API key or sign-up",
+      "paid_from": null,
+      "details": "The MCP server and REST API are documented as free, with no API key and no sign-up.",
+      "source": "https://polycoolapp.com/polymarket-mcp",
+      "checked": "2026-12-09"
+    },
+    "remote_mcp_url": "https://polycoolapp.com/mcp",
+    "risk_tier": "high"
+  },
+  {
+    "id": "fiz-mcp",
+    "name": "FIZ",
+    "type": "mcp",
+    "category": "accounting",
+    "description": "Official hosted MCP from FIZ (FIZ PT, Unipessoal Lda) for invoicing in Portugal only: find documents, draft invoices and issue AT-certified invoices, which are reported to the Portuguese tax authority (AT). Users sign in with OAuth and choose the company and permissions; invoices are issued only after the user confirms a preview. Listed in the official MCP Registry as co.fiz/fiz. Freemium.",
+    "repo": null,
+    "homepage": "https://fiz.co/",
+    "docs": "https://api.fiz.co/docs/mcp",
+    "source_url": "https://fiz.co/docs/terms",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "Invoicing is free for self-employed workers in Portugal (per the submission); other features are on paid plans",
+      "paid_from": null,
+      "details": "Freemium: the submission says invoicing is free for self-employed workers in Portugal, with other features on paid plans. The plans page lists paid plans with a 14-day free trial and no card required (checked 2026-12-09).",
+      "source": "https://fiz.co/en/planos/",
+      "checked": "2026-12-09"
+    },
+    "remote_mcp_url": "https://api.fiz.co/mcp"
   }
 ]

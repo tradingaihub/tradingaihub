@@ -650,7 +650,9 @@
   "briefcase-mcp": "Briefcase 面向英国会计的官方托管 MCP 和插件（https://api.briefcase.so/mcp，Streamable HTTP，OAuth 2.1）。可在 Claude、ChatGPT 或 Copilot 中读写用户自己的账簿：提交费用、开具发票、登记日记账分录，以及获取损益表、资产负债表和应收账款账龄表。每项更改在入账前都会先预览，并由用户确认。包含在 Briefcase 订阅中。",
   "send21-mcp": "send21 的官方远程 MCP（https://send21.io/mcp，API 密钥或 OAuth），用于 BTC（链上和闪电网络）、USDC、USDT、EURC、SOL 和 ETH 的加密货币支付链接和付款请求。智能体准备付款，由真人确认后从自己的钱包签名并发送。send21 从不保管密钥或资金。账户免费；每笔付款收取一次费用，仅在付款完成时收取。",
   "backtestingmax-mcp": "BacktestingMax 的官方托管 MCP（https://mcp.backtestingmax.com/mcp）。使用 BacktestingMax Pro 方案并通过带有允许（Allow）步骤的浏览器登录后，助手可以运行回测、查询市场统计数据，并查看或修改用户自己保存的策略、会话和项目。它不连接券商，也不下单。",
-  "moat-daily-mcp": "Moat Daily 的官方远程 MCP（https://www.moatdaily.com/mcp），无需 API 密钥或账户：只读的美股研究，基于 SEC EDGAR 文件、按所有者收益（Owner Earnings）计算的 DCF 估值、宏观指标和存档的每日刊期（8 个只读工具），另有免费的 REST API。免费。仅供参考，不构成投资建议。"
+  "moat-daily-mcp": "Moat Daily 的官方远程 MCP（https://www.moatdaily.com/mcp），无需 API 密钥或账户：只读的美股研究，基于 SEC EDGAR 文件、按所有者收益（Owner Earnings）计算的 DCF 估值、宏观指标和存档的每日刊期（8 个只读工具），另有免费的 REST API。免费。仅供参考，不构成投资建议。",
+  "polycool-polymarket-mcp": "Polycool 面向 Polymarket 数据的官方免费只读 MCP 服务器和 REST API：按类别划分的顶级交易者、聪明钱动向、巨鲸交易、盈亏排行榜和市场统计。无需 API 密钥、注册或钱包；不会下单。公开的文档仓库采用 MIT 许可证，该服务器在官方 MCP Registry 中登记为 com.polycoolapp/polymarket。运营 Polycool 的 Polycool LLC 同时也运营 copy.top。",
+  "fiz-mcp": "FIZ（FIZ PT, Unipessoal Lda）的官方托管 MCP，仅用于葡萄牙境内的开票：查找单据、起草发票，并开具经 AT 认证、会报送葡萄牙税务局（AT）的发票。用户通过 OAuth 登录并选择公司和权限；只有在用户确认预览后才会开具发票。在官方 MCP Registry 中登记为 co.fiz/fiz。免费增值模式。"
  },
  "faq": {
   "title": "常见问题",
