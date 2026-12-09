@@ -3614,8 +3614,8 @@
       "free_tier": "Requires a Robinhood individual investing account",
       "paid_from": "None",
       "details": "No separate MCP fee found. OAuth (PKCE); trades only in a dedicated MCP account; market/limit/stop orders, no multi-leg; trade approvals are turned off by default for MCP accounts (external agents), per Robinhood support (https://robinhood.com/us/en/support/articles/trading-with-your-agent/). Commission-free trading per Robinhood (other fees may apply).",
-      "source": "https://robinhood.com/us/en/support/articles/trading-fees-on-robinhood/",
-      "checked": "2026-10-29"
+      "source": "https://robinhood.com/us/en/support/articles/trading-with-your-agent/",
+      "checked": "2026-12-09"
     },
     "remote_mcp_url": "https://agent.robinhood.com/mcp/trading",
     "capabilities": [
@@ -7014,7 +7014,7 @@
     "name": "TILLA",
     "type": "mcp",
     "category": "market-data",
-    "description": "Official MCP server from TILLA (TillaCrypto) for read-only market data on one UTC clock: US stocks and ETFs, coins, futures, FX, rates, macro, spot ETF flows and TILLA's own Bitcoin node. Use the hosted server at https://mcp.tillacrypto.com/mcp or run it locally with pip install tilla-mcp (MIT, 22 tools). A free key needs no card; paid plans add history and higher limits.",
+    "description": "Official MCP server from TILLA (TillaCrypto) for read-only market data on one UTC clock: US stocks and ETFs, coins, futures, FX, rates, macro, spot ETF flows and TILLA's own Bitcoin node. Use the hosted server at https://mcp.tillacrypto.com/mcp or run it locally with pip install tilla-mcp (MIT, 22 tools). A free key needs no card; its MCP also includes a tool that issues a free API key. Paid plans add history and higher limits.",
     "repo": "https://github.com/TillaCrypto/tilla",
     "homepage": "https://tillacrypto.com/",
     "docs": "https://tillacrypto.com/docs",
@@ -7125,7 +7125,7 @@
       "checked": "2026-12-09"
     },
     "remote_mcp_url": "https://api.briefcase.so/mcp",
-    "license": "unknown",
+    "license": "MIT",
     "verification": {
       "checked_at": "2026-12-09",
       "status": "under_review",
@@ -7355,9 +7355,9 @@
     "official": true,
     "pricing": {
       "model": "freemium",
-      "free_tier": "Invoicing is free for self-employed workers in Portugal (per the submission); other features are on paid plans",
-      "paid_from": null,
-      "details": "Freemium: the submission says invoicing is free for self-employed workers in Portugal, with other features on paid plans. The plans page lists paid plans with a 14-day free trial and no card required (checked 2026-12-09).",
+      "free_tier": "FIZ Base: \u20ac0, free forever",
+      "paid_from": "\u20ac7.49/mo intro (\u20ac14.99 regular)",
+      "details": "The plans page lists FIZ Base at \u20ac0 per month, free forever, with certified invoicing. Paid plans start at \u20ac7.49/month on the introductory offer (\u20ac14.99 regular), with a 14-day free trial and no card required (checked 2026-12-09).",
       "source": "https://fiz.co/en/planos/",
       "checked": "2026-12-09"
     },
