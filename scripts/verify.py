@@ -396,6 +396,35 @@ LIC = [("Apache-2.0", r"Apache License"), ("MIT", r"\bMIT License|Permission is 
        ("GPL-2.0", r"GNU GENERAL PUBLIC LICENSE\s+Version 2"), ("BSD-3-Clause", r"Redistribution and use in source and binary forms"),
        ("MPL-2.0", r"Mozilla Public License"), ("Unlicense", r"This is free and unencumbered"), ("ISC", r"\bISC License")]
 
+# Creative Commons: GitHub reports these as NOASSERTION, so they are recognised from the LICENSE text.
+# Most specific variant first (NC-ND before ND, NC-SA before SA/NC, ...). Output uses the common name, e.g. "CC BY 4.0".
+_CC_MENTION = r"creative\s*commons|creativecommons\.org|\bCC[\s-]?(?:BY|0)\b"
+_CC_VARIANTS = [
+    ("BY-NC-ND", r"attribution[\s-]*non[\s-]*commercial[\s-]*no[\s-]*deriv|\bby[\s-]*nc[\s-]*nd\b"),
+    ("BY-NC-SA", r"attribution[\s-]*non[\s-]*commercial[\s-]*share[\s-]*alike|\bby[\s-]*nc[\s-]*sa\b"),
+    ("BY-NC", r"attribution[\s-]*non[\s-]*commercial|\bby[\s-]*nc\b"),
+    ("BY-ND", r"attribution[\s-]*no[\s-]*deriv|\bby[\s-]*nd\b"),
+    ("BY-SA", r"attribution[\s-]*share[\s-]*alike|\bby[\s-]*sa\b"),
+    ("BY", r"\battribution\b|\bcc[\s-]*by\b"),
+]
+
+def detect_cc_license(t):
+    """Creative Commons license named in a LICENSE text (e.g. "CC BY 4.0", "CC BY-SA 4.0", "CC0 1.0"), else None."""
+    if not t or not re.search(_CC_MENTION, t, re.I):
+        return None
+    if re.search(r"\bCC0\b|creative\s*commons\s*(?:zero|0\b)", t, re.I):
+        return "CC0 1.0"
+    for name, p in _CC_VARIANTS:
+        m = re.search(p, t, re.I)
+        if m:
+            v = re.search(r"(\d\.\d)", t[m.end():m.end() + 40])
+            return f"CC {name}" + (f" {v.group(1)}" if v else "")
+    return None
+
+def detect_license_text(t):
+    """License name from a LICENSE file's text; "Other (see repo)" when nothing is recognised."""
+    return detect_cc_license(t) or next((k for k, p in LIC if re.search(p, t, re.I)), "Other (see repo)")
+
 def api(path):
     """GitHub REST GET: GITHUB_TOKEN if set, else the logged-in `gh` CLI if available, else None."""
     if TOKEN:
@@ -461,7 +490,7 @@ def gh_info(repo_url, collection=False):
         for fn in ("LICENSE", "LICENSE.md", "LICENSE.txt", "LICENCE", "license"):
             t = raw(owner, name, fn)
             if t:
-                out["license"] = next((k for k, p in LIC if re.search(p, t, re.I)), "Other (see repo)"); break
+                out["license"] = detect_license_text(t); break
     return out, owner, name
 
 def detect_packages(owner, name):
@@ -743,6 +772,12 @@ def parse_only(args, known_ids):
     return only
 
 
+def curated_license(t):
+    """Seed field "license": a curated license that wins over whatever the repo's LICENSE file or GitHub reports.
+    Use it when detection is wrong for the entry (e.g. a repo whose LICENSE covers only part of it)."""
+    v = t.get("license")
+    return v.strip() if isinstance(v, str) and v.strip() else None
+
 def main():
     seed = json.load(open(os.path.join(ROOT, "data/seed.json")))
     # A repo shared by several entries is a collection/monorepo: none of them gets its stars.
@@ -766,7 +801,7 @@ def main():
         v = fresh[t["id"]]
         t = dict(t); t.pop("manual_check", None); t["verification"] = v
         g = v.get("github") or {}
-        t["license"] = g.get("license") or ("Proprietary / ToS" if t["type"] == "api" or not t.get("repo") else "unknown")
+        t["license"] = curated_license(t) or g.get("license") or ("Proprietary / ToS" if t["type"] == "api" or not t.get("repo") else "unknown")
         # keep subfolder URLs (collections) and pinned slugs; otherwise follow GitHub renames
         if g.get("final_url") and not g.get("collection") and not t.get("repo_keep") and not g.get("cross_org_redirect"): t["repo"] = g["final_url"]
         tools.append(t)
