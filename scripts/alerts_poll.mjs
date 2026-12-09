@@ -19,12 +19,19 @@ const MAX_PAGES = 10;
 export const itemKey = (repo, it) => `${repo}#${it.number}@${it.created_at}`;
 
 /** Start (exclusive) and end (inclusive) of the window for one repo. */
-export function computeWindow(state, repo, nowMs) {
+// Fixed start time set when the stored-time poll was introduced. The poll never looks back before it,
+// so items created before it are not announced again on the first run, when nothing is stored yet.
+export const POLL_NOT_BEFORE = "2026-12-09T15:56:00Z";
+
+/** Window start: the stored time, or 26 hours back when nothing is stored; never before notBefore. */
+export function computeWindow(state, repo, nowMs, notBefore = POLL_NOT_BEFORE) {
   const until = nowMs - GRACE_MS;
   const stored = Date.parse(state?.polled_at?.[repo]);
   let since = Number.isFinite(stored) ? stored : until - FALLBACK_MS;
-  if (since > until) since = until; // clock skew: never move backwards past "now"
   if (since < until - MAX_LOOKBACK_MS) since = until - MAX_LOOKBACK_MS;
+  const floor = Date.parse(notBefore);
+  if (Number.isFinite(floor) && since < floor) since = floor;
+  if (since > until) since = until; // clock skew or floor ahead of now: empty window
   return { since, until };
 }
 
@@ -136,7 +143,7 @@ export async function main(mode, env = process.env) {
     const selectedByRepo = {};
     const lines = [];
     for (const repo of repos) {
-      const { since, until } = computeWindow(state, repo, now);
+      const { since, until } = computeWindow(state, repo, now, env.POLL_NOT_BEFORE || POLL_NOT_BEFORE);
       untilByRepo[repo] = until;
       const items = await listItems(repo, since, token);
       let covered = new Set();

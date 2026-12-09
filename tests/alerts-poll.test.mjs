@@ -7,28 +7,29 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import {
   computeWindow, selectNew, coveredNumbers, nextState, itemKey, main,
-  FALLBACK_MS, MAX_LOOKBACK_MS, GRACE_MS,
+  FALLBACK_MS, MAX_LOOKBACK_MS, GRACE_MS, POLL_NOT_BEFORE,
 } from "../scripts/alerts_poll.mjs";
 
 const REPO = "o/site";
 const NOW = Date.parse("2026-12-09T12:00:00Z");
+const NO_FLOOR = "2000-01-01T00:00:00Z"; // isolates the stored-time and fallback logic from the fixed floor
 const iso = (ms) => new Date(ms).toISOString();
 const item = (number, minutesAgo, extra = {}) => ({ number, created_at: iso(NOW - minutesAgo * 60e3), title: `t${number}`, html_url: `https://x/${number}`, user: { login: "u" }, ...extra });
 
 test("window: stored time is used; missing, invalid or future times fall back safely", () => {
   const until = NOW - GRACE_MS;
   const stored = iso(NOW - 5 * 3600e3);
-  assert.deepEqual(computeWindow({ polled_at: { [REPO]: stored } }, REPO, NOW), { since: Date.parse(stored), until });
-  assert.equal(computeWindow({}, REPO, NOW).since, until - FALLBACK_MS); // nothing stored: 26 hours
-  assert.equal(computeWindow(undefined, REPO, NOW).since, until - FALLBACK_MS);
-  assert.equal(computeWindow({ polled_at: { [REPO]: "garbage" } }, REPO, NOW).since, until - FALLBACK_MS);
-  assert.equal(computeWindow({ polled_at: { [REPO]: iso(NOW + 3600e3) } }, REPO, NOW).since, until); // clock skew
-  assert.equal(computeWindow({ polled_at: { [REPO]: iso(NOW - 30 * 86400e3) } }, REPO, NOW).since, until - MAX_LOOKBACK_MS);
+  assert.deepEqual(computeWindow({ polled_at: { [REPO]: stored } }, REPO, NOW, NO_FLOOR), { since: Date.parse(stored), until });
+  assert.equal(computeWindow({}, REPO, NOW, NO_FLOOR).since, until - FALLBACK_MS); // nothing stored: 26 hours
+  assert.equal(computeWindow(undefined, REPO, NOW, NO_FLOOR).since, until - FALLBACK_MS);
+  assert.equal(computeWindow({ polled_at: { [REPO]: "garbage" } }, REPO, NOW, NO_FLOOR).since, until - FALLBACK_MS);
+  assert.equal(computeWindow({ polled_at: { [REPO]: iso(NOW + 3600e3) } }, REPO, NOW, NO_FLOOR).since, until); // clock skew
+  assert.equal(computeWindow({ polled_at: { [REPO]: iso(NOW - 30 * 86400e3) } }, REPO, NOW, NO_FLOOR).since, until - MAX_LOOKBACK_MS);
   assert.equal(FALLBACK_MS, 26 * 3600e3);
 });
 
 test("select: only items inside (since, until], oldest first, issues and PRs alike", () => {
-  const { since, until } = computeWindow({ polled_at: { [REPO]: iso(NOW - 60 * 60e3) } }, REPO, NOW);
+  const { since, until } = computeWindow({ polled_at: { [REPO]: iso(NOW - 60 * 60e3) } }, REPO, NOW, NO_FLOOR);
   const items = [
     item(9, 1), // newer than the grace period: left for the next poll
     item(8, 10), item(7, 20, { pull_request: {} }), // PR, as returned for forks too
@@ -79,7 +80,7 @@ test("next state: an undelivered alert holds the stored time back so it is retri
   assert.equal(Date.parse(s.polled_at[REPO]), Date.parse(b.created_at) - 1000);
   assert.ok(s.seen.includes(itemKey(REPO, a)) && s.seen.includes(itemKey(REPO, c)) && !s.seen.includes(itemKey(REPO, b)));
   // the next poll picks up only b (a is before the window, c is remembered)
-  const { since } = computeWindow(s, REPO, NOW + 15 * 60e3);
+  const { since } = computeWindow(s, REPO, NOW + 15 * 60e3, NO_FLOOR);
   const again = selectNew([a, b, c], { repo: REPO, since, until: NOW, seen: s.seen });
   assert.deepEqual(again.map((i) => i.number), [2]);
 });
@@ -87,7 +88,7 @@ test("next state: an undelivered alert holds the stored time back so it is retri
 test("end to end with a mocked API: select, then finalize; the token and topic never reach the output", async () => {
   const dir = mkdtempSync(join(tmpdir(), "poll-"));
   const env = {
-    GITHUB_TOKEN: "ghs_FAKE_TEST_TOKEN", GITHUB_REPOSITORY: REPO, POLL_REPOS: `${REPO},o/awesome`, POLL_NOW: iso(NOW),
+    GITHUB_TOKEN: "ghs_FAKE_TEST_TOKEN", GITHUB_REPOSITORY: REPO, POLL_REPOS: `${REPO},o/awesome`, POLL_NOW: iso(NOW), POLL_NOT_BEFORE: NO_FLOOR,
     STATE_FILE: join(dir, "state", "state.json"), OUT_FILE: join(dir, "new.jsonl"), WINDOW_FILE: join(dir, "win.json"), FAILED_FILE: join(dir, "failed.txt"),
   };
   const calls = [];
@@ -121,4 +122,23 @@ test("end to end with a mocked API: select, then finalize; the token and topic n
   assert.ok(calls.every((c) => c.auth === "Bearer ghs_FAKE_TEST_TOKEN"));
   const out = readFileSync(env.OUT_FILE, "utf8") + readFileSync(env.STATE_FILE, "utf8") + logs.join("\n");
   assert.ok(!out.includes("ghs_FAKE_TEST_TOKEN"));
+});
+
+test("floor: never looks back before POLL_NOT_BEFORE, stored or not; items before it are not selected", () => {
+  const floor = Date.parse(POLL_NOT_BEFORE);
+  const at = (minutesFromFloor) => iso(floor + minutesFromFloor * 60e3);
+  const nowMs = floor + 60 * 60e3; // one hour after the floor
+  const until = nowMs - GRACE_MS;
+  assert.equal(computeWindow({}, REPO, nowMs).since, floor); // nothing stored: 26h back is before the floor
+  assert.equal(computeWindow({ polled_at: { [REPO]: at(-300) } }, REPO, nowMs).since, floor); // stored before the floor
+  assert.equal(computeWindow({ polled_at: { [REPO]: at(30) } }, REPO, nowMs).since, floor + 30 * 60e3); // later stored time wins
+  // before the floor is reached, the window is empty
+  assert.deepEqual(computeWindow({}, REPO, floor), { since: floor - GRACE_MS, until: floor - GRACE_MS });
+  const items = [
+    { number: 39, created_at: at(-880) }, { number: 40, created_at: at(-370) },
+    { number: 97, created_at: at(-34), pull_request: {} }, { number: 98, created_at: at(-30), pull_request: {} },
+    { number: 41, created_at: at(20) },
+  ];
+  const { since } = computeWindow({}, REPO, nowMs);
+  assert.deepEqual(selectNew(items, { repo: REPO, since, until }).map((i) => i.number), [41]);
 });
