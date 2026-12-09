@@ -1,6 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { tools, CATEGORIES } from "../../lib/data";
+import { categoryToolCount } from "../../lib/categoryCount";
 import { langParams, useT } from "../../i18n";
 import TitleText from "../../components/TitleText.astro";
 export function getStaticPaths() { return langParams().map((params) => ({ params })); }
@@ -8,5 +9,5 @@ const lang = Astro.params.lang ?? "en"; const { t, p, desc } = useT(lang);
 ---
 <Base title={t("cats.title")} description={t("cats.desc")} lang={lang}>
 <div class="wrap page"><h1>{t("cats.title")}</h1>
-<div class="grid">{CATEGORIES.map((c) => <a class="card" href={p(`/category/${c.slug}/`)}><h2 class="card-t" title={t(`cat.${c.slug}`)[0]}><TitleText text={`${c.icon} ${t(`cat.${c.slug}`)[0]}`} /></h2><p>{t(`cat.${c.slug}`)[2]}</p><div class="meta">{tools.filter((x) => x.category === c.slug).length} {t("common.tools")}</div></a>)}</div></div>
+<div class="grid">{CATEGORIES.map((c) => <a class="card" href={p(`/category/${c.slug}/`)}><h2 class="card-t" title={t(`cat.${c.slug}`)[0]}><TitleText text={`${c.icon} ${t(`cat.${c.slug}`)[0]}`} /></h2><p>{t(`cat.${c.slug}`)[2]}</p><div class="meta">{categoryToolCount(tools, c.slug)} {t("common.tools")}</div></a>)}</div></div>
 </Base>

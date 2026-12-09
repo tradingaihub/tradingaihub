@@ -10,6 +10,7 @@
 import raw from "../../data/tools.json";
 import { AFFILIATES, SITE } from "../config";
 import { affUrl, isAff, untagUrl } from "./aff";
+import { categoryToolCount } from "./categoryCount";
 import { tools as siteTools, CATEGORIES, STATUS, TYPE_LABEL, starsOf, lastCommit, isCollection, pkgOf, securityOf, isVerified, publicStatus } from "./data";
 
 export const API_VERSION = "1.0.0";
@@ -82,7 +83,7 @@ export const publicTools = (raw as any[]).map(publicTool);
 export const publicCategories = CATEGORIES.map((c) => ({
   slug: c.slug, name: c.name, short: c.short, icon: c.icon, description: c.blurb,
   url: `${SITE.url}/category/${c.slug}/`,
-  count: publicTools.filter((t) => t.category === c.slug).length,
+  count: categoryToolCount(publicTools, c.slug),
 }));
 
 const latestCheck = publicTools.map((t) => t.checked_at || "").sort().at(-1) || null;

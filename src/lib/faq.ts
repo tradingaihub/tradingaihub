@@ -5,6 +5,7 @@
 import { SITE } from "../config";
 import { LOCALES, useT } from "../i18n";
 import { tools, CATEGORIES, starsOf, verificationReport, isVerified } from "./data";
+import { toolsInCategory } from "./categoryCount";
 
 export type QA = { q: string; a: string };
 const iso = (s: string) => `\u2068${s}\u2069`;
@@ -28,7 +29,7 @@ export function homeFaq(lang: string): QA[] {
 export function categoryFaq(lang: string, slug: string): QA[] {
   const { t } = useT(lang);
   const name = t(`cat.${slug}`)[0];
-  const list = tools.filter((x) => x.category === slug);
+  const list = toolsInCategory(tools, slug);
   const verified = list.filter((x) => isVerified(x));
   const top = verified.filter((x) => starsOf(x) != null).sort((a, b) => (starsOf(b) ?? 0) - (starsOf(a) ?? 0)).slice(0, 3);
   const official = list.filter((x) => x.official).length;

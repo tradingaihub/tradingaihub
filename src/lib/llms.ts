@@ -3,6 +3,7 @@
 import { SITE } from "../config";
 import { LOCALES, useT } from "../i18n";
 import { tools, CATEGORIES, COMPARISONS, STATUS, TYPE_LABEL, byStars, verificationReport, isVerified, isHighRisk, publicStatus } from "./data";
+import { toolsInCategory } from "./categoryCount";
 import { EDITORIAL_COMPARES } from "./bestPages";
 // Outbound vendor URLs (repo, homepage, pricing source, remote MCP) come from RAW data/tools.json: data.ts runs them through
 // affUrl(), and affiliate IDs must never reach LLM context files. Internal URLs come from the ids.
@@ -19,7 +20,7 @@ export const GUIDES: { slug: string; title: string; summary: string }[] = [];
 const u = (path: string) => `${SITE.url}${path}`;
 const md = (s: string) => String(s ?? "").replace(/\s+/g, " ").replace(/([\[\]])/g, "\\$1").trim();
 const order: Record<string, number> = { verified: 0, under_review: 1, not_verified: 2 };
-export const toolsIn = (slug: string) => tools.filter((x) => x.category === slug).sort((a, b) => (order[publicStatus(a)] ?? 9) - (order[publicStatus(b)] ?? 9) || byStars(a, b));
+export const toolsIn = (slug: string) => toolsInCategory(tools, slug).sort((a, b) => (order[publicStatus(a)] ?? 9) - (order[publicStatus(b)] ?? 9) || byStars(a, b));
 const checked = () => String(verificationReport.checked_at || "").slice(0, 10);
 const langs = () => LOCALES.map((l) => `${l.name} (${l.code === "en" ? "/" : `/${l.code}/`})`).join(", ");
 

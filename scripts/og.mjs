@@ -6,6 +6,7 @@ import { chromium } from "playwright-core";
 import fs from "node:fs";
 import crypto from "node:crypto";
 import { execFileSync } from "node:child_process";
+import { categoryToolCount } from "../src/lib/categoryCount.ts";
 const t0 = Date.now();
 const tools = JSON.parse(fs.readFileSync("data/tools.json", "utf8"));
 const cfg = fs.readFileSync("src/config.ts", "utf8"); const brand = cfg.match(/name: "([^"]+)"/)[1]; const domain = cfg.match(/domain: "([^"]+)"/)[1];
@@ -65,7 +66,7 @@ const card = (kicker, title, sub, badge = SITE_BADGE) => `<html><head>${FONTS}</
 <div style="display:flex;justify-content:space-between;color:#475569;font-size:26px"><span>${esc(sub)}</span><span>${esc(domain)}</span></div></body></html>`;
 const jobs = [["home", card("Free directory", "AI tools for finance & trading", homeSub)],
   ["weekly", card("Weekly leaderboard", "State of finance AI tools", weeklySub)],
-  ...cats.map((c) => [`category-${c.slug}`, card("Category", `${c.icon} ${c.name}`, `${tools.filter((t) => t.category === c.slug).length} tools · free${fresh ? " · verified weekly" : ""}`)]),
+  ...cats.map((c) => [`category-${c.slug}`, card("Category", `${c.icon} ${c.name}`, `${categoryToolCount(tools, c.slug)} tools · free${fresh ? " · verified weekly" : ""}`)]),
   ...comps.map((c) => [`compare-${c.slug}`, card("Comparison", c.title, "Pricing, status, stars & install — side by side")]),
   ["blog", card("Blog", "AI tools for finance & trading, explained", "Articles by TradingAIHub Editorial")],
   ...blogPosts.map((b) => [`blog-${b.slug}`, card("Blog", b.title, "TradingAIHub Editorial")]),
