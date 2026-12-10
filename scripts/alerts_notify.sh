@@ -3,7 +3,8 @@
 # Reads new.jsonl, writes failed.txt (keys not confirmed delivered). The alert topic comes from NTFY_TOPIC and is never echoed.
 # Every selected item is listed in failed.txt first; a key is removed only after its alert got ntfy http 200.
 # So an early exit (missing topic, curl transport error, a bad row) leaves the undelivered items in failed.txt
-# and the next poll retries them. The saved poll time is written only when failed.txt exists and is empty.
+# and the next poll retries them. The saved poll time is written only when failed.txt exists: it advances to the
+# end of the window when failed.txt is empty, and is held back to just before the oldest undelivered item otherwise.
 set -uo pipefail
 NEW_FILE=${NEW_FILE:-new.jsonl}
 FAILED_FILE=${FAILED_FILE:-failed.txt}
