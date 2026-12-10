@@ -112,6 +112,19 @@ async function gh(path, token) {
   return res.json();
 }
 
+/** Workflow runs of the event-triggered alert, newest first, created since `sinceMs` minus one hour (paged). */
+async function listEventRuns(repo, workflow, sinceMs, token) {
+  const created = encodeURIComponent(`>=${new Date(sinceMs - 3600e3).toISOString()}`);
+  const all = [];
+  for (let page = 1; page <= MAX_PAGES; page++) {
+    const data = await gh(`/repos/${repo}/actions/workflows/${workflow}/runs?per_page=100&page=${page}&created=${created}`, token);
+    const batch = Array.isArray(data?.workflow_runs) ? data.workflow_runs : [];
+    all.push(...batch);
+    if (batch.length < 100) break;
+  }
+  return all;
+}
+
 /** Newest-first listing of issues and pull requests (forks included) until it reaches `sinceMs`. */
 async function listItems(repo, sinceMs, token) {
   const all = [];
@@ -142,16 +155,23 @@ export async function main(mode, env = process.env) {
     const untilByRepo = {};
     const selectedByRepo = {};
     const lines = [];
+    const polledRepos = [];
     for (const repo of repos) {
       const { since, until } = computeWindow(state, repo, now, env.POLL_NOT_BEFORE || POLL_NOT_BEFORE);
+      let items;
+      try {
+        items = await listItems(repo, since, token);
+      } catch (e) {
+        // One repo's API failure does not block the others; its stored time stays where it was, so nothing is missed.
+        console.log(`${repo}: could not list issues and PRs (${e.message}); its stored time is left unchanged`);
+        continue;
+      }
       untilByRepo[repo] = until;
-      const items = await listItems(repo, since, token);
+      polledRepos.push(repo);
       let covered = new Set();
       if (repo === eventRepo) {
         try {
-          const created = encodeURIComponent(`>=${new Date(since - 3600e3).toISOString()}`);
-          const runs = await gh(`/repos/${repo}/actions/workflows/${workflow}/runs?per_page=100&created=${created}`, token);
-          covered = coveredNumbers(runs.workflow_runs);
+          covered = coveredNumbers(await listEventRuns(repo, workflow, since, token));
         } catch (e) {
           console.log(`could not read event-triggered runs (${e.message}); not deduplicating against them`);
         }
@@ -166,11 +186,15 @@ export async function main(mode, env = process.env) {
       }
       console.log(`${repo}: window ${new Date(since).toISOString()} .. ${new Date(until).toISOString()}, ${items.length} listed, ${picked.length} new`);
     }
+    // A repo that could not be listed is left out of the window, so finalize keeps its stored time. The step still
+    // succeeds when at least one repo was listed, so the later steps send and record the alerts that were selected.
+    if (!polledRepos.length) throw new Error("could not list issues and PRs for any repo");
     writeFileSync(out, lines.length ? lines.join("\n") + "\n" : "");
-    writeFileSync(winFile, JSON.stringify({ repos, untilByRepo, selectedByRepo }));
+    writeFileSync(winFile, JSON.stringify({ repos: polledRepos, untilByRepo, selectedByRepo }));
   } else if (mode === "finalize") {
     const failedFile = env.FAILED_FILE || "failed.txt";
-    const failedKeys = existsSync(failedFile) ? readFileSync(failedFile, "utf8").split("\n").filter(Boolean) : [];
+    if (!existsSync(failedFile)) throw new Error("failed.txt is missing: the notify step did not record delivery results; poll time not stored");
+    const failedKeys = readFileSync(failedFile, "utf8").split("\n").filter(Boolean);
     const win = JSON.parse(readFileSync(winFile, "utf8"));
     const next = nextState(readState(stateFile), { ...win, failedKeys }, now);
     mkdirSync(dirname(nextFile), { recursive: true });

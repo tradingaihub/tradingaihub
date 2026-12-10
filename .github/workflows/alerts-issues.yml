@@ -72,7 +72,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: scripts/alerts_poll.mjs
+          sparse-checkout: |
+            scripts/alerts_poll.mjs
+            scripts/alerts_notify.sh
           sparse-checkout-cone-mode: false
           persist-credentials: false
       # Newest cache whose key starts with the prefix = the last stored poll state.
@@ -92,45 +94,12 @@ jobs:
       - name: Notify
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: |
-          set -uo pipefail
-          [ -n "$NTFY_TOPIC" ] || { echo "NTFY_TOPIC missing"; exit 1; }
-          : > failed.txt
-          while IFS= read -r row; do
-            repo=$(printf '%s' "$row" | jq -r .repo)
-            key=$(printf '%s' "$row" | jq -r .key)
-            url=$(printf '%s' "$row" | jq -r .url | tr -d '\r\n')
-            user=$(printf '%s' "$row" | jq -r .user | tr -d '\r\n')
-            raw_title=$(printf '%s' "$row" | jq -r .title)
-            is_pr=$(printf '%s' "$row" | jq -r .is_pr)
-            name="$(printf '%s' "$raw_title" | tr -d '\r\n' | cut -c1-120)"
-            if [ "$repo" = "$GITHUB_REPOSITORY" ]; then
-              if [ "$is_pr" = "true" ]; then
-                hdr="New pull request"; tags="mailbox_with_mail"
-              elif printf '%s' "$raw_title" | grep -q '^\[Submit\]'; then
-                hdr="New tool submission"; tags="toolbox"
-              else
-                hdr="New issue"; tags="inbox"
-              fi
-            elif [ "$is_pr" = "true" ]; then
-              hdr="New awesome-list PR"; tags="mailbox_with_mail"
-            elif printf '%s' "$raw_title" | grep -q '^\[Submit\]'; then
-              hdr="New awesome-list submission"; tags="toolbox"
-            else
-              hdr="New awesome-list issue"; tags="inbox"
-            fi
-            printf '%s\nby @%s\n%s\n' "$name" "$user" "$url" > msg.txt
-            code=$(curl -sS --max-time 20 --retry 2 -o /dev/null -w '%{http_code}' \
-              -H "Title: $hdr" -H "Tags: $tags" -H "Priority: 3" -H "Click: $url" \
-              --data-binary @msg.txt "https://ntfy.sh/$NTFY_TOPIC")
-            echo "ntfy http $code"
-            [ "$code" = 200 ] || printf '%s\n' "$key" >> failed.txt
-          done < new.jsonl
-          [ ! -s failed.txt ] || { echo "$(wc -l < failed.txt) alert(s) not delivered; they are retried on the next poll"; exit 1; }
+        run: bash scripts/alerts_notify.sh
       # Runs even when a delivery failed, so the stored time stops just before the first undelivered item.
+      # Notify writes failed.txt before sending anything; if it is missing, Notify never got that far and nothing is stored.
       - name: Store poll time
         id: finalize
-        if: ${{ !cancelled() && hashFiles('alerts-window.json') != '' }}
+        if: ${{ !cancelled() && hashFiles('alerts-window.json') != '' && hashFiles('failed.txt') != '' }}
         run: node scripts/alerts_poll.mjs finalize
       - name: Save last poll time
         if: ${{ !cancelled() && steps.finalize.outcome == 'success' }}
