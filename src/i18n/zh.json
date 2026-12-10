@@ -652,7 +652,8 @@
   "backtestingmax-mcp": "BacktestingMax 的官方托管 MCP（https://mcp.backtestingmax.com/mcp）。使用 BacktestingMax Pro 方案并通过带有允许（Allow）步骤的浏览器登录后，助手可以运行回测、查询市场统计数据，并查看或修改用户自己保存的策略、会话和项目。它不连接券商，也不下单。",
   "moat-daily-mcp": "Moat Daily 的官方远程 MCP（https://www.moatdaily.com/mcp），无需 API 密钥或账户：只读的美股研究，基于 SEC EDGAR 文件、按所有者收益（Owner Earnings）计算的 DCF 估值、宏观指标和存档的每日刊期（8 个只读工具），另有免费的 REST API。免费。仅供参考，不构成投资建议。",
   "polycool-polymarket-mcp": "Polycool 面向 Polymarket 数据的官方免费只读 MCP 服务器和 REST API：按类别划分的顶级交易者、聪明钱动向、巨鲸交易、盈亏排行榜和市场统计。无需 API 密钥、注册或钱包；不会下单。公开的文档仓库采用 MIT 许可证，该服务器在官方 MCP Registry 中登记为 com.polycoolapp/polymarket。运营 Polycool 的 Polycool LLC 同时也运营 copy.top。",
-  "fiz-mcp": "FIZ（FIZ PT, Unipessoal Lda）的官方托管 MCP，仅用于葡萄牙境内的开票：查找单据、起草发票，并开具经 AT 认证、会报送葡萄牙税务局（AT）的发票。用户通过 OAuth 登录并选择公司和权限；只有在用户确认预览后才会开具发票。在官方 MCP Registry 中登记为 co.fiz/fiz。免费增值模式。"
+  "fiz-mcp": "FIZ（FIZ PT, Unipessoal Lda）的官方托管 MCP，仅用于葡萄牙境内的开票：查找单据、起草发票，并开具经 AT 认证、会报送葡萄牙税务局（AT）的发票。用户通过 OAuth 登录并选择公司和权限；只有在用户确认预览后才会开具发票。在官方 MCP Registry 中登记为 co.fiz/fiz。免费增值模式。",
+  "tradevo-data-api": "官方 Tradevo Data API,由 Tradevo Technologies Inc. 运营:基于 SEC EDGAR 申报文件构建的美国股票时点(point-in-time)基本面数据(16 个指标,如 Revenue、NetIncome 和 EPSDiluted),每个数值都标注了其公开日期,可用于无前视偏差的回测。智能体使用 API 密钥调用只读 REST 接口 GET /v1/fundamentals(ticker、必填的 as_of 日期、年度或季度周期、可选的 concept),接口在 OpenAPI 3.1 规范中有文档说明。官方 Python SDK 是 PyPI 上的 tradevodata(MIT);其无需密钥的 sample() 返回 5 家公司的免费 CC0 样本。没有 MCP 服务器。这是一家独立数据供应商,并非 SEC 产品;仅覆盖仍在申报的美国公司,不含已退市公司。"
  },
  "faq": {
   "title": "常见问题",

@@ -652,7 +652,8 @@
   "backtestingmax-mcp": "BacktestingMax の公式ホスト型 MCP（https://mcp.backtestingmax.com/mcp）。BacktestingMax の Pro プランと、許可（Allow）ステップのあるブラウザでのサインインにより、アシスタントがバックテストの実行、市場統計の確認、ユーザー自身が保存した戦略・セッション・プロジェクトの確認や変更を行えます。ブローカーには接続せず、注文も出しません。",
   "moat-daily-mcp": "Moat Daily の公式リモート MCP（https://www.moatdaily.com/mcp）。API キーもアカウントも不要です。SEC EDGAR の提出書類に基づく米国株の読み取り専用リサーチ、オーナーアーニングスによる DCF 評価、マクロ指標、アーカイブされた日刊版を提供し（読み取り専用ツール 8 個）、無料の REST API もあります。無料。情報提供のみで、投資助言ではありません。",
   "polycool-polymarket-mcp": "Polymarket のデータ向けの、Polycool の公式・無料・読み取り専用の MCP サーバーおよび REST API。カテゴリ別のトップトレーダー、スマートマネーの動き、クジラの取引、損益ランキング、市場統計を提供します。API キー、登録、ウォレットは不要で、注文は出しません。公開ドキュメントのリポジトリは MIT ライセンスで、サーバーは公式 MCP Registry に com.polycoolapp/polymarket として登録されています。Polycool を運営する Polycool LLC は、copy.top も運営しています。",
-  "fiz-mcp": "ポルトガル国内限定の請求書発行向け、FIZ（FIZ PT, Unipessoal Lda）の公式ホスト型 MCP。書類の検索、請求書の下書き作成、ポルトガル税務当局（AT）に報告される AT 認定請求書の発行ができます。ユーザーは OAuth でサインインし、会社と権限を選択します。請求書はユーザーがプレビューを確認した後にのみ発行されます。公式 MCP Registry に co.fiz/fiz として登録されています。フリーミアム。"
+  "fiz-mcp": "ポルトガル国内限定の請求書発行向け、FIZ（FIZ PT, Unipessoal Lda）の公式ホスト型 MCP。書類の検索、請求書の下書き作成、ポルトガル税務当局（AT）に報告される AT 認定請求書の発行ができます。ユーザーは OAuth でサインインし、会社と権限を選択します。請求書はユーザーがプレビューを確認した後にのみ発行されます。公式 MCP Registry に co.fiz/fiz として登録されています。フリーミアム。",
+  "tradevo-data-api": "Tradevo Technologies Inc. が運営する公式 Tradevo Data API。SEC EDGAR の提出書類から作成した米国株のポイントインタイム財務データ(Revenue、NetIncome、EPSDiluted など16項目)で、各値には公開された日付が付いており、先読みバイアスのないバックテストに使えます。エージェントは API キーを使い、読み取り専用の REST 呼び出し GET /v1/fundamentals(ticker、必須の as_of 日付、年次または四半期の期間、任意の concept)を利用します。仕様は OpenAPI 3.1 で公開されています。公式 Python SDK は PyPI の tradevodata(MIT)で、キー不要の sample() は5社分の無料 CC0 サンプルを返します。MCP サーバーはありません。独立系データベンダーで、SEC の製品ではありません。対象は現在提出を続ける米国企業のみで、上場廃止企業は含まれません。"
  },
  "faq": {
   "title": "よくある質問",

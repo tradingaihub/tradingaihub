@@ -7381,5 +7381,41 @@
         }
       ]
     }
+  },
+  {
+    "id": "tradevo-data-api",
+    "name": "Tradevo Data",
+    "type": "api",
+    "category": "research-filings",
+    "description": "Official Tradevo Data API, operated by Tradevo Technologies Inc.: point-in-time US equity fundamentals built from SEC EDGAR filings (16 concepts such as Revenue, NetIncome and EPSDiluted), with every value stamped with the date it became public, for backtests without look-ahead bias. Agents use the read-only REST call GET /v1/fundamentals (ticker, a required as_of date, annual or quarterly period, optional concept) with an API key, documented in an OpenAPI 3.1 spec. The official Python SDK is tradevodata on PyPI (MIT); its keyless sample() returns a free 5-company CC0 sample. No MCP server. An independent data vendor, not an SEC product; active US filers only, with no delisted companies.",
+    "repo": null,
+    "homepage": "https://tradevodata.com/",
+    "docs": "https://tradevodata.com/docs#authentication",
+    "source_url": "https://tradevodata.com/terms",
+    "official": true,
+    "pricing": {
+      "model": "paid (trial)",
+      "free_tier": "3-day free trial (card required); a keyless 5-company CC0 sample needs no signup",
+      "paid_from": "$29/mo (Pro, after the trial)",
+      "details": "API keys are issued only after a card-backed checkout. The 3-day trial is an evaluation key (100 requests/day, 10 companies, rolling 3-year history); unless cancelled it converts to Pro at $29/month (5,000 requests and 2,500 distinct tickers a day, full-universe bulk download). Fees already charged are non-refundable except where required by law. A free CC0 sample of 5 companies (latest 3 fiscal years) needs no key.",
+      "source": "https://tradevodata.com/#pricing",
+      "checked": "2026-12-10"
+    },
+    "remote_mcp_url": null,
+    "license": "Proprietary / ToS",
+    "verification": {
+      "checked_at": "2026-12-10",
+      "status": "verified",
+      "checks": [
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        }
+      ]
+    }
   }
 ]
