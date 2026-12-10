@@ -652,7 +652,8 @@
   "backtestingmax-mcp": "BacktestingMax의 공식 호스팅 MCP(https://mcp.backtestingmax.com/mcp). BacktestingMax Pro 플랜과 허용(Allow) 단계가 있는 브라우저 로그인을 통해 어시스턴트가 백테스트를 실행하고, 시장 통계를 조회하고, 사용자가 저장한 전략·세션·프로젝트를 검토하거나 변경할 수 있습니다. 브로커에 연결하지 않으며 주문을 내지 않습니다.",
   "moat-daily-mcp": "Moat Daily의 공식 원격 MCP(https://www.moatdaily.com/mcp)로, API 키나 계정이 필요 없습니다. SEC EDGAR 공시에 근거한 읽기 전용 미국 주식 리서치, 소유주 이익(Owner Earnings) 기반 DCF 가치평가, 거시 지표, 보관된 일일 에디션을 제공하며(읽기 전용 도구 8개), 무료 REST API도 있습니다. 무료. 정보 제공용이며 투자 자문이 아닙니다.",
   "polycool-polymarket-mcp": "Polymarket 데이터를 위한 Polycool의 공식 무료 읽기 전용 MCP 서버 및 REST API입니다. 카테고리별 상위 트레이더, 스마트 머니 움직임, 고래 거래, 손익 리더보드, 시장 통계를 제공합니다. API 키, 가입, 지갑이 필요 없으며 주문을 내지 않습니다. 공개 문서 저장소는 MIT 라이선스이며, 서버는 공식 MCP Registry에 com.polycoolapp/polymarket으로 등록되어 있습니다. Polycool을 운영하는 Polycool LLC는 copy.top도 운영합니다.",
-  "fiz-mcp": "포르투갈 내 청구서 발행 전용인 FIZ(FIZ PT, Unipessoal Lda)의 공식 호스팅 MCP입니다. 문서 찾기, 청구서 초안 작성, 포르투갈 세무 당국(AT)에 보고되는 AT 인증 청구서 발행이 가능합니다. 사용자는 OAuth로 로그인해 회사와 권한을 선택하며, 청구서는 사용자가 미리보기를 확인한 뒤에만 발행됩니다. 공식 MCP Registry에 co.fiz/fiz로 등록되어 있습니다. 부분 유료."
+  "fiz-mcp": "포르투갈 내 청구서 발행 전용인 FIZ(FIZ PT, Unipessoal Lda)의 공식 호스팅 MCP입니다. 문서 찾기, 청구서 초안 작성, 포르투갈 세무 당국(AT)에 보고되는 AT 인증 청구서 발행이 가능합니다. 사용자는 OAuth로 로그인해 회사와 권한을 선택하며, 청구서는 사용자가 미리보기를 확인한 뒤에만 발행됩니다. 공식 MCP Registry에 co.fiz/fiz로 등록되어 있습니다. 부분 유료.",
+  "tradevo-data-api": "Tradevo Technologies Inc.가 운영하는 공식 Tradevo Data API: SEC EDGAR 공시로 만든 미국 주식의 point-in-time 펀더멘털 데이터(Revenue, NetIncome, EPSDiluted 등 16개 항목)로, 모든 값에 공개된 날짜가 표시되어 미래 정보 편향 없는 백테스트에 쓸 수 있습니다. 에이전트는 API 키로 읽기 전용 REST 호출 GET /v1/fundamentals(ticker, 필수 as_of 날짜, 연간 또는 분기 기간, 선택적 concept)를 사용하며, OpenAPI 3.1 명세로 문서화되어 있습니다. 공식 Python SDK는 PyPI의 tradevodata(MIT)이며, 키 없이 쓰는 sample()은 5개 기업의 무료 CC0 샘플을 반환합니다. MCP 서버는 없습니다. SEC 제품이 아닌 독립 데이터 공급업체이며, 현재 공시 중인 미국 기업만 다루고 상장 폐지된 기업은 포함하지 않습니다."
  },
  "faq": {
   "title": "자주 묻는 질문",
