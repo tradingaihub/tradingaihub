@@ -50,7 +50,11 @@ const metaFull = `${tool.name}: ${desc} ${t("tool.descSuffix")}`;
 const typ = t(`type.${tool.type}`);
 const catLabel = lang === "en" ? cshort.toLowerCase() : cshort;
 // Optional seo_title: a short page title that already fits with " | TradingAIHub". It wins so the tool name is never truncated.
-const pageTitle = tool.seo_title
+// Optional seo_titles: per-locale page titles (without the brand suffix) used only for the listed locales.
+const localeSeoTitle = tool.seo_titles?.[lang];
+const pageTitle = localeSeoTitle
+  ? `${localeSeoTitle} | ${SITE.name}`
+  : tool.seo_title
   ? `${tool.seo_title} | ${SITE.name}`
   : fitToolTitle(tool.name, typ, catLabel, t("tool.titleFor", { type: typ, cat: catLabel }), SITE.name);
 const metaDesc = tool.seo_title

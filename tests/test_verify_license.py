@@ -104,7 +104,7 @@ class VerifyRunKeepsCuratedLicense(unittest.TestCase):
     def test_uncurated_entries_still_follow_detection(self):
         seed = {t["id"]: t for t in json.load(open(os.path.join(ROOT, "data", "seed.json")))}
         curated = {i for i, t in seed.items() if V.curated_license(t)}
-        self.assertEqual(curated, {"fair-value-calculator-skills", "fair-value-calculator-mcp"})
+        self.assertEqual(curated, {"fair-value-calculator-skills", "fair-value-calculator-mcp", "briefcase-mcp"})
         before = {t["id"]: t.get("license") for t in json.load(open(os.path.join(ROOT, "data", "tools.json")))}
         out = self.run_verify("Other (see repo)")
         changed = [i for i in before if i not in curated and before[i] != out[i].get("license")]
