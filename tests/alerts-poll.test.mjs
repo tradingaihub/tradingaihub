@@ -142,3 +142,155 @@ test("floor: never looks back before POLL_NOT_BEFORE, stored or not; items befor
   const { since } = computeWindow({}, REPO, nowMs);
   assert.deepEqual(selectNew(items, { repo: REPO, since, until }).map((i) => i.number), [41]);
 });
+
+// --- Delivery results: undelivered alerts must stay in failed.txt so the next poll retries them. ---
+// The Notify step is scripts/alerts_notify.sh; it is run here the way GitHub runs a bash step
+// (bash --noprofile --norc -eo pipefail), with a stub curl. No network, dummy topic only.
+import { spawnSync } from "node:child_process";
+import { chmodSync, mkdirSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+
+const NOTIFY = fileURLToPath(new URL("../scripts/alerts_notify.sh", import.meta.url));
+const DUMMY_TOPIC = "dummy-topic-for-tests";
+
+/** Runs the notify script on two selected items. stub: "ok" | "transport" (curl exit 7) | "500" | { second: 500 }. */
+function runNotify({ topic = DUMMY_TOPIC, stub = "ok", rows = 2, badRow = false, noNewFile = false } = {}) {
+  const dir = mkdtempSync(join(tmpdir(), "notify-"));
+  const bin = join(dir, "bin");
+  mkdirSync(bin);
+  writeFileSync(join(bin, "curl"), `#!/bin/bash
+n=$(( $(cat "$STUB_COUNT" 2>/dev/null || echo 0) + 1 )); echo $n > "$STUB_COUNT"
+case "$CURL_STUB" in
+  transport) exit 7 ;;
+  500) printf 500 ;;
+  second500) if [ "$n" = 2 ]; then printf 500; else printf 200; fi ;;
+  *) printf 200 ;;
+esac
+`);
+  chmodSync(join(bin, "curl"), 0o755);
+  const lines = [];
+  for (let i = 1; i <= rows; i++) lines.push(JSON.stringify({ repo: REPO, key: `${REPO}#${i}@k${i}`, url: `https://x/${i}`, user: "u", title: `t${i}`, is_pr: false }));
+  if (badRow) lines[0] = "{not json";
+  if (!noNewFile) writeFileSync(join(dir, "new.jsonl"), lines.length ? lines.join("\n") + "\n" : "");
+  const r = spawnSync("bash", ["--noprofile", "--norc", "-eo", "pipefail", NOTIFY], {
+    cwd: dir, encoding: "utf8",
+    env: { PATH: `${bin}:${process.env.PATH}`, NTFY_TOPIC: topic, CURL_STUB: stub, STUB_COUNT: join(dir, "count"), GITHUB_REPOSITORY: REPO },
+  });
+  const failed = existsSync(join(dir, "failed.txt")) ? readFileSync(join(dir, "failed.txt"), "utf8").split("\n").filter(Boolean) : null;
+  return { code: r.status, failed, output: r.stdout + r.stderr, dir };
+}
+
+test("notify: missing topic -> every selected item stays in failed.txt", () => {
+  const r = runNotify({ topic: "" });
+  assert.equal(r.code, 1);
+  assert.deepEqual(r.failed, [`${REPO}#1@k1`, `${REPO}#2@k2`]);
+});
+
+test("notify: curl transport error (exit 7) under bash -e -> every selected item stays in failed.txt", () => {
+  const r = runNotify({ stub: "transport" });
+  assert.notEqual(r.code, 0);
+  assert.deepEqual(r.failed, [`${REPO}#1@k1`, `${REPO}#2@k2`]);
+  assert.ok(r.output.includes("ntfy http 000"));
+});
+
+test("notify: ntfy 500 -> the item stays in failed.txt; all 200 -> failed.txt is empty", () => {
+  const bad = runNotify({ stub: "500" });
+  assert.equal(bad.code, 1);
+  assert.deepEqual(bad.failed, [`${REPO}#1@k1`, `${REPO}#2@k2`]);
+  const mixed = runNotify({ stub: "second500" });
+  assert.equal(mixed.code, 1);
+  assert.deepEqual(mixed.failed, [`${REPO}#2@k2`]);
+  const ok = runNotify({ stub: "ok" });
+  assert.equal(ok.code, 0);
+  assert.deepEqual(ok.failed, []);
+  assert.ok(!ok.output.includes(DUMMY_TOPIC));
+});
+
+test("notify: new.jsonl jq cannot read -> no failed.txt, so the poll time is not stored", () => {
+  const r = runNotify({ badRow: true });
+  assert.equal(r.code, 1);
+  assert.equal(r.failed, null);
+});
+
+test("notify: nothing selected -> failed.txt exists and is empty, exit 0", () => {
+  const r = runNotify({ rows: 0 });
+  assert.equal(r.code, 0);
+  assert.deepEqual(r.failed, []);
+});
+
+test("notify: new.jsonl missing -> no failed.txt, so the poll time is not stored", () => {
+  const r = runNotify({ noNewFile: true });
+  assert.equal(r.code, 1);
+  assert.equal(r.failed, null);
+});
+
+test("finalize: a missing failed.txt is an error and the stored state is left untouched", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "fin-"));
+  mkdirSync(join(dir, "s"));
+  const prev = { polled_at: { [REPO]: iso(NOW - 3600e3) }, seen: [] };
+  writeFileSync(join(dir, "s", "state.json"), JSON.stringify(prev));
+  writeFileSync(join(dir, "win.json"), JSON.stringify({ repos: [REPO], untilByRepo: { [REPO]: NOW }, selectedByRepo: { [REPO]: [item(1, 30)] } }));
+  const env = { POLL_REPOS: REPO, STATE_FILE: join(dir, "s", "state.json"), WINDOW_FILE: join(dir, "win.json"), FAILED_FILE: join(dir, "failed.txt") };
+  await assert.rejects(main("finalize", env), /failed\.txt is missing/);
+  assert.deepEqual(JSON.parse(readFileSync(env.STATE_FILE, "utf8")), prev);
+});
+
+test("select: one repo's API failure does not block the other; the failed repo keeps its stored time", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "iso-"));
+  const storedA = iso(NOW - 3 * 3600e3);
+  mkdirSync(join(dir, "s"));
+  writeFileSync(join(dir, "s", "state.json"), JSON.stringify({ polled_at: { [REPO]: storedA, "o/awesome": storedA }, seen: [] }));
+  const env = {
+    GITHUB_TOKEN: "ghs_FAKE_TEST_TOKEN", GITHUB_REPOSITORY: REPO, POLL_REPOS: `o/awesome,${REPO}`, POLL_NOW: iso(NOW), POLL_NOT_BEFORE: NO_FLOOR,
+    STATE_FILE: join(dir, "s", "state.json"), OUT_FILE: join(dir, "new.jsonl"), WINDOW_FILE: join(dir, "win.json"), FAILED_FILE: join(dir, "failed.txt"),
+  };
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = async (url) => {
+    const p = new URL(url).pathname;
+    const json = (b) => ({ ok: true, status: 200, json: async () => b });
+    if (p === "/repos/o/awesome/issues") return { ok: false, status: 403, json: async () => ({}) };
+    if (p === `/repos/${REPO}/issues`) return json([item(5, 30)]);
+    if (p.startsWith(`/repos/${REPO}/actions/workflows/`)) return json({ workflow_runs: [] });
+    return { ok: false, status: 404, json: async () => ({}) };
+  };
+  const log = console.log; console.log = () => {};
+  try {
+    await main("select", env);
+    writeFileSync(env.FAILED_FILE, "");
+    await main("finalize", env);
+  } finally {
+    globalThis.fetch = realFetch; console.log = log;
+  }
+  const rows = readFileSync(env.OUT_FILE, "utf8").trim().split("\n").map((l) => JSON.parse(l));
+  assert.deepEqual(rows.map((r) => `${r.repo}#${r.number}`), [`${REPO}#5`]);
+  const st = JSON.parse(readFileSync(env.STATE_FILE, "utf8"));
+  assert.equal(st.polled_at["o/awesome"], storedA);
+  assert.equal(st.polled_at[REPO], iso(NOW - GRACE_MS));
+});
+
+test("select: the event-run listing is paged past 100 runs", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "page-"));
+  const env = {
+    GITHUB_TOKEN: "ghs_FAKE_TEST_TOKEN", GITHUB_REPOSITORY: REPO, POLL_REPOS: REPO, POLL_NOW: iso(NOW), POLL_NOT_BEFORE: NO_FLOOR,
+    STATE_FILE: join(dir, "s", "state.json"), OUT_FILE: join(dir, "new.jsonl"), WINDOW_FILE: join(dir, "win.json"),
+  };
+  const pages = [];
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = async (url) => {
+    const u = new URL(url);
+    const json = (b) => ({ ok: true, status: 200, json: async () => b });
+    if (u.pathname === `/repos/${REPO}/issues`) return json([item(8, 30), item(9, 20)]);
+    if (u.pathname.startsWith(`/repos/${REPO}/actions/workflows/`)) {
+      const page = Number(u.searchParams.get("page") || 1);
+      pages.push(page);
+      if (page === 1) return json({ workflow_runs: Array.from({ length: 100 }, (_, i) => ({ display_title: `alerts-issues ${1000 + i}`, event: "schedule", status: "completed", conclusion: "success" })) });
+      return json({ workflow_runs: [{ display_title: "alerts-issues 9", event: "issues", status: "completed", conclusion: "success" }] });
+    }
+    return { ok: false, status: 404, json: async () => ({}) };
+  };
+  const log = console.log; console.log = () => {};
+  try { await main("select", env); } finally { globalThis.fetch = realFetch; console.log = log; }
+  assert.deepEqual(pages, [1, 2]);
+  const rows = readFileSync(env.OUT_FILE, "utf8").trim().split("\n").map((l) => JSON.parse(l));
+  assert.deepEqual(rows.map((r) => r.number), [8]); // 9 was announced by an event run on page 2
+});
