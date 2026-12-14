@@ -1,5 +1,182 @@
 [
   {
+    "date": "2026-12-14",
+    "counts": {
+      "verified": 127,
+      "under_review": 6,
+      "not_verified": 23
+    },
+    "changes": [
+      {
+        "kind": "status",
+        "id": "coinboss-api",
+        "from": "verified",
+        "to": "under_review",
+        "text": "CoinBoss API: Verified \u2192 Under review"
+      },
+      {
+        "kind": "release",
+        "id": "fmp-mcp-community",
+        "text": "Financial Modeling Prep MCP (community) released 2.10.0 (was 2.9.0)"
+      },
+      {
+        "kind": "release",
+        "id": "tasty-agent",
+        "text": "tasty-agent (tastytrade) released 7.1.1 (was 7.1.0)"
+      },
+      {
+        "kind": "release",
+        "id": "dexpaprika-mcp",
+        "text": "DexPaprika MCP released 2.10.0 (was 2.9.6)"
+      },
+      {
+        "kind": "stars",
+        "id": "tradingview-mcp",
+        "text": "TradingView MCP (community, unofficial) gained 35 stars"
+      },
+      {
+        "kind": "status",
+        "id": "ledgerskills",
+        "from": "verified",
+        "to": "not_verified",
+        "text": "LedgerSkills: Verified \u2192 Not currently verified"
+      },
+      {
+        "kind": "stars",
+        "id": "anthropic-financial-services",
+        "text": "Anthropic Financial Services Plugins gained 132 stars"
+      },
+      {
+        "kind": "release",
+        "id": "optionsahoy-mcp",
+        "text": "OptionsAhoy MCP released 1.11.4 (was 1.11.2)"
+      },
+      {
+        "kind": "stars",
+        "id": "openbb",
+        "text": "OpenBB Platform (MCP) gained 237 stars"
+      },
+      {
+        "kind": "release",
+        "id": "varrd",
+        "text": "VARRD released 0.5.1 (was 0.4.3)"
+      },
+      {
+        "kind": "release",
+        "id": "chart-library-mcp",
+        "text": "Chart Library MCP released 6.4.0 (was 6.3.3)"
+      },
+      {
+        "kind": "stars",
+        "id": "claude-trading-skills",
+        "text": "Claude Trading Skills gained 840 stars"
+      },
+      {
+        "kind": "status",
+        "id": "razorpay-mcp",
+        "from": "under_review",
+        "to": "verified",
+        "text": "Razorpay MCP Server: Under review \u2192 Verified"
+      },
+      {
+        "kind": "release",
+        "id": "ynab-mcp",
+        "text": "YNAB MCP Server (community) released 0.13.0 (was 0.11.0)"
+      },
+      {
+        "kind": "stars",
+        "id": "firefly-iii-api",
+        "text": "Firefly III API gained 67 stars"
+      },
+      {
+        "kind": "stars",
+        "id": "sure",
+        "text": "Sure gained 227 stars"
+      },
+      {
+        "kind": "stars",
+        "id": "frankfurter",
+        "text": "Frankfurter (FX rates API + MCP) gained 33 stars"
+      },
+      {
+        "kind": "stars",
+        "id": "kraken-cli",
+        "text": "Kraken CLI (MCP + skills) gained 125 stars"
+      },
+      {
+        "kind": "status",
+        "id": "valuedge-mcp",
+        "from": "verified",
+        "to": "under_review",
+        "text": "ValuEdge Stock Research MCP: Verified \u2192 Under review"
+      },
+      {
+        "kind": "status",
+        "id": "ine-mcp",
+        "from": "under_review",
+        "to": "verified",
+        "text": "INE MCP: Under review \u2192 Verified"
+      },
+      {
+        "kind": "stars",
+        "id": "ine-mcp",
+        "text": "INE MCP gained 35 stars"
+      },
+      {
+        "kind": "status",
+        "id": "bytx-skills",
+        "from": "verified",
+        "to": "under_review",
+        "text": "bytx-skills: Verified \u2192 Under review"
+      },
+      {
+        "kind": "new",
+        "id": "siftingio-mcp",
+        "text": "New: SiftingIO Market Data MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "tilla-mcp",
+        "text": "New: TILLA added."
+      },
+      {
+        "kind": "new",
+        "id": "money-plays-mcp",
+        "text": "New: Money Plays added."
+      },
+      {
+        "kind": "new",
+        "id": "briefcase-mcp",
+        "text": "New: Briefcase MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "send21-mcp",
+        "text": "New: send21 MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "backtestingmax-mcp",
+        "text": "New: BacktestingMax added."
+      },
+      {
+        "kind": "new",
+        "id": "moat-daily-mcp",
+        "text": "New: Moat Daily added."
+      },
+      {
+        "kind": "new",
+        "id": "polycool-polymarket-mcp",
+        "text": "New: Polycool Polymarket MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "fiz-mcp",
+        "text": "New: FIZ added."
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "counts": {
       "verified": 121,
