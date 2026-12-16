@@ -72,13 +72,13 @@ These protect Robinhood's systems and its customers' flow. They are not a substi
 
 ## What our listing shows
 
-We list this server as [Robinhood Trading MCP (official)](/tools/robinhood-trading-mcp/). As of the listing's last check on December 7, 2026, the page shows:
+We list this server as [Robinhood Trading MCP (official)](/tools/robinhood-trading-mcp/). As of the listing's last check on December 16, 2026, the page shows:
 
 - **Official:** published by the vendor of the product it connects to.
 - **Verified:** the homepage, the documentation and the remote MCP endpoint all responded in that check. That is a reachability check, not a safety or quality rating.
 - **What it is:** Robinhood's hosted MCP for external agents, listed with a remote endpoint at `https://agent.robinhood.com/mcp/trading`. There is no public code repository, and the license is shown as Proprietary / ToS.
 - **Requirements:** a Robinhood individual investing account.
-- **Details we recorded:** OAuth (PKCE); trading only in a dedicated MCP account; market, limit and stop orders with no multi-leg orders. The pricing block these details sit in carries an October 29, 2026 check date, so confirm them on Robinhood's pages.
+- **Details we recorded:** OAuth (PKCE); trading only in a dedicated MCP account; market, limit and stop orders with no multi-leg orders. The pricing block these details sit in carries an December 9, 2026 check date, so confirm them on Robinhood's pages.
 - **Warning label:** "Can place live trades — use paper mode or scoped keys".
 - **Security scan:** no issues found on November 10, 2026, which the page itself says is not a guarantee.
 
