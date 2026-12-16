@@ -91,7 +91,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           # The poll never looks back before this time.
-          POLL_NOT_BEFORE: "2026-12-09T15:56:00Z"
+          POLL_NOT_BEFORE: "2026-12-16T16:44:56.339Z"
         run: node scripts/alerts_poll.mjs select
       - name: Notify
         env:
