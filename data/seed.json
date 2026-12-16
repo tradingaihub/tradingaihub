@@ -3432,7 +3432,11 @@
     "capabilities": [
       "live_trading",
       "moves_funds"
-    ]
+    ],
+    "seo_titles": {
+      "es": "Quote.Trade MCP Adapter — MCP para Cripto",
+      "pt": "Quote.Trade MCP Adapter — MCP de Cripto"
+    }
   },
   {
     "id": "signa-api",
@@ -3501,7 +3505,11 @@
       "source": "https://simul8or.com/Pricing.php",
       "checked": "2026-12-16"
     },
-    "remote_mcp_url": null
+    "remote_mcp_url": null,
+    "seo_titles": {
+      "es": "Simul8or Trader — Skill de trading simulado",
+      "pt": "Simul8or Trader — Negociação simulada"
+    }
   },
   {
     "id": "trusted-prop-mcp",
@@ -3630,7 +3638,11 @@
     "remote_mcp_url": null,
     "capabilities": [
       "live_trading"
-    ]
+    ],
+    "seo_titles": {
+      "es": "QuantDinger MCP — Servidor MCP para backtests",
+      "pt": "QuantDinger MCP — Servidor MCP de backtesting"
+    }
   },
   {
     "id": "tradingdays-mcp",
@@ -3672,6 +3684,10 @@
       "source": "https://staxlabs.org/pricing",
       "checked": "2026-12-16"
     },
-    "remote_mcp_url": "https://stax-mcp.staxvest.workers.dev/research"
+    "remote_mcp_url": "https://stax-mcp.staxvest.workers.dev/research",
+    "seo_titles": {
+      "es": "Stax Labs MCP — Servidor MCP para backtests",
+      "pt": "Stax Labs MCP — Servidor MCP de backtesting"
+    }
   }
 ]

@@ -7479,6 +7479,10 @@
           "ok": true
         }
       ]
+    },
+    "seo_titles": {
+      "es": "Quote.Trade MCP Adapter \u2014 MCP para Cripto",
+      "pt": "Quote.Trade MCP Adapter \u2014 MCP de Cripto"
     }
   },
   {
@@ -7621,6 +7625,10 @@
           "name": "simul8or-trader"
         }
       ]
+    },
+    "seo_titles": {
+      "es": "Simul8or Trader \u2014 Skill de trading simulado",
+      "pt": "Simul8or Trader \u2014 Negocia\u00e7\u00e3o simulada"
     }
   },
   {
@@ -7934,6 +7942,10 @@
           "ok": true
         }
       ]
+    },
+    "seo_titles": {
+      "es": "QuantDinger MCP \u2014 Servidor MCP para backtests",
+      "pt": "QuantDinger MCP \u2014 Servidor MCP de backtesting"
     }
   },
   {
@@ -8030,6 +8042,10 @@
           "ok": true
         }
       ]
+    },
+    "seo_titles": {
+      "es": "Stax Labs MCP \u2014 Servidor MCP para backtests",
+      "pt": "Stax Labs MCP \u2014 Servidor MCP de backtesting"
     }
   }
 ]
