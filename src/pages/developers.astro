@@ -107,6 +107,7 @@ const endpoints = [
     {MCP_TOOLS.map((t) => <tr><td><code dir="ltr">{t.name}({Object.keys(t.inputSchema.properties).map((k) => (t.inputSchema.required ?? []).includes(k) ? k : `${k}?`).join(", ")})</code></td><td>{t.description}</td></tr>)}
   </tbody></table></div>
   <p>All three tools are read-only. The same rate limit, CORS and data rules apply as for the REST API.</p>
+  <p><a href="https://glama.ai/mcp/connectors/com.tradingaihub/directory" rel="noopener" target="_blank">Also listed on Glama</a></p>
   <h3>Claude (desktop or web): custom connector</h3>
   <p>Claude → Settings → Connectors → Add custom connector, name it TradingAIHub and paste <code dir="ltr">{MCP_URL}</code>. No authentication is needed.</p>
   <h3>Claude Desktop: config file (mcp-remote)</h3>
