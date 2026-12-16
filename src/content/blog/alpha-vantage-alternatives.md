@@ -1,10 +1,10 @@
 ---
 title: "Alpha Vantage Alternatives for AI Agents and MCP (2026)"
 description: "Free tiers and entry prices of Alpha Vantage, Twelve Data, FMP, Massive, Finnhub and Alpaca market data, with MCP options. Sourced and dated."
-date: 2026-12-08
+date: 2026-12-16
 tags: [api, market-data, mcp]
 tools: [alpha-vantage-api, alpha-vantage-mcp, twelve-data-api, fmp-api, fmp-mcp, massive-api, massive-mcp, finnhub-api, finnhub-mcp, alpaca-market-data-api, alpaca-mcp]
-draft: true
+draft: false
 ---
 > **Disclosure:** We publish [TradingAIHub](/), an independent directory of AI tools for finance and trading. This post has no affiliate or partner links.
 >
