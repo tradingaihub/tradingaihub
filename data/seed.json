@@ -3709,6 +3709,10 @@
       "source": "https://optiongeometry.com/mcp-server/",
       "checked": "2026-12-16"
     },
-    "remote_mcp_url": "https://optiongeometry.com/mcp/"
+    "remote_mcp_url": "https://optiongeometry.com/mcp/",
+    "seo_titles": {
+      "es": "Option Geometry MCP — MCP para opciones",
+      "pt": "Option Geometry MCP — MCP de opções"
+    }
   }
 ]
