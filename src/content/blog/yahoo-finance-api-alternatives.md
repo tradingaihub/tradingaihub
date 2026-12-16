@@ -1,10 +1,10 @@
 ---
 title: "Yahoo Finance API Alternatives, With MCP Options (2026)"
 description: "Yahoo Finance data usually comes from unofficial wrappers. Documented alternatives for stock data, filings and FX, with free tiers and MCP servers."
-date: 2026-12-08
+date: 2026-12-16
 tags: [api, market-data, mcp]
 tools: [yahoo-finance-mcp, alpha-vantage-api, twelve-data-api, fmp-api, massive-api, alpaca-market-data-api, sec-edgar-api, frankfurter, tradingview-official-mcp]
-draft: true
+draft: false
 ---
 > **Disclosure:** We publish [TradingAIHub](/), an independent directory of AI tools for finance and trading. One link near the end, to TradingView, is a partner link and is labelled where it appears.
 >

@@ -1,10 +1,10 @@
 ---
 title: "Polygon.io Is Now Massive: Alternatives for 2026"
 description: "Polygon.io became Massive on 30 Oct 2025. What changed, and how Massive compares with Alpha Vantage, Twelve Data, FMP and Alpaca. Sourced."
-date: 2026-12-08
+date: 2026-12-16
 tags: [api, market-data, mcp]
 tools: [massive-api, massive-mcp, alpha-vantage-api, twelve-data-api, fmp-api, finnhub-api, alpaca-market-data-api]
-draft: true
+draft: false
 ---
 > **Disclosure:** We publish [TradingAIHub](/), an independent directory of AI tools for finance and trading. This post has no affiliate or partner links.
 >
