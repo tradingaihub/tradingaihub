@@ -69,6 +69,9 @@ jobs:
     concurrency:
       group: alerts-issues-poll
       cancel-in-progress: false
+    # Both poll steps (select and finalize) read the repo list, so it is set for the whole job.
+    env:
+      POLL_REPOS: tradingaihub/tradingaihub,tradingaihub/awesome-finance-ai-tools
     steps:
       - uses: actions/checkout@v4
         with:
@@ -87,9 +90,8 @@ jobs:
       - name: Find new issues and PRs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          POLL_REPOS: tradingaihub/tradingaihub,tradingaihub/awesome-finance-ai-tools
           # The poll never looks back before this time.
-          POLL_NOT_BEFORE: "2026-12-09T15:56:00Z"
+          POLL_NOT_BEFORE: "2026-12-16T16:44:56.339Z"
         run: node scripts/alerts_poll.mjs select
       - name: Notify
         env:
