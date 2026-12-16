@@ -3689,5 +3689,26 @@
       "es": "Stax Labs MCP — Servidor MCP para backtests",
       "pt": "Stax Labs MCP — Servidor MCP de backtesting"
     }
+  },
+  {
+    "id": "option-geometry-mcp",
+    "name": "Option Geometry MCP",
+    "type": "mcp",
+    "category": "quant-backtesting",
+    "description": "Official hosted, read-only MCP server from Option Geometry at https://optiongeometry.com/mcp/ (Streamable HTTP), with no account, API key or OAuth. Its 5 read-only tools price European and American options and return the Greeks, calculate implied volatility from a premium, and analyze single-expiration strategies of up to 8 legs: expiration payoffs, theoretical value and Greeks, and scenario P/L matrices. Every result is computed from the assumptions in the request; the server fetches no market data and has no brokerage connection. Listed in the official MCP Registry as com.optiongeometry/option-geometry. Free. Educational model output, not investment advice.",
+    "repo": null,
+    "homepage": "https://optiongeometry.com/",
+    "docs": "https://optiongeometry.com/mcp-server/",
+    "source_url": "https://optiongeometry.com/mcp-server/",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Free; no account, API key or subscription",
+      "paid_from": null,
+      "details": "The hosted MCP server is free to use and needs no account, API key or OAuth (checked 2026-12-16).",
+      "source": "https://optiongeometry.com/mcp-server/",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://optiongeometry.com/mcp/"
   }
 ]

@@ -665,7 +665,8 @@
   "slinky-mcp": "Slinky 官方托管的只读 MCP 服务器，地址为 https://mcp.slinky.so/mcp（Streamable HTTP，通过 OAuth 2.1 在浏览器中登录），在活跃、被收购和已退市的上市发行人中搜索 SEC 文件中的公司事件作为战略先例，并提供文件记录和 EDGAR 链接。带研究技能的 Claude 插件发布在采用 MIT 许可证的仓库中。免费套餐：每月 50 次成功的工具调用，无需信用卡；更高额度可申请。",
   "quantdinger-mcp": "QuantDinger（OpenByteInc）的官方 MCP 服务器，QuantDinger 是一个开源、可自行部署的交易平台，该服务器在 PyPI 上以 quantdinger-mcp 发布（Apache-2.0）。借助具有限定权限范围的 Agent Token，智能体可以运行 Python 策略回测和参数搜索、比较已保存的运行结果、管理策略源代码，并查看账户和持仓。权限范围不累加：R（读取）、W（写入）、B（回测和任务）、N（提醒）和 T（交易）。它可以向已连接的交易所和券商下单：place_quick_order 需要 R+T 和 confirm_order=true，当令牌可进行实盘交易时还需要 confirm_live_trading=true；stop_strategy 需要 confirm_stop=true。自行部署免费；回测可能消耗 QuantDinger 积分。",
   "tradingdays-mcp": "TradingDays.ai 官方托管的只读 MCP 服务器，地址为 https://tradingdays.ai/api/mcp（Streamable HTTP），可匿名使用或使用 API 密钥。其 12 个工具涵盖交易所交易时间、市场开市或休市状态、节假日和提前收市、交易和结算时段、T+N 工作日和结算日，以及跨市场的共同交易时段。匿名 MCP 查询免费；REST API 使用免费密钥每天可请求 1,000 次。",
-  "stax-labs-mcp": "Stax Labs 官方的 MIT 许可 MCP 适配器（GitHub：Stax-app/stax-skill），可在本地通过 stdio 运行，或通过托管端点 https://stax-mcp.staxvest.workers.dev/research 使用。其两个只读工具可按财务条件筛选指定日期的股票，并用模拟交易和回撤对投资组合规则进行回测。运行这些工具需要 Stax API 密钥。这些工具不能保存策略、启动模拟投资组合或下单。Stax 提供无需银行卡的免费套餐。"
+  "stax-labs-mcp": "Stax Labs 官方的 MIT 许可 MCP 适配器（GitHub：Stax-app/stax-skill），可在本地通过 stdio 运行，或通过托管端点 https://stax-mcp.staxvest.workers.dev/research 使用。其两个只读工具可按财务条件筛选指定日期的股票，并用模拟交易和回撤对投资组合规则进行回测。运行这些工具需要 Stax API 密钥。这些工具不能保存策略、启动模拟投资组合或下单。Stax 提供无需银行卡的免费套餐。",
+  "option-geometry-mcp": "Option Geometry 官方托管的只读 MCP 服务器，地址为 https://optiongeometry.com/mcp/（Streamable HTTP），无需账户、API 密钥或 OAuth。其 5 个只读工具可为欧式和美式期权定价并返回希腊值，根据权利金计算隐含波动率，并分析最多 8 条腿、只有一个到期日的策略：到期收益、理论价值和希腊值，以及情景盈亏矩阵。所有结果均根据请求中的假设计算；服务器不获取市场数据，也不连接券商。已在官方 MCP Registry 中以 com.optiongeometry/option-geometry 列出。免费。结果为教育用途的模型输出，不构成投资建议。"
  },
  "faq": {
   "title": "常见问题",
