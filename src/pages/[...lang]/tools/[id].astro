@@ -67,7 +67,7 @@ const metaDesc = tool.seo_title
   <div class="xp-scope"><div class="tool-head-meta"><div class="meta"><button type="button" class="badge type" data-xp-toggle data-xp="type" aria-expanded="false" aria-controls="xp-type" aria-describedby="xp-type">{t(`type.${tool.type}`)}</button>{tool.official && <button type="button" class="badge off" data-xp-toggle data-xp="official" aria-expanded="false" aria-controls="xp-official" aria-describedby="xp-official">{t("common.officialVendor")}</button>}{!highRisk && <Status status={publicStatus(tool)} lang={lang} xp="page" />}</div><button type="button" class="pill tool-checked" data-xp-toggle data-xp="checked" aria-expanded="false" aria-controls="xp-checked" aria-describedby="xp-checked"><DateInText text={t("tool.lastChecked", { date: v.checked_at })} date={v.checked_at} /></button></div><span class="xp-tips">{(highRisk ? (["type", "official", "checked"] as const) : (["type", "official", "status", "checked"] as const)).map((k) => <XpTip k={k} id={`xp-${k}`} html={explain(tool, k, lang)} />)}</span></div>
   <h1 class="tool-title" style="margin:6px 0 6px" title={tool.name}><TitleText text={tool.name} bdi /></h1>
   <RiskBanner tool={tool} lang={lang} variant="page" />
-  <p style="color:var(--muted);font-size:1.125rem;margin-top:0">{desc}</p>
+  <p class="tool-lead" style="color:var(--muted);font-size:1.125rem;margin-top:0">{desc}</p>
   {!highRisk && <SecurityBadge tool={tool} lang={lang} variant="page" />}
   <SecurityNote tool={tool} lang={lang} variant="page" />
   {capNote && (

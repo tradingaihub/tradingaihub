@@ -34,8 +34,19 @@ const CF_BEACON_TOKEN = "cde00777b33549fd85679e7d4c050fc6";
   function loadAnalytics(){if(window.__cfBeacon||document.querySelector('script[data-cf-beacon]'))return;window.__cfBeacon=1;var s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",JSON.stringify({token:TOKEN}));document.body.appendChild(s)}
   function say(t){live.textContent="";setTimeout(function(){live.textContent=t},60)}
   function setH(){if(!bar||bar.hidden){de.style.setProperty("--ck-h","0px");return}var r=bar.getBoundingClientRect();de.style.setProperty("--ck-h",Math.max(0,Math.ceil(window.innerHeight-r.top))+"px")}
-  function show(focus){bar.hidden=false;de.classList.add("ck-open");setH();if(focus){var b=bar.querySelector('[data-ck="reject"]');b&&b.focus({preventScroll:true})}}
-  function hide(){bar.hidden=true;de.classList.remove("ck-open");setH()}
+  /* While the bar is open, the rest of the page is inert so keyboard
+     focus cannot land on controls hidden behind the bar. Only elements this script marked are restored. */
+  function lockBehind(on){var kids=document.body.children;for(var i=0;i<kids.length;i++){var el=kids[i];
+    if(on){if(el===bar||el===live||el.tagName==="SCRIPT"||el.tagName==="NOSCRIPT"||el.hasAttribute("inert"))continue;el.setAttribute("inert","");el.setAttribute("data-ck-inert","")}
+    else if(el.hasAttribute("data-ck-inert")){el.removeAttribute("inert");el.removeAttribute("data-ck-inert")}}}
+  function items(){return Array.prototype.filter.call(bar.querySelectorAll('a[href],button:not([disabled]),[tabindex]:not([tabindex="-1"])'),function(el){return el.getClientRects().length>0})}
+  function show(focus){bar.hidden=false;de.classList.add("ck-open");setH();lockBehind(true);if(focus){var b=bar.querySelector('[data-ck="reject"]');b&&b.focus({preventScroll:true})}}
+  function hide(){bar.hidden=true;de.classList.remove("ck-open");setH();lockBehind(false)}
+  /* Tab / Shift+Tab cycle within the open bar instead of moving on to the browser UI or the page. */
+  bar.addEventListener("keydown",function(e){if(e.key!=="Tab"||bar.hidden)return;var f=items();if(!f.length)return;var a=document.activeElement,i=f.indexOf(a);
+    if(e.shiftKey&&(i<=0)){e.preventDefault();f[f.length-1].focus()}
+    else if(!e.shiftKey&&(i===f.length-1||i<0&&a!==bar)){e.preventDefault();f[0].focus()}});
+  document.addEventListener("focusin",function(e){if(bar.hidden||bar.contains(e.target))return;if(e.target===document.body||e.target===de)return;bar.focus({preventScroll:true})});
   window.addEventListener("resize",function(){if(!bar.hidden)setH()});
   if(window.ResizeObserver)try{new ResizeObserver(function(){if(!bar.hidden)setH()}).observe(bar)}catch(e){}
   bar.addEventListener("click",function(e){var b=e.target.closest("[data-ck]");if(!b)return;var choice=b.getAttribute("data-ck");
@@ -48,7 +59,8 @@ const CF_BEACON_TOKEN = "cde00777b33549fd85679e7d4c050fc6";
   document.addEventListener("click",function(e){var o=e.target.closest("[data-ck-open]");if(!o)return;e.preventDefault();window.__ckReturn=o;show(true)});
   /* Settings buttons need JS: they stay hidden until this script runs. */
   function unhide(){document.querySelectorAll("[data-ck-open],[data-ck-sep]").forEach(function(e){e.hidden=false})}
-  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",unhide);else unhide();
+  function late(){unhide();if(!bar.hidden)lockBehind(true)} /* main, footer and widgets are parsed after this script: mark them inert once parsed */
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",late);else late();
   var c=read();
   if(!NEED){loadAnalytics();if(!c)show(false)}
   else if(c){if(c.choice==="accept")loadAnalytics()}
