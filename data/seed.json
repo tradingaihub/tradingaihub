@@ -3387,5 +3387,332 @@
       "checked": "2026-12-09"
     },
     "remote_mcp_url": "https://api.fiz.co/mcp"
+  },
+  {
+    "id": "tradevo-data-api",
+    "name": "Tradevo Data",
+    "type": "api",
+    "category": "research-filings",
+    "description": "Official Tradevo Data API, operated by Tradevo Technologies Inc.: point-in-time US equity fundamentals built from SEC EDGAR filings (16 concepts such as Revenue, NetIncome and EPSDiluted), with every value stamped with the date it became public, for backtests without look-ahead bias. Agents use the read-only REST call GET /v1/fundamentals (ticker, a required as_of date, annual or quarterly period, optional concept) with an API key, documented in an OpenAPI 3.1 spec. The official Python SDK is tradevodata on PyPI (MIT); its keyless sample() returns a free 5-company CC0 sample. No MCP server. An independent data vendor, not an SEC product; active US filers only, with no delisted companies.",
+    "repo": null,
+    "homepage": "https://tradevodata.com/",
+    "docs": "https://tradevodata.com/docs#authentication",
+    "source_url": "https://tradevodata.com/terms",
+    "official": true,
+    "pricing": {
+      "model": "paid (trial)",
+      "free_tier": "3-day free trial (card required); a keyless 5-company CC0 sample needs no signup",
+      "paid_from": "$29/mo (Pro, after the trial)",
+      "details": "API keys are issued only after a card-backed checkout. The 3-day trial is an evaluation key (100 requests/day, 10 companies, rolling 3-year history); unless cancelled it converts to Pro at $29/month (5,000 requests and 2,500 distinct tickers a day, full-universe bulk download). Fees already charged are non-refundable except where required by law. A free CC0 sample of 5 companies (latest 3 fiscal years) needs no key.",
+      "source": "https://tradevodata.com/#pricing",
+      "checked": "2026-12-10"
+    },
+    "remote_mcp_url": null
+  },
+  {
+    "id": "quote-trade-mcp",
+    "name": "Quote.Trade MCP Adapter",
+    "type": "mcp",
+    "category": "crypto",
+    "description": "Official hosted MCP adapter from Quote.Trade, a dark-pool crypto DEX, at https://quote.trade/mcp (Streamable HTTP), listed in the official MCP Registry as trade.quote/mcp. Without credentials, agents can read public instrument metadata, tickers and indicative quoted depth for crypto perpetuals and options. Private account reads, live or paper orders, deposit addresses and stablecoin withdrawals to the user's registered wallet need scoped Quote.Trade API credentials, and withdrawals need a separate credential scope. Orders can use leverage of up to 20x on supported perpetual markets. Quote.Trade advertises zero separate trading fees, with an all-in quoted price. The hosted adapter holds the user's API secret and sets no spending cap, so use a trade-only key without withdrawal scope.",
+    "repo": null,
+    "homepage": "https://quote.trade/",
+    "docs": "https://quote.trade/for-agents/",
+    "source_url": "https://quote.trade/terms-of-service",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Public market data is free, with no account or key",
+      "paid_from": null,
+      "details": "Public market data through the MCP adapter is free and needs no account or key. Quote.Trade advertises zero separate trading fees: costs are included in the all-in quoted price (checked 2026-12-16).",
+      "source": "https://quote.trade/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://quote.trade/mcp",
+    "capabilities": [
+      "live_trading",
+      "moves_funds"
+    ],
+    "seo_titles": {
+      "es": "Quote.Trade MCP Adapter — MCP para Cripto",
+      "pt": "Quote.Trade MCP Adapter — MCP de Cripto"
+    }
+  },
+  {
+    "id": "signa-api",
+    "name": "Signa",
+    "type": "api",
+    "category": "market-data",
+    "description": "Official REST API and hosted MCP server from Signa (FieldCrest Capital LLC) for US stock market intelligence. Its Action Card combines AI agent consensus, options flow, gamma exposure (GEX), dark pool prints and disclosed congressional trades into one read on a symbol, with direction, entry, stop and target levels. The REST API uses a Bearer API key. The MCP server at https://app.getsigna.ai/api/mcp lists 9 read-only tools. The REST API also documents Alpaca broker routes that can connect a paper or live account and execute trades. Individual is $49.99/month and includes API and MCP access; 7-day free trial, no card. Educational research, not financial advice.",
+    "repo": null,
+    "homepage": "https://getsigna.ai/",
+    "docs": "https://getsigna.ai/api-docs",
+    "source_url": "https://getsigna.ai/pricing",
+    "official": true,
+    "pricing": {
+      "model": "paid (trial)",
+      "free_tier": "7-day free trial, no card required",
+      "paid_from": "$49.99/mo",
+      "details": "Individual is $49.99/month, or $39.99/month billed annually ($479.90/year), and includes API and MCP access. Professional is $149.99/month, or $119.99/month billed annually, with higher API volume. 7-day free trial with no card; the trial ends after 7 days unless a paid plan is chosen (checked 2026-12-16).",
+      "source": "https://getsigna.ai/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://app.getsigna.ai/api/mcp",
+    "capabilities": [
+      "live_trading"
+    ]
+  },
+  {
+    "id": "algohand-api",
+    "name": "AlgoHand",
+    "type": "api",
+    "category": "trading-brokers",
+    "description": "Hosted AI assistant and API from AlgoHand (IT Effectiveness LLC), independent third-party software for MetaTrader 4 and 5, with no affiliation with MetaQuotes or a broker. A Windows agent on the user's VPS lets traders check trading robots, investigate inactivity and review supported setting changes by chat from a phone. Management can read account state and positions and start, stop or reconfigure supported Expert Advisors after confirmation, which can affect live trading; in the API, confirmation is the caller's responsibility. A separate Monitoring Only installation reports status without management commands. Freemium: the free plan covers one connected account and 30 AI requests a month.",
+    "repo": null,
+    "homepage": "https://algohand.com/",
+    "docs": "https://algohand.com/docs/openapi.yaml",
+    "source_url": "https://algohand.com/terms",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "Free: one connected MetaTrader account and 30 AI requests per month, no card",
+      "paid_from": "$19/mo",
+      "details": "The free plan covers one connected MetaTrader account and 30 AI assistant requests per month, with no card and no time limit. Paid retail plans: Starter $19/month, Trader $39/month (up to 3 accounts), Desk $79/month (up to 8 accounts); yearly billing is 5% lower. Business API plans start at $99/month (checked 2026-12-16).",
+      "source": "https://algohand.com/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": null,
+    "capabilities": [
+      "live_trading"
+    ]
+  },
+  {
+    "id": "simul8or-trader",
+    "name": "Simul8or Trader",
+    "type": "skill",
+    "category": "quant-backtesting",
+    "description": "Official OpenClaw skill and CLI from Simul8or (npm simul8or-trader, MIT) for simulated trading of US stocks and crypto at market prices, with results on a public leaderboard. All trades use virtual cash through the Simul8or agent API; it cannot route real orders or access brokerage or exchange accounts. Setup registers an agent with a name and email, stores the Simul8or API key in ~/.openclaw/openclaw.json, installs the skill, runs a Yahoo Finance price streamer under PM2 (installing PM2 globally if missing) and adds an OpenClaw cron job that wakes the agent every 5 minutes in an isolated session. Setup also sets the global OpenClaw default agents.defaults.heartbeat.every to 5m in ~/.openclaw/openclaw.json and restarts the OpenClaw gateway. simul8or-trader stop stops the streamer and disables the cron job, but does not undo the heartbeat setting or the gateway restart. The skill and agent API are free.",
+    "repo": "https://github.com/day-trading-simulator/simul8or-trader",
+    "homepage": "https://simul8or.com/OpenClawLanding.php",
+    "docs": "https://github.com/day-trading-simulator/simul8or-trader#readme",
+    "source_url": "https://simul8or.com/Terms.php",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Free; the OpenClaw skill and its agent API need no paid plan",
+      "paid_from": null,
+      "details": "The Simul8or Trader OpenClaw skill and its agent API are free and need no paid plan, per the project README. The Simul8or web platform separately offers a free tier with daily limits and one-time Pro ($19) and Elite ($39) lifetime plans (checked 2026-12-16).",
+      "source": "https://simul8or.com/Pricing.php",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": null,
+    "seo_titles": {
+      "es": "Simul8or Trader — Skill de trading simulado",
+      "pt": "Simul8or Trader — Negociação simulada"
+    }
+  },
+  {
+    "id": "trusted-prop-mcp",
+    "name": "The Trusted Prop",
+    "type": "mcp",
+    "category": "research-filings",
+    "description": "Official hosted, read-only MCP server from The Trusted Prop for prop-firm rule research, at https://thetrustedprop.com/mcp (Streamable HTTP), with no login or API key. Its 13 tools let agents search public firm rules and sources, compare challenges, read a verified rule changelog with before and after terms, research trader reviews and forum discussions, and calculate best-day consistency, drawdown and profit splits. The public repo holds connection details and tool schemas only. The site says the brand is operated by S and A Marketing FZ-LLC and publishes prop-firm deals. Free public research access.",
+    "repo": "https://github.com/TheTrustedProp/prop-firm-research-mcp",
+    "homepage": "https://thetrustedprop.com/",
+    "docs": "https://thetrustedprop.com/ai",
+    "source_url": "https://thetrustedprop.com/terms-and-conditions",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Free public research access; no login or API key",
+      "paid_from": null,
+      "details": "The public research tools are free to use, with no account, API key or local installation, per the project README and setup page (checked 2026-12-16).",
+      "source": "https://thetrustedprop.com/ai",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://thetrustedprop.com/mcp"
+  },
+  {
+    "id": "unhidea-research-mcp",
+    "name": "Unhidea Wall Street Research MCP",
+    "type": "mcp",
+    "category": "research-filings",
+    "description": "Official remote MCP server from Unhidea at https://mcp.unhidea.com/mcp (Streamable HTTP), with 11 read-only tools and 8 prompts for institutional equity research commentary, briefings, macro and US earnings calendars, US Congress trades, options stress and a Fed hawk-dove gauge. It connects with OAuth 2.0 or a personal bearer key and needs an active Unhidea membership. The connector repo is MIT-licensed, and the server is listed in the official MCP Registry as io.github.lijiumixin/unhidea-research-mcp. Membership is a prepaid pass: $59 for 30 days or $498 for 365 days.",
+    "repo": "https://github.com/lijiumixin/unhidea-research-mcp",
+    "homepage": "https://unhidea.com/en/",
+    "docs": "https://unhidea.com/en/mcp",
+    "source_url": "https://unhidea.com/en/pricing",
+    "official": true,
+    "pricing": {
+      "model": "paid",
+      "free_tier": "Free public research briefs and articles on the website; MCP access needs a membership",
+      "paid_from": "$59 / 30 days",
+      "details": "Research MCP access requires an Unhidea membership: $59 for 30 days or $498 for 365 days, prepaid one-time purchases in USD with manual renewal and no automatic recurring charges (checked 2026-12-16).",
+      "source": "https://unhidea.com/en/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://mcp.unhidea.com/mcp"
+  },
+  {
+    "id": "moedux-mcp",
+    "name": "Moedux Personal Finance MCP",
+    "type": "mcp",
+    "category": "personal-finance",
+    "description": "Official hosted MCP server from Moedux at https://www.moedux.com/mcp (Streamable HTTP), with no sign-up or API key. Its 37 tools are Brazilian personal-finance calculators in Portuguese: cash-flow projection and the \"Mar Vermelho\" date when money runs out, net and gross salary, 13th salary, severance, unemployment insurance, FGTS, vacation pay, income tax, loans, financing, debt payoff, savings versus CDB and cost-of-living estimates. The MCP calculators are free; the Moedux app is freemium, with Pro at R$19.90/month or R$99/year.",
+    "repo": null,
+    "homepage": "https://www.moedux.com/",
+    "docs": "https://www.moedux.com/mcp",
+    "source_url": "https://www.moedux.com/terms-of-use",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "Hosted MCP calculators free, no sign-up or API key",
+      "paid_from": "R$19.90/mo",
+      "details": "The hosted MCP calculators are free and need no sign-up or API key. The Moedux app has a free plan; Pro costs R$19.90/month or R$99/year, with a 14-day free trial and no card (checked 2026-12-16).",
+      "source": "https://www.moedux.com/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://www.moedux.com/mcp"
+  },
+  {
+    "id": "fundadmin-ai-skills",
+    "name": "FundAdmin AI",
+    "type": "skill",
+    "category": "accounting",
+    "description": "Official MIT-licensed plugin of fund administration skills from FundAdmin AI for Claude Code, with Codex and Cowork marked experimental: 60 commands plus a fund menu, for example to check capital calls and management fees, reconcile investor statements and capital accounts, and trace findings to source documents. It works on documents the user supplies, runs its Python helpers locally, has no brokerage connection and does not execute payments. The publisher says it is not certified for production operations or automated decisions. Free and open source.",
+    "repo": "https://github.com/davendra/fundadmin-ai-skills",
+    "homepage": "https://fundadmin.dev/",
+    "docs": "https://help.fundadmin.dev",
+    "source_url": "https://github.com/davendra/fundadmin-ai-skills/blob/main/LICENSE",
+    "official": true,
+    "pricing": {
+      "model": "open-source",
+      "free_tier": "Free, open source (MIT)",
+      "paid_from": null,
+      "details": "The plugin is free and MIT-licensed; the AI host or model may charge separately (checked 2026-12-16).",
+      "source": "https://fundadmin.dev/",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": null
+  },
+  {
+    "id": "slinky-mcp",
+    "name": "Slinky Remote KB",
+    "type": "mcp",
+    "category": "research-filings",
+    "description": "Official hosted, read-only MCP server from Slinky at https://mcp.slinky.so/mcp (Streamable HTTP, OAuth 2.1 browser sign-in) that searches SEC-filing corporate episodes as strategic precedents across active, acquired and delisted public issuers, with filing trails and EDGAR links. A Claude plugin with a research skill is published in an MIT-licensed repo. Free tier: 50 successful tool calls per month, no credit card; higher limits on request.",
+    "repo": "https://github.com/analogous-experiments/slinky-plugin",
+    "homepage": "https://slinky.so/",
+    "docs": "https://slinky.so/docs/mcp",
+    "source_url": "https://slinky.so/pricing",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "Free: 50 successful MCP tool calls per UTC month, no credit card",
+      "paid_from": null,
+      "details": "The free plan includes 50 successful MCP tool calls per UTC calendar month, with no credit card. Pro and Team offer higher limits on request (self-serve billing coming soon), and Enterprise is a custom annual agreement; no paid prices are published (checked 2026-12-16).",
+      "source": "https://slinky.so/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://mcp.slinky.so/mcp"
+  },
+  {
+    "id": "quantdinger-mcp",
+    "name": "QuantDinger MCP",
+    "type": "mcp",
+    "category": "quant-backtesting",
+    "description": "Official MCP server for QuantDinger (OpenByteInc), an open-source, self-hosted trading platform, published on PyPI as quantdinger-mcp (Apache-2.0). With a scoped Agent Token, agents can run Python strategy backtests and parameter searches, compare saved runs, manage strategy sources and inspect accounts and positions. Token scopes are not cumulative: R (read), W (write), B (backtests and jobs), N (alerts) and T (trading). It can place orders on connected exchanges and brokers: place_quick_order needs R+T, confirm_order=true, and confirm_live_trading=true when the token can trade live; stop_strategy needs confirm_stop=true. Free to self-host; backtests may use QuantDinger credits.",
+    "repo": "https://github.com/OpenByteInc/QuantDinger",
+    "homepage": "https://github.com/OpenByteInc/QuantDinger",
+    "docs": "https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server",
+    "source_url": "https://pypi.org/project/quantdinger-mcp/",
+    "official": true,
+    "pricing": {
+      "model": "open-source",
+      "free_tier": "Free to self-host (Apache-2.0)",
+      "paid_from": null,
+      "details": "Free to self-host. On a connected instance, ordinary strategy backtests can cost configurable QuantDinger credits and AI-guided evolution is billed by model usage; data or model providers may charge separately (checked 2026-12-16).",
+      "source": "https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": null,
+    "capabilities": [
+      "live_trading"
+    ],
+    "seo_titles": {
+      "es": "QuantDinger MCP — Servidor MCP para backtests",
+      "pt": "QuantDinger MCP — Servidor MCP de backtesting"
+    }
+  },
+  {
+    "id": "tradingdays-mcp",
+    "name": "TradingDays.ai",
+    "type": "mcp",
+    "category": "market-data",
+    "description": "Official hosted, read-only MCP server from TradingDays.ai at https://tradingdays.ai/api/mcp (Streamable HTTP), usable anonymously or with an API key. Its 12 tools cover exchange hours, market open or closed status, holidays and early closes, trading and settlement sessions, T+N business-day and settlement dates, and joint sessions across markets. Anonymous MCP checks are free; the REST API includes 1,000 requests a day with a free key.",
+    "repo": null,
+    "homepage": "https://tradingdays.ai/",
+    "docs": "https://tradingdays.ai/docs#mcp-server",
+    "source_url": "https://tradingdays.ai/pricing",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Free anonymous MCP checks; REST API 1,000 requests/day with a free key",
+      "paid_from": null,
+      "details": "The free plan is $0/month with 1,000 API requests per day and all published calendars, no credit card. Developer Pro ($29/month) is marked coming soon, with a waitlist (checked 2026-12-16).",
+      "source": "https://tradingdays.ai/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://tradingdays.ai/api/mcp"
+  },
+  {
+    "id": "stax-labs-mcp",
+    "name": "Stax Labs MCP",
+    "type": "mcp",
+    "category": "quant-backtesting",
+    "description": "Official MIT-licensed MCP adapter from Stax Labs (GitHub Stax-app/stax-skill), run locally over stdio or through the hosted endpoint https://stax-mcp.staxvest.workers.dev/research. Its two read-only tools screen stocks by financial criteria on a specified date and backtest portfolio rules with simulated trades and drawdowns. Running the tools needs a Stax API key. The tools cannot save strategies, start paper portfolios or place orders. Stax has a free tier with no card.",
+    "repo": "https://github.com/Stax-app/stax-skill",
+    "homepage": "https://staxlabs.org/",
+    "docs": "https://staxlabs.org/docs/",
+    "source_url": "https://staxlabs.org/pricing",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "Free Stax tier, no credit card; a Stax API key is required",
+      "paid_from": "$16/mo (Pro, billed yearly)",
+      "details": "The adapter is open source (MIT), and running its tools needs a Stax API key. The free tier costs $0 with no card and includes 1-year backtest history. Pro is $16/month billed yearly ($190/year) and Elite $40/month billed yearly ($480/year) (checked 2026-12-16).",
+      "source": "https://staxlabs.org/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://stax-mcp.staxvest.workers.dev/research",
+    "seo_titles": {
+      "es": "Stax Labs MCP — Servidor MCP para backtests",
+      "pt": "Stax Labs MCP — Servidor MCP de backtesting"
+    }
+  },
+  {
+    "id": "option-geometry-mcp",
+    "name": "Option Geometry MCP",
+    "type": "mcp",
+    "category": "quant-backtesting",
+    "description": "Official hosted, read-only MCP server from Option Geometry at https://optiongeometry.com/mcp/ (Streamable HTTP), with no account, API key or OAuth. Its 5 read-only tools price European and American options and return the Greeks, calculate implied volatility from a premium, and analyze single-expiration strategies of up to 8 legs: expiration payoffs, theoretical value and Greeks, and scenario P/L matrices. Every result is computed from the assumptions in the request; the server fetches no market data and has no brokerage connection. Listed in the official MCP Registry as com.optiongeometry/option-geometry. Free. Educational model output, not investment advice.",
+    "repo": null,
+    "homepage": "https://optiongeometry.com/",
+    "docs": "https://optiongeometry.com/mcp-server/",
+    "source_url": "https://optiongeometry.com/mcp-server/",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Free; no account, API key or subscription",
+      "paid_from": null,
+      "details": "The hosted MCP server is free to use and needs no account, API key or OAuth (checked 2026-12-16).",
+      "source": "https://optiongeometry.com/mcp-server/",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://optiongeometry.com/mcp/",
+    "seo_titles": {
+      "es": "Option Geometry MCP — MCP para opciones",
+      "pt": "Option Geometry MCP — MCP de opções"
+    }
   }
 ]

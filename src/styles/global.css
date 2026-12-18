@@ -49,7 +49,7 @@ footer.site .cols{display:flex;gap:40px;flex-wrap:wrap;justify-content:space-bet
 .disclaimer{margin-top:18px;font-size:12px;color:var(--muted);max-width:900px}
 form.f label{display:block;font-size:14px;margin:12px 0 4px;color:var(--muted)}form.f input,form.f select,form.f textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font:inherit}
 .prose{max-width:780px}.prose h2{margin-top:28px}.prose p,.prose li{color:var(--prose)}
-.chips{display:flex;gap:8px;flex-wrap:nowrap;align-items:stretch;justify-content:center;margin:12px 0;overflow-x:auto}.chip{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--text);background:var(--panel)}
+.chips{display:flex;gap:8px;flex-wrap:nowrap;align-items:stretch;justify-content:flex-start;justify-content:safe center;margin:12px 0;overflow-x:auto}.chip{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--text);background:var(--panel)}
 pre{position:relative}button.copy{position:absolute;top:8px;inset-inline-end:8px;background:var(--brand);color:var(--btntext);border:0;border-radius:7px;padding:4px 10px;font-weight:700;font-size:12px;cursor:pointer}
 .share{display:flex;gap:8px;flex-wrap:nowrap;align-items:stretch;margin:10px 0;overflow-x:auto;min-width:0}.share a,.share .pill{display:inline-flex;align-items:center;flex:0 0 auto;font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--text);background:var(--panel);white-space:nowrap}
 .newsletter{display:flex;flex-wrap:wrap;gap:8px;max-width:520px}.newsletter input{flex:1 1 180px;min-width:0;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text)}.newsletter .btn{flex:0 0 auto;max-width:100%;white-space:normal}.newsletter{position:relative}.newsletter .hp{position:absolute;top:0;inset-inline-start:0;width:1px;height:1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);opacity:0;pointer-events:none}
@@ -183,3 +183,5 @@ aside.partner .partner-tag{position:relative;z-index:2}
 .linklist{list-style:none;padding:0;margin:0 0 8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px 18px}
 .linklist time{color:var(--muted);font-size:.875rem;margin-inline-start:6px}
 .langlinks{margin-top:18px}
+/* Tool page lead paragraph: long URLs wrap on narrow screens instead of widening the page. */
+.tool-lead{overflow-wrap:anywhere}

@@ -21,7 +21,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -57,7 +57,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -93,7 +93,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -129,7 +129,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -165,7 +165,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -201,7 +201,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -237,7 +237,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -273,7 +273,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -309,7 +309,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -345,7 +345,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "under_review",
       "checks": [
         {
@@ -381,7 +381,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -417,7 +417,7 @@
     "remote_mcp_url": "https://mcp.alphavantage.co/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -465,7 +465,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -509,7 +509,7 @@
     "remote_mcp_url": null,
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -560,7 +560,7 @@
     "remote_mcp_url": null,
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -604,7 +604,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -654,7 +654,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -705,7 +705,7 @@
     "remote_mcp_url": "https://mcp.api.coingecko.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -745,12 +745,12 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/EodHistoricalData/eodhd-claude-skills",
-        "stars": 57,
+        "stars": 58,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-11-26T12:23:00Z"
@@ -791,12 +791,12 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/wshobson/maverick-mcp",
-        "stars": 744,
+        "stars": 745,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-12-14T20:33:23Z"
@@ -835,7 +835,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -879,7 +879,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -930,7 +930,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -981,7 +981,7 @@
     "remote_mcp_url": null,
     "license": "AGPL-3.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -1032,7 +1032,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -1086,12 +1086,12 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/alpacahq/alpaca-mcp-server",
-        "stars": 1181,
+        "stars": 1184,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-11-24T14:51:51Z"
@@ -1140,7 +1140,7 @@
     ],
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -1183,7 +1183,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -1237,12 +1237,12 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/ariadng/metatrader-mcp-server",
-        "stars": 881,
+        "stars": 882,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-03-28T18:39:29Z"
@@ -1288,7 +1288,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1339,7 +1339,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -1390,7 +1390,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1440,7 +1440,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1491,12 +1491,12 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/atilaahmettaner/tradingmcp",
-        "stars": 5414,
+        "stars": 5415,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-12-06T13:45:37Z"
@@ -1545,7 +1545,7 @@
     ],
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1599,12 +1599,12 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/coinbase/agentkit",
-        "stars": 1375,
+        "stars": 1376,
         "archived": false,
         "license": "Apache-2.0",
         "last_commit": "2026-12-07T21:13:50Z"
@@ -1643,7 +1643,7 @@
     "remote_mcp_url": null,
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1694,7 +1694,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1742,7 +1742,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -1793,12 +1793,12 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/QuantGeekDev/coincap-mcp",
-        "stars": 94,
+        "stars": 93,
         "archived": false,
         "license": "MIT",
         "last_commit": "2025-01-30T16:30:02Z"
@@ -1844,7 +1844,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1889,7 +1889,7 @@
     "deprecated": true,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1951,7 +1951,7 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1999,7 +1999,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -2046,15 +2046,15 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/x402-foundation/x402",
-        "stars": 6873,
+        "stars": 6874,
         "archived": false,
         "license": "Apache-2.0",
-        "last_commit": "2026-12-16T12:44:33Z"
+        "last_commit": "2026-12-17T09:01:11Z"
       },
       "checks": [
         {
@@ -2090,12 +2090,12 @@
     "remote_mcp_url": null,
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/intuit/quickbooks-online-mcp-server",
-        "stars": 474,
+        "stars": 475,
         "archived": false,
         "license": "Apache-2.0",
         "last_commit": "2026-12-08T22:25:38Z"
@@ -2134,7 +2134,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2185,15 +2185,15 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/norman-finance/norman-mcp-server",
-        "stars": 66,
+        "stars": 67,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-15T00:00:56Z"
+        "last_commit": "2026-12-16T15:14:26Z"
       },
       "checks": [
         {
@@ -2229,7 +2229,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -2275,12 +2275,12 @@
     "remote_mcp_url": null,
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/anthropics/financial-services",
-        "stars": 41911,
+        "stars": 41930,
         "archived": false,
         "license": "Apache-2.0",
         "last_commit": "2026-11-30T17:11:37Z"
@@ -2322,7 +2322,7 @@
     "remote_mcp_url": null,
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -2332,7 +2332,7 @@
         "license": null,
         "last_commit": "2025-10-17T09:09:35Z",
         "collection": true,
-        "collection_stars": 81740,
+        "collection_stars": 81783,
         "subpath": "invoice-organizer",
         "subpath_exists": true
       },
@@ -2375,15 +2375,15 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/stripe/ai",
-        "stars": 2137,
+        "stars": 2138,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-15T16:17:47Z"
+        "last_commit": "2026-12-16T21:11:23Z"
       },
       "checks": [
         {
@@ -2427,7 +2427,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2471,7 +2471,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -2521,7 +2521,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2572,7 +2572,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -2616,8 +2616,8 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
-      "status": "under_review",
+      "checked_at": "2026-12-17",
+      "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/henfrydls/actual-budget-mcp",
@@ -2644,7 +2644,7 @@
         },
         {
           "check": "homepage alive",
-          "ok": false
+          "ok": true
         }
       ]
     }
@@ -2671,7 +2671,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2722,7 +2722,7 @@
     "remote_mcp_url": null,
     "license": "AGPL-3.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2774,12 +2774,12 @@
     "remote_mcp_url": null,
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/openbq-org/OpenBB",
-        "stars": 76396,
+        "stars": 76412,
         "archived": false,
         "license": "Apache-2.0",
         "last_commit": "2026-11-29T20:31:11Z"
@@ -2818,7 +2818,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2862,7 +2862,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2913,7 +2913,7 @@
     "remote_mcp_url": null,
     "license": "MIT-0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2959,12 +2959,12 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/valyuAI/valyu-mcp",
-        "stars": 20,
+        "stars": 19,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-12-11T08:33:55Z"
@@ -3003,7 +3003,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3053,7 +3053,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3099,7 +3099,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -3145,7 +3145,7 @@
     "remote_mcp_url": null,
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3189,7 +3189,7 @@
     "remote_mcp_url": null,
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -3233,7 +3233,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3284,7 +3284,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3335,7 +3335,7 @@
     "remote_mcp_url": null,
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3381,15 +3381,15 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/tradermonty/claude-trading-skills",
-        "stars": 11009,
+        "stars": 11028,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-16T03:49:05Z"
+        "last_commit": "2026-12-17T09:01:23Z"
       },
       "claude_marketplace": true,
       "root_skill_md": false,
@@ -3431,7 +3431,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3483,7 +3483,7 @@
     },
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -3536,7 +3536,7 @@
     "remote_mcp_url": null,
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3580,7 +3580,7 @@
     "remote_mcp_url": "https://mcp.tradingview.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -3623,7 +3623,7 @@
     ],
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -3663,7 +3663,7 @@
     "remote_mcp_url": "https://financialmodelingprep.com/mcp?apikey=YOUR_FMP_API_KEY",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -3703,7 +3703,7 @@
     "remote_mcp_url": "https://mcp.eodhd.com/v2/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3759,7 +3759,7 @@
     "remote_mcp_url": "https://mcp.finnhub.io/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -3802,7 +3802,7 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3861,7 +3861,7 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3869,7 +3869,7 @@
         "stars": 113,
         "archived": false,
         "license": "Apache-2.0",
-        "last_commit": "2026-12-10T23:51:35Z"
+        "last_commit": "2026-12-16T18:20:26Z"
       },
       "checks": [
         {
@@ -3926,7 +3926,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3934,7 +3934,7 @@
         "stars": 28,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-14T23:06:06Z"
+        "last_commit": "2026-12-16T23:36:37Z"
       },
       "checks": [
         {
@@ -3977,7 +3977,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4032,7 +4032,7 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4090,7 +4090,7 @@
     ],
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -4130,7 +4130,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -4166,7 +4166,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -4202,7 +4202,7 @@
     "remote_mcp_url": "https://mcp.avalara.com/avatax",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -4242,7 +4242,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -4278,20 +4278,20 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/calebl/ynab-mcp-server",
-        "stars": 175,
+        "stars": 176,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-16T12:51:01Z"
+        "last_commit": "2026-12-17T03:13:49Z"
       },
       "npm": {
         "name": "ynab-mcp-server",
-        "version": "0.13.1",
-        "published": "2026-12-15T15:45:33.287Z",
+        "version": "0.13.2",
+        "published": "2026-12-16T15:40:42.273Z",
         "url": "https://www.npmjs.com/package/ynab-mcp-server",
         "links_back": true
       },
@@ -4329,15 +4329,15 @@
     "remote_mcp_url": null,
     "license": "AGPL-3.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/firefly-iii/firefly-iii",
-        "stars": 25510,
+        "stars": 25514,
         "archived": false,
         "license": "AGPL-3.0",
-        "last_commit": "2026-12-16T07:14:02Z"
+        "last_commit": "2026-12-17T06:44:41Z"
       },
       "checks": [
         {
@@ -4381,15 +4381,15 @@
     "remote_mcp_url": null,
     "license": "AGPL-3.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/we-promise/sure",
-        "stars": 19546,
+        "stars": 19560,
         "archived": false,
         "license": "AGPL-3.0",
-        "last_commit": "2026-12-16T13:39:30Z"
+        "last_commit": "2026-12-17T08:48:14Z"
       },
       "checks": [
         {
@@ -4439,7 +4439,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "under_review",
       "checks": [
         {
@@ -4475,7 +4475,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -4511,7 +4511,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -4547,7 +4547,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -4583,12 +4583,12 @@
     "remote_mcp_url": "https://mcp.frankfurter.dev/",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/lineofflight/frankfurter",
-        "stars": 2210,
+        "stars": 2211,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-12-15T16:38:40Z"
@@ -4642,7 +4642,7 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4700,12 +4700,12 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/krakenfx/kraken-cli",
-        "stars": 1033,
+        "stars": 1048,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-12-10T18:19:47Z"
@@ -4747,7 +4747,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4755,7 +4755,7 @@
         "stars": 73,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-14T18:53:37Z"
+        "last_commit": "2026-12-16T22:11:29Z"
       },
       "checks": [
         {
@@ -4795,7 +4795,7 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4841,7 +4841,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "under_review",
       "github": {
         "reachable": true,
@@ -4895,7 +4895,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4944,12 +4944,12 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/staskh/trading_skills",
-        "stars": 437,
+        "stars": 438,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-12-09T21:41:51Z"
@@ -4997,7 +4997,7 @@
     "license": "Other (see repo)",
     "repo_is_collection": true,
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -5055,7 +5055,7 @@
     "remote_mcp_url": "https://lava.ai-dolphin.com/subscribe/v1/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -5111,7 +5111,7 @@
     "remote_mcp_url": "https://dchub.cloud/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -5176,7 +5176,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -5230,7 +5230,7 @@
     "remote_mcp_url": "https://stockbloc.ai.studio/api/mcp/rpc",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -5270,7 +5270,7 @@
     "remote_mcp_url": "https://app.quantral.com/api/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -5310,7 +5310,7 @@
     "remote_mcp_url": "https://mcp.tickerlayer.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -5350,7 +5350,7 @@
     "remote_mcp_url": "https://api.waveleta.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -5390,7 +5390,7 @@
     "remote_mcp_url": "https://liquidmap.io/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -5430,7 +5430,7 @@
     "remote_mcp_url": "https://tradytics.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -5470,7 +5470,7 @@
     "remote_mcp_url": "https://financemcp.unbidden.ai/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -5510,7 +5510,7 @@
     "remote_mcp_url": "https://bharatstockapi.com/v1/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -5550,7 +5550,7 @@
     "remote_mcp_url": "https://mcp.pianam.cn/stock-mcp/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -5598,7 +5598,7 @@
     "remote_mcp_url": "https://mcp.bulliontradingllc.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -5638,7 +5638,7 @@
     "remote_mcp_url": "https://api.tradingcheckup.com/aikit/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -5678,7 +5678,7 @@
     "remote_mcp_url": "https://aperiodic.io/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -5718,7 +5718,7 @@
     "remote_mcp_url": "https://jenhcscubhbklxxpattl.supabase.co/functions/v1/mcp-readonly",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -5759,7 +5759,7 @@
     "risk_tier": "high",
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -5811,7 +5811,7 @@
     "remote_mcp_url": "https://data.stalkchain.com/mcp/directory",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -5867,7 +5867,7 @@
     "remote_mcp_url": "https://api.ptdata.io/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -5923,7 +5923,7 @@
     "remote_mcp_url": "https://lianxiaozhi.com/api/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -5963,7 +5963,7 @@
     "remote_mcp_url": "https://mcp.alphai.io/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6023,7 +6023,7 @@
     "remote_mcp_url": "https://hpsilab.com/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6086,7 +6086,7 @@
     "remote_mcp_url": "https://valuedge.app/mcp",
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "under_review",
       "github": {
         "reachable": true,
@@ -6142,7 +6142,7 @@
     "remote_mcp_url": "https://lastvesper.com/api/mcp/public",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -6182,7 +6182,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -6218,7 +6218,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -6254,15 +6254,15 @@
     "remote_mcp_url": "https://www.openaccountants.com/api/mcp",
     "license": "AGPL-3.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/openaccountants/openaccountants",
-        "stars": 562,
+        "stars": 566,
         "archived": false,
         "license": "AGPL-3.0",
-        "last_commit": "2026-12-16T01:06:05Z"
+        "last_commit": "2026-12-16T15:56:51Z"
       },
       "checks": [
         {
@@ -6310,7 +6310,7 @@
     "remote_mcp_url": "https://mcp.dilutionscan.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -6350,7 +6350,7 @@
     "remote_mcp_url": "https://mcp.splitscanner.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -6390,7 +6390,7 @@
     "remote_mcp_url": "https://finhot.wangdada8208.xyz/api/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6398,7 +6398,7 @@
         "stars": 0,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-16T03:40:25Z"
+        "last_commit": "2026-12-17T02:49:17Z"
       },
       "checks": [
         {
@@ -6446,7 +6446,7 @@
     "remote_mcp_url": "https://www.commodity-radar.com/api/agent/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -6486,7 +6486,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6538,12 +6538,12 @@
     "remote_mcp_url": null,
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/Kiwoom-Securities/Kiwoom-REST-API",
-        "stars": 202,
+        "stars": 205,
         "archived": false,
         "license": "Apache-2.0",
         "last_commit": "2026-12-03T05:12:47Z"
@@ -6596,15 +6596,15 @@
     "remote_mcp_url": "https://mcp.luxalgo.com/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/LuxAlgo/luxalgo-mcp-server",
-        "stars": 136,
+        "stars": 135,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-16T05:40:18Z"
+        "last_commit": "2026-12-17T00:53:20Z"
       },
       "npm": {
         "name": "@luxalgo/mcp",
@@ -6659,7 +6659,7 @@
     "remote_mcp_url": "https://mcp.ondayzero.com/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6715,7 +6715,7 @@
     "remote_mcp_url": "https://mcp.mobileaccounting.com",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -6755,12 +6755,12 @@
     "remote_mcp_url": null,
     "license": "EUPL-1.2",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/es-ine/mcp",
-        "stars": 320,
+        "stars": 321,
         "archived": false,
         "license": "EUPL-1.2",
         "last_commit": "2026-12-14T10:55:09Z"
@@ -6809,7 +6809,7 @@
     "remote_mcp_url": "https://api.seiche.info/mcp",
     "license": "AGPL-3.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6817,7 +6817,7 @@
         "stars": 3,
         "archived": false,
         "license": "AGPL-3.0",
-        "last_commit": "2026-12-15T05:02:04Z"
+        "last_commit": "2026-12-17T03:57:20Z"
       },
       "checks": [
         {
@@ -6865,7 +6865,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "under_review",
       "github": {
         "reachable": true,
@@ -6873,7 +6873,14 @@
         "stars": 82,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-08T20:26:56Z"
+        "last_commit": "2026-12-16T20:18:15Z"
+      },
+      "pypi": {
+        "name": "bytx-trader",
+        "version": "0.1.6",
+        "published": "2026-12-16T20:18:12.551429Z",
+        "url": "https://pypi.org/project/bytx-trader/",
+        "links_back": true
       },
       "checks": [
         {
@@ -6882,17 +6889,11 @@
         },
         {
           "check": "package published",
-          "ok": false
+          "ok": true
         },
         {
           "check": "homepage alive",
           "ok": true
-        }
-      ],
-      "registry_unlinked": [
-        {
-          "registry": "pypi",
-          "name": "bytx-trader"
         }
       ]
     }
@@ -6921,7 +6922,7 @@
     "seo_title": "Fair Value Calculator Skills",
     "license": "CC BY 4.0",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6979,7 +6980,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -7038,7 +7039,7 @@
     "remote_mcp_url": "https://mcp.tillacrypto.com/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -7094,7 +7095,7 @@
     "remote_mcp_url": "https://themoneyplays.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -7134,7 +7135,7 @@
     "remote_mcp_url": "https://api.briefcase.so/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -7186,7 +7187,7 @@
     "remote_mcp_url": "https://send21.io/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -7246,7 +7247,7 @@
     },
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -7286,7 +7287,7 @@
     "remote_mcp_url": "https://www.moatdaily.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {
@@ -7327,7 +7328,7 @@
     "risk_tier": "high",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -7383,7 +7384,698 @@
     "remote_mcp_url": "https://api.fiz.co/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-16",
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "checks": [
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        },
+        {
+          "check": "remote MCP endpoint responds",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "tradevo-data-api",
+    "name": "Tradevo Data",
+    "type": "api",
+    "category": "research-filings",
+    "description": "Official Tradevo Data API, operated by Tradevo Technologies Inc.: point-in-time US equity fundamentals built from SEC EDGAR filings (16 concepts such as Revenue, NetIncome and EPSDiluted), with every value stamped with the date it became public, for backtests without look-ahead bias. Agents use the read-only REST call GET /v1/fundamentals (ticker, a required as_of date, annual or quarterly period, optional concept) with an API key, documented in an OpenAPI 3.1 spec. The official Python SDK is tradevodata on PyPI (MIT); its keyless sample() returns a free 5-company CC0 sample. No MCP server. An independent data vendor, not an SEC product; active US filers only, with no delisted companies.",
+    "repo": null,
+    "homepage": "https://tradevodata.com/",
+    "docs": "https://tradevodata.com/docs#authentication",
+    "source_url": "https://tradevodata.com/terms",
+    "official": true,
+    "pricing": {
+      "model": "paid (trial)",
+      "free_tier": "3-day free trial (card required); a keyless 5-company CC0 sample needs no signup",
+      "paid_from": "$29/mo (Pro, after the trial)",
+      "details": "API keys are issued only after a card-backed checkout. The 3-day trial is an evaluation key (100 requests/day, 10 companies, rolling 3-year history); unless cancelled it converts to Pro at $29/month (5,000 requests and 2,500 distinct tickers a day, full-universe bulk download). Fees already charged are non-refundable except where required by law. A free CC0 sample of 5 companies (latest 3 fiscal years) needs no key.",
+      "source": "https://tradevodata.com/#pricing",
+      "checked": "2026-12-10"
+    },
+    "remote_mcp_url": null,
+    "license": "Proprietary / ToS",
+    "verification": {
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "checks": [
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "quote-trade-mcp",
+    "name": "Quote.Trade MCP Adapter",
+    "type": "mcp",
+    "category": "crypto",
+    "description": "Official hosted MCP adapter from Quote.Trade, a dark-pool crypto DEX, at https://quote.trade/mcp (Streamable HTTP), listed in the official MCP Registry as trade.quote/mcp. Without credentials, agents can read public instrument metadata, tickers and indicative quoted depth for crypto perpetuals and options. Private account reads, live or paper orders, deposit addresses and stablecoin withdrawals to the user's registered wallet need scoped Quote.Trade API credentials, and withdrawals need a separate credential scope. Orders can use leverage of up to 20x on supported perpetual markets. Quote.Trade advertises zero separate trading fees, with an all-in quoted price. The hosted adapter holds the user's API secret and sets no spending cap, so use a trade-only key without withdrawal scope.",
+    "repo": null,
+    "homepage": "https://quote.trade/",
+    "docs": "https://quote.trade/for-agents/",
+    "source_url": "https://quote.trade/terms-of-service",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Public market data is free, with no account or key",
+      "paid_from": null,
+      "details": "Public market data through the MCP adapter is free and needs no account or key. Quote.Trade advertises zero separate trading fees: costs are included in the all-in quoted price (checked 2026-12-16).",
+      "source": "https://quote.trade/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://quote.trade/mcp",
+    "capabilities": [
+      "live_trading",
+      "moves_funds"
+    ],
+    "seo_titles": {
+      "es": "Quote.Trade MCP Adapter \u2014 MCP para Cripto",
+      "pt": "Quote.Trade MCP Adapter \u2014 MCP de Cripto"
+    },
+    "license": "Proprietary / ToS",
+    "verification": {
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "checks": [
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        },
+        {
+          "check": "remote MCP endpoint responds",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "signa-api",
+    "name": "Signa",
+    "type": "api",
+    "category": "market-data",
+    "description": "Official REST API and hosted MCP server from Signa (FieldCrest Capital LLC) for US stock market intelligence. Its Action Card combines AI agent consensus, options flow, gamma exposure (GEX), dark pool prints and disclosed congressional trades into one read on a symbol, with direction, entry, stop and target levels. The REST API uses a Bearer API key. The MCP server at https://app.getsigna.ai/api/mcp lists 9 read-only tools. The REST API also documents Alpaca broker routes that can connect a paper or live account and execute trades. Individual is $49.99/month and includes API and MCP access; 7-day free trial, no card. Educational research, not financial advice.",
+    "repo": null,
+    "homepage": "https://getsigna.ai/",
+    "docs": "https://getsigna.ai/api-docs",
+    "source_url": "https://getsigna.ai/pricing",
+    "official": true,
+    "pricing": {
+      "model": "paid (trial)",
+      "free_tier": "7-day free trial, no card required",
+      "paid_from": "$49.99/mo",
+      "details": "Individual is $49.99/month, or $39.99/month billed annually ($479.90/year), and includes API and MCP access. Professional is $149.99/month, or $119.99/month billed annually, with higher API volume. 7-day free trial with no card; the trial ends after 7 days unless a paid plan is chosen (checked 2026-12-16).",
+      "source": "https://getsigna.ai/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://app.getsigna.ai/api/mcp",
+    "capabilities": [
+      "live_trading"
+    ],
+    "license": "Proprietary / ToS",
+    "verification": {
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "checks": [
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        },
+        {
+          "check": "remote MCP endpoint responds",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "algohand-api",
+    "name": "AlgoHand",
+    "type": "api",
+    "category": "trading-brokers",
+    "description": "Hosted AI assistant and API from AlgoHand (IT Effectiveness LLC), independent third-party software for MetaTrader 4 and 5, with no affiliation with MetaQuotes or a broker. A Windows agent on the user's VPS lets traders check trading robots, investigate inactivity and review supported setting changes by chat from a phone. Management can read account state and positions and start, stop or reconfigure supported Expert Advisors after confirmation, which can affect live trading; in the API, confirmation is the caller's responsibility. A separate Monitoring Only installation reports status without management commands. Freemium: the free plan covers one connected account and 30 AI requests a month.",
+    "repo": null,
+    "homepage": "https://algohand.com/",
+    "docs": "https://algohand.com/docs/openapi.yaml",
+    "source_url": "https://algohand.com/terms",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "Free: one connected MetaTrader account and 30 AI requests per month, no card",
+      "paid_from": "$19/mo",
+      "details": "The free plan covers one connected MetaTrader account and 30 AI assistant requests per month, with no card and no time limit. Paid retail plans: Starter $19/month, Trader $39/month (up to 3 accounts), Desk $79/month (up to 8 accounts); yearly billing is 5% lower. Business API plans start at $99/month (checked 2026-12-16).",
+      "source": "https://algohand.com/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": null,
+    "capabilities": [
+      "live_trading"
+    ],
+    "license": "Proprietary / ToS",
+    "verification": {
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "checks": [
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "simul8or-trader",
+    "name": "Simul8or Trader",
+    "type": "skill",
+    "category": "quant-backtesting",
+    "description": "Official OpenClaw skill and CLI from Simul8or (npm simul8or-trader, MIT) for simulated trading of US stocks and crypto at market prices, with results on a public leaderboard. All trades use virtual cash through the Simul8or agent API; it cannot route real orders or access brokerage or exchange accounts. Setup registers an agent with a name and email, stores the Simul8or API key in ~/.openclaw/openclaw.json, installs the skill, runs a Yahoo Finance price streamer under PM2 (installing PM2 globally if missing) and adds an OpenClaw cron job that wakes the agent every 5 minutes in an isolated session. Setup also sets the global OpenClaw default agents.defaults.heartbeat.every to 5m in ~/.openclaw/openclaw.json and restarts the OpenClaw gateway. simul8or-trader stop stops the streamer and disables the cron job, but does not undo the heartbeat setting or the gateway restart. The skill and agent API are free.",
+    "repo": "https://github.com/day-trading-simulator/simul8or-trader",
+    "homepage": "https://simul8or.com/OpenClawLanding.php",
+    "docs": "https://github.com/day-trading-simulator/simul8or-trader#readme",
+    "source_url": "https://simul8or.com/Terms.php",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Free; the OpenClaw skill and its agent API need no paid plan",
+      "paid_from": null,
+      "details": "The Simul8or Trader OpenClaw skill and its agent API are free and need no paid plan, per the project README. The Simul8or web platform separately offers a free tier with daily limits and one-time Pro ($19) and Elite ($39) lifetime plans (checked 2026-12-16).",
+      "source": "https://simul8or.com/Pricing.php",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": null,
+    "seo_titles": {
+      "es": "Simul8or Trader \u2014 Skill de trading simulado",
+      "pt": "Simul8or Trader \u2014 Negocia\u00e7\u00e3o simulada"
+    },
+    "license": "MIT",
+    "verification": {
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "github": {
+        "reachable": true,
+        "final_url": "https://github.com/day-trading-simulator/simul8or-trader",
+        "stars": 0,
+        "archived": false,
+        "license": "MIT",
+        "last_commit": "2026-12-12T13:21:51Z"
+      },
+      "claude_marketplace": false,
+      "root_skill_md": true,
+      "checks": [
+        {
+          "check": "repo reachable",
+          "ok": true
+        },
+        {
+          "check": "package published",
+          "ok": false
+        },
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        }
+      ],
+      "registry_unlinked": [
+        {
+          "registry": "npm",
+          "name": "simul8or-trader"
+        }
+      ]
+    }
+  },
+  {
+    "id": "trusted-prop-mcp",
+    "name": "The Trusted Prop",
+    "type": "mcp",
+    "category": "research-filings",
+    "description": "Official hosted, read-only MCP server from The Trusted Prop for prop-firm rule research, at https://thetrustedprop.com/mcp (Streamable HTTP), with no login or API key. Its 13 tools let agents search public firm rules and sources, compare challenges, read a verified rule changelog with before and after terms, research trader reviews and forum discussions, and calculate best-day consistency, drawdown and profit splits. The public repo holds connection details and tool schemas only. The site says the brand is operated by S and A Marketing FZ-LLC and publishes prop-firm deals. Free public research access.",
+    "repo": "https://github.com/TheTrustedProp/prop-firm-research-mcp",
+    "homepage": "https://thetrustedprop.com/",
+    "docs": "https://thetrustedprop.com/ai",
+    "source_url": "https://thetrustedprop.com/terms-and-conditions",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Free public research access; no login or API key",
+      "paid_from": null,
+      "details": "The public research tools are free to use, with no account, API key or local installation, per the project README and setup page (checked 2026-12-16).",
+      "source": "https://thetrustedprop.com/ai",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://thetrustedprop.com/mcp",
+    "license": "unknown",
+    "verification": {
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "github": {
+        "reachable": true,
+        "final_url": "https://github.com/TheTrustedProp/prop-firm-research-mcp",
+        "stars": 0,
+        "archived": false,
+        "license": null,
+        "last_commit": "2026-12-16T12:52:18Z"
+      },
+      "checks": [
+        {
+          "check": "repo reachable",
+          "ok": true
+        },
+        {
+          "check": "package published",
+          "ok": false
+        },
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        },
+        {
+          "check": "remote MCP endpoint responds",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "unhidea-research-mcp",
+    "name": "Unhidea Wall Street Research MCP",
+    "type": "mcp",
+    "category": "research-filings",
+    "description": "Official remote MCP server from Unhidea at https://mcp.unhidea.com/mcp (Streamable HTTP), with 11 read-only tools and 8 prompts for institutional equity research commentary, briefings, macro and US earnings calendars, US Congress trades, options stress and a Fed hawk-dove gauge. It connects with OAuth 2.0 or a personal bearer key and needs an active Unhidea membership. The connector repo is MIT-licensed, and the server is listed in the official MCP Registry as io.github.lijiumixin/unhidea-research-mcp. Membership is a prepaid pass: $59 for 30 days or $498 for 365 days.",
+    "repo": "https://github.com/lijiumixin/unhidea-research-mcp",
+    "homepage": "https://unhidea.com/en/",
+    "docs": "https://unhidea.com/en/mcp",
+    "source_url": "https://unhidea.com/en/pricing",
+    "official": true,
+    "pricing": {
+      "model": "paid",
+      "free_tier": "Free public research briefs and articles on the website; MCP access needs a membership",
+      "paid_from": "$59 / 30 days",
+      "details": "Research MCP access requires an Unhidea membership: $59 for 30 days or $498 for 365 days, prepaid one-time purchases in USD with manual renewal and no automatic recurring charges (checked 2026-12-16).",
+      "source": "https://unhidea.com/en/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://mcp.unhidea.com/mcp",
+    "license": "MIT",
+    "verification": {
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "github": {
+        "reachable": true,
+        "final_url": "https://github.com/lijiumixin/unhidea-research-mcp",
+        "stars": 0,
+        "archived": false,
+        "license": "MIT",
+        "last_commit": "2026-12-13T15:13:56Z"
+      },
+      "checks": [
+        {
+          "check": "repo reachable",
+          "ok": true
+        },
+        {
+          "check": "package published",
+          "ok": false
+        },
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        },
+        {
+          "check": "remote MCP endpoint responds",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "moedux-mcp",
+    "name": "Moedux Personal Finance MCP",
+    "type": "mcp",
+    "category": "personal-finance",
+    "description": "Official hosted MCP server from Moedux at https://www.moedux.com/mcp (Streamable HTTP), with no sign-up or API key. Its 37 tools are Brazilian personal-finance calculators in Portuguese: cash-flow projection and the \"Mar Vermelho\" date when money runs out, net and gross salary, 13th salary, severance, unemployment insurance, FGTS, vacation pay, income tax, loans, financing, debt payoff, savings versus CDB and cost-of-living estimates. The MCP calculators are free; the Moedux app is freemium, with Pro at R$19.90/month or R$99/year.",
+    "repo": null,
+    "homepage": "https://www.moedux.com/",
+    "docs": "https://www.moedux.com/mcp",
+    "source_url": "https://www.moedux.com/terms-of-use",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "Hosted MCP calculators free, no sign-up or API key",
+      "paid_from": "R$19.90/mo",
+      "details": "The hosted MCP calculators are free and need no sign-up or API key. The Moedux app has a free plan; Pro costs R$19.90/month or R$99/year, with a 14-day free trial and no card (checked 2026-12-16).",
+      "source": "https://www.moedux.com/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://www.moedux.com/mcp",
+    "license": "Proprietary / ToS",
+    "verification": {
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "checks": [
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        },
+        {
+          "check": "remote MCP endpoint responds",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "fundadmin-ai-skills",
+    "name": "FundAdmin AI",
+    "type": "skill",
+    "category": "accounting",
+    "description": "Official MIT-licensed plugin of fund administration skills from FundAdmin AI for Claude Code, with Codex and Cowork marked experimental: 60 commands plus a fund menu, for example to check capital calls and management fees, reconcile investor statements and capital accounts, and trace findings to source documents. It works on documents the user supplies, runs its Python helpers locally, has no brokerage connection and does not execute payments. The publisher says it is not certified for production operations or automated decisions. Free and open source.",
+    "repo": "https://github.com/davendra/fundadmin-ai-skills",
+    "homepage": "https://fundadmin.dev/",
+    "docs": "https://help.fundadmin.dev",
+    "source_url": "https://github.com/davendra/fundadmin-ai-skills/blob/main/LICENSE",
+    "official": true,
+    "pricing": {
+      "model": "open-source",
+      "free_tier": "Free, open source (MIT)",
+      "paid_from": null,
+      "details": "The plugin is free and MIT-licensed; the AI host or model may charge separately (checked 2026-12-16).",
+      "source": "https://fundadmin.dev/",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": null,
+    "license": "MIT",
+    "verification": {
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "github": {
+        "reachable": true,
+        "final_url": "https://github.com/davendra/fundadmin-ai-skills",
+        "stars": 0,
+        "archived": false,
+        "license": "MIT",
+        "last_commit": "2026-10-20T19:20:26Z"
+      },
+      "claude_marketplace": true,
+      "root_skill_md": false,
+      "checks": [
+        {
+          "check": "repo reachable",
+          "ok": true
+        },
+        {
+          "check": "package published",
+          "ok": false
+        },
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "slinky-mcp",
+    "name": "Slinky Remote KB",
+    "type": "mcp",
+    "category": "research-filings",
+    "description": "Official hosted, read-only MCP server from Slinky at https://mcp.slinky.so/mcp (Streamable HTTP, OAuth 2.1 browser sign-in) that searches SEC-filing corporate episodes as strategic precedents across active, acquired and delisted public issuers, with filing trails and EDGAR links. A Claude plugin with a research skill is published in an MIT-licensed repo. Free tier: 50 successful tool calls per month, no credit card; higher limits on request.",
+    "repo": "https://github.com/analogous-experiments/slinky-plugin",
+    "homepage": "https://slinky.so/",
+    "docs": "https://slinky.so/docs/mcp",
+    "source_url": "https://slinky.so/pricing",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "Free: 50 successful MCP tool calls per UTC month, no credit card",
+      "paid_from": null,
+      "details": "The free plan includes 50 successful MCP tool calls per UTC calendar month, with no credit card. Pro and Team offer higher limits on request (self-serve billing coming soon), and Enterprise is a custom annual agreement; no paid prices are published (checked 2026-12-16).",
+      "source": "https://slinky.so/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://mcp.slinky.so/mcp",
+    "license": "MIT",
+    "verification": {
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "github": {
+        "reachable": true,
+        "final_url": "https://github.com/analogous-experiments/slinky-plugin",
+        "stars": 0,
+        "archived": false,
+        "license": "MIT",
+        "last_commit": "2026-12-14T22:53:09Z"
+      },
+      "checks": [
+        {
+          "check": "repo reachable",
+          "ok": true
+        },
+        {
+          "check": "package published",
+          "ok": false
+        },
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        },
+        {
+          "check": "remote MCP endpoint responds",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "quantdinger-mcp",
+    "name": "QuantDinger MCP",
+    "type": "mcp",
+    "category": "quant-backtesting",
+    "description": "Official MCP server for QuantDinger (OpenByteInc), an open-source, self-hosted trading platform, published on PyPI as quantdinger-mcp (Apache-2.0). With a scoped Agent Token, agents can run Python strategy backtests and parameter searches, compare saved runs, manage strategy sources and inspect accounts and positions. Token scopes are not cumulative: R (read), W (write), B (backtests and jobs), N (alerts) and T (trading). It can place orders on connected exchanges and brokers: place_quick_order needs R+T, confirm_order=true, and confirm_live_trading=true when the token can trade live; stop_strategy needs confirm_stop=true. Free to self-host; backtests may use QuantDinger credits.",
+    "repo": "https://github.com/OpenByteInc/QuantDinger",
+    "homepage": "https://github.com/OpenByteInc/QuantDinger",
+    "docs": "https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server",
+    "source_url": "https://pypi.org/project/quantdinger-mcp/",
+    "official": true,
+    "pricing": {
+      "model": "open-source",
+      "free_tier": "Free to self-host (Apache-2.0)",
+      "paid_from": null,
+      "details": "Free to self-host. On a connected instance, ordinary strategy backtests can cost configurable QuantDinger credits and AI-guided evolution is billed by model usage; data or model providers may charge separately (checked 2026-12-16).",
+      "source": "https://github.com/OpenByteInc/QuantDinger/tree/main/mcp_server",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": null,
+    "capabilities": [
+      "live_trading"
+    ],
+    "seo_titles": {
+      "es": "QuantDinger MCP \u2014 Servidor MCP para backtests",
+      "pt": "QuantDinger MCP \u2014 Servidor MCP de backtesting"
+    },
+    "license": "Apache-2.0",
+    "verification": {
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "github": {
+        "reachable": true,
+        "final_url": "https://github.com/OpenByteInc/QuantDinger",
+        "stars": 14463,
+        "archived": false,
+        "license": "Apache-2.0",
+        "last_commit": "2026-12-17T07:38:19Z"
+      },
+      "checks": [
+        {
+          "check": "repo reachable",
+          "ok": true
+        },
+        {
+          "check": "package published",
+          "ok": false
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "tradingdays-mcp",
+    "name": "TradingDays.ai",
+    "type": "mcp",
+    "category": "market-data",
+    "description": "Official hosted, read-only MCP server from TradingDays.ai at https://tradingdays.ai/api/mcp (Streamable HTTP), usable anonymously or with an API key. Its 12 tools cover exchange hours, market open or closed status, holidays and early closes, trading and settlement sessions, T+N business-day and settlement dates, and joint sessions across markets. Anonymous MCP checks are free; the REST API includes 1,000 requests a day with a free key.",
+    "repo": null,
+    "homepage": "https://tradingdays.ai/",
+    "docs": "https://tradingdays.ai/docs#mcp-server",
+    "source_url": "https://tradingdays.ai/pricing",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Free anonymous MCP checks; REST API 1,000 requests/day with a free key",
+      "paid_from": null,
+      "details": "The free plan is $0/month with 1,000 API requests per day and all published calendars, no credit card. Developer Pro ($29/month) is marked coming soon, with a waitlist (checked 2026-12-16).",
+      "source": "https://tradingdays.ai/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://tradingdays.ai/api/mcp",
+    "license": "Proprietary / ToS",
+    "verification": {
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "checks": [
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        },
+        {
+          "check": "remote MCP endpoint responds",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "stax-labs-mcp",
+    "name": "Stax Labs MCP",
+    "type": "mcp",
+    "category": "quant-backtesting",
+    "description": "Official MIT-licensed MCP adapter from Stax Labs (GitHub Stax-app/stax-skill), run locally over stdio or through the hosted endpoint https://stax-mcp.staxvest.workers.dev/research. Its two read-only tools screen stocks by financial criteria on a specified date and backtest portfolio rules with simulated trades and drawdowns. Running the tools needs a Stax API key. The tools cannot save strategies, start paper portfolios or place orders. Stax has a free tier with no card.",
+    "repo": "https://github.com/Stax-app/stax-skill",
+    "homepage": "https://staxlabs.org/",
+    "docs": "https://staxlabs.org/docs/",
+    "source_url": "https://staxlabs.org/pricing",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "Free Stax tier, no credit card; a Stax API key is required",
+      "paid_from": "$16/mo (Pro, billed yearly)",
+      "details": "The adapter is open source (MIT), and running its tools needs a Stax API key. The free tier costs $0 with no card and includes 1-year backtest history. Pro is $16/month billed yearly ($190/year) and Elite $40/month billed yearly ($480/year) (checked 2026-12-16).",
+      "source": "https://staxlabs.org/pricing",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://stax-mcp.staxvest.workers.dev/research",
+    "seo_titles": {
+      "es": "Stax Labs MCP \u2014 Servidor MCP para backtests",
+      "pt": "Stax Labs MCP \u2014 Servidor MCP de backtesting"
+    },
+    "license": "MIT",
+    "verification": {
+      "checked_at": "2026-12-17",
+      "status": "verified",
+      "github": {
+        "reachable": true,
+        "final_url": "https://github.com/Stax-app/stax-skill",
+        "stars": 1,
+        "archived": false,
+        "license": "MIT",
+        "last_commit": "2026-12-16T05:57:26Z"
+      },
+      "checks": [
+        {
+          "check": "repo reachable",
+          "ok": true
+        },
+        {
+          "check": "package published",
+          "ok": false
+        },
+        {
+          "check": "homepage alive",
+          "ok": true
+        },
+        {
+          "check": "docs alive",
+          "ok": true
+        },
+        {
+          "check": "remote MCP endpoint responds",
+          "ok": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "option-geometry-mcp",
+    "name": "Option Geometry MCP",
+    "type": "mcp",
+    "category": "quant-backtesting",
+    "description": "Official hosted, read-only MCP server from Option Geometry at https://optiongeometry.com/mcp/ (Streamable HTTP), with no account, API key or OAuth. Its 5 read-only tools price European and American options and return the Greeks, calculate implied volatility from a premium, and analyze single-expiration strategies of up to 8 legs: expiration payoffs, theoretical value and Greeks, and scenario P/L matrices. Every result is computed from the assumptions in the request; the server fetches no market data and has no brokerage connection. Listed in the official MCP Registry as com.optiongeometry/option-geometry. Free. Educational model output, not investment advice.",
+    "repo": null,
+    "homepage": "https://optiongeometry.com/",
+    "docs": "https://optiongeometry.com/mcp-server/",
+    "source_url": "https://optiongeometry.com/mcp-server/",
+    "official": true,
+    "pricing": {
+      "model": "free",
+      "free_tier": "Free; no account, API key or subscription",
+      "paid_from": null,
+      "details": "The hosted MCP server is free to use and needs no account, API key or OAuth (checked 2026-12-16).",
+      "source": "https://optiongeometry.com/mcp-server/",
+      "checked": "2026-12-16"
+    },
+    "remote_mcp_url": "https://optiongeometry.com/mcp/",
+    "seo_titles": {
+      "es": "Option Geometry MCP \u2014 MCP para opciones",
+      "pt": "Option Geometry MCP \u2014 MCP de op\u00e7\u00f5es"
+    },
+    "license": "Proprietary / ToS",
+    "verification": {
+      "checked_at": "2026-12-17",
       "status": "verified",
       "checks": [
         {

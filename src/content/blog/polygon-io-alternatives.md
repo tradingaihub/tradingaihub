@@ -1,10 +1,10 @@
 ---
 title: "Polygon.io Is Now Massive: Alternatives for 2026"
 description: "Polygon.io became Massive on 30 Oct 2025. What changed, and how Massive compares with Alpha Vantage, Twelve Data, FMP and Alpaca. Sourced."
-date: 2026-12-08
+date: 2026-12-16
 tags: [api, market-data, mcp]
 tools: [massive-api, massive-mcp, alpha-vantage-api, twelve-data-api, fmp-api, finnhub-api, alpaca-market-data-api]
-draft: true
+draft: false
 ---
 > **Disclosure:** We publish [TradingAIHub](/), an independent directory of AI tools for finance and trading. This post has no affiliate or partner links.
 >
@@ -51,7 +51,7 @@ Sources: [Alpha Vantage premium](https://www.alphavantage.co/premium/) · [Twelv
 
 ## Differences that matter when you compare
 
-- **Data depth.** Massive says its stocks data covers tick-level trades and quotes back to 2003 and 32,000+ tickers. Alpaca says its historical data starts in 2016. Alpha Vantage, Twelve Data and FMP publish their own history limits by plan; read them on each pricing page.
+- **Data depth.** Massive says its stocks data covers tick-level trades and quotes back to 2003 on Massive's Advanced plan (the free tier covers 2 years) and 32,000+ tickers. Alpaca says its historical data starts in 2016. Alpha Vantage, Twelve Data and FMP publish their own history limits by plan; read them on each pricing page.
 - **Real-time and delay.** Massive's real-time stock data is on its Advanced plan. Alpaca's free plan is real-time but IEX-only. Check which exchange feed you actually need.
 - **Licence.** Twelve Data says its individual plans, including free, are for personal or internal use. FMP requires a separate licence for display or redistribution.
 - **Account.** Alpaca's data comes with an Alpaca brokerage account.
