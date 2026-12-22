@@ -21,7 +21,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -57,7 +57,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -93,7 +93,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -129,7 +129,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -165,7 +165,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -201,7 +201,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -237,7 +237,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -273,7 +273,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -309,7 +309,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -345,7 +345,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "under_review",
       "checks": [
         {
@@ -381,7 +381,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -417,7 +417,7 @@
     "remote_mcp_url": "https://mcp.alphavantage.co/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -465,7 +465,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -509,7 +509,7 @@
     "remote_mcp_url": null,
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -560,7 +560,7 @@
     "remote_mcp_url": null,
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -604,12 +604,12 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/financial-datasets/mcp-server",
-        "stars": 2340,
+        "stars": 2343,
         "archived": false,
         "license": "MIT",
         "last_commit": "2025-06-05T19:50:38Z"
@@ -654,7 +654,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -662,7 +662,7 @@
         "stars": 30,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-07T21:46:42Z"
+        "last_commit": "2026-12-21T11:53:17Z"
       },
       "pypi": {
         "name": "mcp-yahoo-finance",
@@ -705,7 +705,7 @@
     "remote_mcp_url": "https://mcp.api.coingecko.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -745,12 +745,12 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/EodHistoricalData/eodhd-claude-skills",
-        "stars": 58,
+        "stars": 59,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-11-26T12:23:00Z"
@@ -791,15 +791,15 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/wshobson/maverick-mcp",
-        "stars": 745,
+        "stars": 746,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-14T20:33:23Z"
+        "last_commit": "2026-12-21T21:40:45Z"
       },
       "checks": [
         {
@@ -835,7 +835,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -879,7 +879,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -930,7 +930,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -981,7 +981,7 @@
     "remote_mcp_url": null,
     "license": "AGPL-3.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -1032,7 +1032,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -1086,12 +1086,12 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/alpacahq/alpaca-mcp-server",
-        "stars": 1205,
+        "stars": 1211,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-11-24T14:51:51Z"
@@ -1140,7 +1140,7 @@
     ],
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -1183,7 +1183,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -1237,12 +1237,12 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/ariadng/metatrader-mcp-server",
-        "stars": 884,
+        "stars": 889,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-03-28T18:39:29Z"
@@ -1288,7 +1288,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1339,7 +1339,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -1347,7 +1347,7 @@
         "stars": 123,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-16T12:37:04Z"
+        "last_commit": "2026-12-21T22:40:38Z"
       },
       "npm": {
         "name": "dexpaprika-mcp",
@@ -1390,7 +1390,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1440,7 +1440,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1491,12 +1491,12 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/atilaahmettaner/tradingmcp",
-        "stars": 5422,
+        "stars": 5423,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-12-06T13:45:37Z"
@@ -1545,7 +1545,7 @@
     ],
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1599,7 +1599,7 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -1643,7 +1643,7 @@
     "remote_mcp_url": null,
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1694,7 +1694,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1742,7 +1742,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -1793,7 +1793,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1844,7 +1844,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1889,7 +1889,7 @@
     "deprecated": true,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -1951,12 +1951,12 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/sendaifun/solana-agent-kit",
-        "stars": 1788,
+        "stars": 1790,
         "archived": false,
         "license": "Apache-2.0",
         "last_commit": "2026-05-14T18:46:54Z"
@@ -1999,7 +1999,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -2046,15 +2046,15 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/x402-foundation/x402",
-        "stars": 6881,
+        "stars": 6879,
         "archived": false,
         "license": "Apache-2.0",
-        "last_commit": "2026-12-21T08:52:55Z"
+        "last_commit": "2026-12-21T21:46:51Z"
       },
       "checks": [
         {
@@ -2090,7 +2090,7 @@
     "remote_mcp_url": null,
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2134,12 +2134,12 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/XeroAPI/xero-mcp-server",
-        "stars": 404,
+        "stars": 405,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-11-10T01:23:24Z"
@@ -2185,7 +2185,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2193,7 +2193,7 @@
         "stars": 67,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-21T00:21:01Z"
+        "last_commit": "2026-12-21T19:28:11Z"
       },
       "checks": [
         {
@@ -2229,7 +2229,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -2275,12 +2275,12 @@
     "remote_mcp_url": null,
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/anthropics/financial-services",
-        "stars": 42117,
+        "stars": 42150,
         "archived": false,
         "license": "Apache-2.0",
         "last_commit": "2026-11-30T17:11:37Z"
@@ -2322,7 +2322,7 @@
     "remote_mcp_url": null,
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -2332,7 +2332,7 @@
         "license": null,
         "last_commit": "2025-10-17T09:09:35Z",
         "collection": true,
-        "collection_stars": 81991,
+        "collection_stars": 82058,
         "subpath": "invoice-organizer",
         "subpath_exists": true
       },
@@ -2375,15 +2375,15 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/stripe/ai",
-        "stars": 2151,
+        "stars": 2154,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-19T00:27:03Z"
+        "last_commit": "2026-12-22T02:16:08Z"
       },
       "checks": [
         {
@@ -2427,7 +2427,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -2471,7 +2471,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -2521,12 +2521,12 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/akutishevsky/lunchmoney-mcp",
-        "stars": 118,
+        "stars": 119,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-11-08T09:26:20Z"
@@ -2572,7 +2572,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -2616,7 +2616,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2624,7 +2624,7 @@
         "stars": 25,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-16T11:23:59Z"
+        "last_commit": "2026-12-22T03:24:07Z"
       },
       "npm": {
         "name": "actual-budget-mcp",
@@ -2671,7 +2671,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2722,7 +2722,7 @@
     "remote_mcp_url": null,
     "license": "AGPL-3.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2774,12 +2774,12 @@
     "remote_mcp_url": null,
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/openbq-org/OpenBB",
-        "stars": 76699,
+        "stars": 76766,
         "archived": false,
         "license": "Apache-2.0",
         "last_commit": "2026-11-29T20:31:11Z"
@@ -2818,7 +2818,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2862,7 +2862,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2913,7 +2913,7 @@
     "remote_mcp_url": null,
     "license": "MIT-0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -2959,7 +2959,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3003,7 +3003,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3011,7 +3011,7 @@
         "stars": 9,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-11-28T15:45:12Z"
+        "last_commit": "2026-12-21T14:35:18Z"
       },
       "checks": [
         {
@@ -3053,7 +3053,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3061,7 +3061,7 @@
         "stars": 781,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-17T11:00:58Z"
+        "last_commit": "2026-12-21T11:56:19Z"
       },
       "claude_marketplace": true,
       "root_skill_md": false,
@@ -3099,7 +3099,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -3145,7 +3145,7 @@
     "remote_mcp_url": null,
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3189,7 +3189,7 @@
     "remote_mcp_url": null,
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -3233,7 +3233,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3284,7 +3284,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3335,7 +3335,7 @@
     "remote_mcp_url": null,
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3381,15 +3381,15 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/tradermonty/claude-trading-skills",
-        "stars": 11143,
+        "stars": 11167,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-21T09:44:51Z"
+        "last_commit": "2026-12-22T06:32:09Z"
       },
       "claude_marketplace": true,
       "root_skill_md": false,
@@ -3431,7 +3431,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3483,7 +3483,7 @@
     },
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -3536,7 +3536,7 @@
     "remote_mcp_url": null,
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3580,7 +3580,7 @@
     "remote_mcp_url": "https://mcp.tradingview.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -3623,7 +3623,7 @@
     ],
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -3663,7 +3663,7 @@
     "remote_mcp_url": "https://financialmodelingprep.com/mcp?apikey=YOUR_FMP_API_KEY",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -3703,7 +3703,7 @@
     "remote_mcp_url": "https://mcp.eodhd.com/v2/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3759,7 +3759,7 @@
     "remote_mcp_url": "https://mcp.finnhub.io/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -3802,7 +3802,7 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3861,7 +3861,7 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3926,7 +3926,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -3934,7 +3934,7 @@
         "stars": 28,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-18T22:14:19Z"
+        "last_commit": "2026-12-21T10:43:10Z"
       },
       "checks": [
         {
@@ -3977,7 +3977,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4032,7 +4032,7 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4090,7 +4090,7 @@
     ],
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -4130,7 +4130,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -4166,7 +4166,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -4202,7 +4202,7 @@
     "remote_mcp_url": "https://mcp.avalara.com/avatax",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -4242,7 +4242,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -4278,7 +4278,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4286,7 +4286,7 @@
         "stars": 177,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-18T18:37:46Z"
+        "last_commit": "2026-12-22T05:07:04Z"
       },
       "npm": {
         "name": "ynab-mcp-server",
@@ -4329,15 +4329,15 @@
     "remote_mcp_url": null,
     "license": "AGPL-3.0",
     "verification": {
-      "checked_at": "2026-12-21",
-      "status": "verified",
+      "checked_at": "2026-12-22",
+      "status": "under_review",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/firefly-iii/firefly-iii",
-        "stars": 25537,
+        "stars": 25550,
         "archived": false,
         "license": "AGPL-3.0",
-        "last_commit": "2026-12-21T03:44:00Z"
+        "last_commit": "2026-12-22T07:51:28Z"
       },
       "checks": [
         {
@@ -4350,11 +4350,11 @@
         },
         {
           "check": "homepage alive",
-          "ok": true
+          "ok": false
         },
         {
           "check": "docs alive",
-          "ok": true
+          "ok": false
         }
       ]
     }
@@ -4381,15 +4381,15 @@
     "remote_mcp_url": null,
     "license": "AGPL-3.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/we-promise/sure",
-        "stars": 19627,
+        "stars": 19661,
         "archived": false,
         "license": "AGPL-3.0",
-        "last_commit": "2026-12-21T08:25:40Z"
+        "last_commit": "2026-12-22T09:21:24Z"
       },
       "checks": [
         {
@@ -4439,7 +4439,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "under_review",
       "checks": [
         {
@@ -4475,7 +4475,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -4511,7 +4511,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -4547,7 +4547,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -4583,7 +4583,7 @@
     "remote_mcp_url": "https://mcp.frankfurter.dev/",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4591,7 +4591,7 @@
         "stars": 2220,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-18T15:32:35Z"
+        "last_commit": "2026-12-21T10:53:54Z"
       },
       "checks": [
         {
@@ -4642,7 +4642,7 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4700,12 +4700,12 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/krakenfx/kraken-cli",
-        "stars": 1097,
+        "stars": 1120,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-12-10T18:19:47Z"
@@ -4747,7 +4747,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4755,7 +4755,7 @@
         "stars": 74,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-19T06:05:18Z"
+        "last_commit": "2026-12-22T00:48:42Z"
       },
       "checks": [
         {
@@ -4795,7 +4795,7 @@
     ],
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4841,15 +4841,15 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "under_review",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/longbridge/skills",
-        "stars": 80,
+        "stars": 81,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-15T07:50:14Z"
+        "last_commit": "2026-12-22T09:16:04Z"
       },
       "claude_marketplace": true,
       "root_skill_md": false,
@@ -4895,7 +4895,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4944,7 +4944,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -4997,7 +4997,7 @@
     "license": "Other (see repo)",
     "repo_is_collection": true,
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -5055,7 +5055,7 @@
     "remote_mcp_url": "https://lava.ai-dolphin.com/subscribe/v1/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -5111,7 +5111,7 @@
     "remote_mcp_url": "https://dchub.cloud/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -5176,7 +5176,7 @@
     ],
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -5184,7 +5184,7 @@
         "stars": 2,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-17T12:48:09Z"
+        "last_commit": "2026-12-21T20:35:12Z"
       },
       "claude_marketplace": false,
       "root_skill_md": false,
@@ -5230,7 +5230,7 @@
     "remote_mcp_url": "https://stockbloc.ai.studio/api/mcp/rpc",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -5270,7 +5270,7 @@
     "remote_mcp_url": "https://app.quantral.com/api/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -5310,7 +5310,7 @@
     "remote_mcp_url": "https://mcp.tickerlayer.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -5350,7 +5350,7 @@
     "remote_mcp_url": "https://api.waveleta.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -5390,20 +5390,20 @@
     "remote_mcp_url": "https://liquidmap.io/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
-      "status": "verified",
+      "checked_at": "2026-12-22",
+      "status": "under_review",
       "checks": [
         {
           "check": "homepage alive",
-          "ok": true
+          "ok": false
         },
         {
           "check": "docs alive",
-          "ok": true
+          "ok": false
         },
         {
           "check": "remote MCP endpoint responds",
-          "ok": true
+          "ok": false
         }
       ]
     }
@@ -5430,7 +5430,7 @@
     "remote_mcp_url": "https://tradytics.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -5470,7 +5470,7 @@
     "remote_mcp_url": "https://financemcp.unbidden.ai/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -5510,7 +5510,7 @@
     "remote_mcp_url": "https://bharatstockapi.com/v1/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -5550,7 +5550,7 @@
     "remote_mcp_url": "https://mcp.pianam.cn/stock-mcp/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -5598,7 +5598,7 @@
     "remote_mcp_url": "https://mcp.bulliontradingllc.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -5638,7 +5638,7 @@
     "remote_mcp_url": "https://api.tradingcheckup.com/aikit/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -5678,7 +5678,7 @@
     "remote_mcp_url": "https://aperiodic.io/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -5718,7 +5718,7 @@
     "remote_mcp_url": "https://jenhcscubhbklxxpattl.supabase.co/functions/v1/mcp-readonly",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -5759,7 +5759,7 @@
     "risk_tier": "high",
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -5811,7 +5811,7 @@
     "remote_mcp_url": "https://data.stalkchain.com/mcp/directory",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -5867,7 +5867,7 @@
     "remote_mcp_url": "https://api.ptdata.io/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -5923,7 +5923,7 @@
     "remote_mcp_url": "https://lianxiaozhi.com/api/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -5963,7 +5963,7 @@
     "remote_mcp_url": "https://mcp.alphai.io/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6023,7 +6023,7 @@
     "remote_mcp_url": "https://hpsilab.com/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6086,7 +6086,7 @@
     "remote_mcp_url": "https://valuedge.app/mcp",
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "under_review",
       "github": {
         "reachable": true,
@@ -6142,7 +6142,7 @@
     "remote_mcp_url": "https://lastvesper.com/api/mcp/public",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -6182,7 +6182,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -6218,7 +6218,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -6254,7 +6254,7 @@
     "remote_mcp_url": "https://www.openaccountants.com/api/mcp",
     "license": "AGPL-3.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6262,7 +6262,7 @@
         "stars": 571,
         "archived": false,
         "license": "AGPL-3.0",
-        "last_commit": "2026-12-21T09:54:33Z"
+        "last_commit": "2026-12-22T09:36:35Z"
       },
       "checks": [
         {
@@ -6310,7 +6310,7 @@
     "remote_mcp_url": "https://mcp.dilutionscan.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -6350,7 +6350,7 @@
     "remote_mcp_url": "https://mcp.splitscanner.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -6390,7 +6390,7 @@
     "remote_mcp_url": "https://finhot.wangdada8208.xyz/api/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6398,7 +6398,7 @@
         "stars": 0,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-21T08:58:53Z"
+        "last_commit": "2026-12-22T08:51:04Z"
       },
       "checks": [
         {
@@ -6446,7 +6446,7 @@
     "remote_mcp_url": "https://www.commodity-radar.com/api/agent/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -6486,7 +6486,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6538,12 +6538,12 @@
     "remote_mcp_url": null,
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/Kiwoom-Securities/Kiwoom-REST-API",
-        "stars": 207,
+        "stars": 208,
         "archived": false,
         "license": "Apache-2.0",
         "last_commit": "2026-12-03T05:12:47Z"
@@ -6596,12 +6596,12 @@
     "remote_mcp_url": "https://mcp.luxalgo.com/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/LuxAlgo/luxalgo-mcp-server",
-        "stars": 137,
+        "stars": 138,
         "archived": false,
         "license": "MIT",
         "last_commit": "2026-12-17T23:38:55Z"
@@ -6659,7 +6659,7 @@
     "remote_mcp_url": "https://mcp.ondayzero.com/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6715,7 +6715,7 @@
     "remote_mcp_url": "https://mcp.mobileaccounting.com",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -6755,7 +6755,7 @@
     "remote_mcp_url": null,
     "license": "EUPL-1.2",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6809,7 +6809,7 @@
     "remote_mcp_url": "https://api.seiche.info/mcp",
     "license": "AGPL-3.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6817,7 +6817,7 @@
         "stars": 3,
         "archived": false,
         "license": "AGPL-3.0",
-        "last_commit": "2026-12-21T06:02:39Z"
+        "last_commit": "2026-12-22T07:50:47Z"
       },
       "checks": [
         {
@@ -6865,7 +6865,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "under_review",
       "github": {
         "reachable": true,
@@ -6922,7 +6922,7 @@
     "seo_title": "Fair Value Calculator Skills",
     "license": "CC BY 4.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -6980,7 +6980,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -7039,7 +7039,7 @@
     "remote_mcp_url": "https://mcp.tillacrypto.com/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -7095,7 +7095,7 @@
     "remote_mcp_url": "https://themoneyplays.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -7135,7 +7135,7 @@
     "remote_mcp_url": "https://api.briefcase.so/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -7143,7 +7143,7 @@
         "stars": 0,
         "archived": false,
         "license": null,
-        "last_commit": "2026-12-14T17:58:55Z"
+        "last_commit": "2026-12-21T10:32:50Z"
       },
       "checks": [
         {
@@ -7187,7 +7187,7 @@
     "remote_mcp_url": "https://send21.io/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -7247,7 +7247,7 @@
     },
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -7287,7 +7287,7 @@
     "remote_mcp_url": "https://www.moatdaily.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -7328,7 +7328,7 @@
     "risk_tier": "high",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "not_verified",
       "github": {
         "reachable": true,
@@ -7336,7 +7336,7 @@
         "stars": 0,
         "archived": false,
         "license": "MIT",
-        "last_commit": "2026-12-18T10:52:20Z"
+        "last_commit": "2026-12-22T09:23:44Z"
       },
       "checks": [
         {
@@ -7384,7 +7384,7 @@
     "remote_mcp_url": "https://api.fiz.co/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -7424,7 +7424,7 @@
     "remote_mcp_url": null,
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -7468,7 +7468,7 @@
     },
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -7511,7 +7511,7 @@
     ],
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -7554,7 +7554,7 @@
     ],
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -7594,7 +7594,7 @@
     },
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -7654,7 +7654,7 @@
     "remote_mcp_url": "https://thetrustedprop.com/mcp",
     "license": "unknown",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -7710,7 +7710,7 @@
     "remote_mcp_url": "https://mcp.unhidea.com/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "under_review",
       "github": {
         "reachable": true,
@@ -7766,7 +7766,7 @@
     "remote_mcp_url": "https://www.moedux.com/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -7806,7 +7806,7 @@
     "remote_mcp_url": null,
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -7860,7 +7860,7 @@
     "remote_mcp_url": "https://mcp.slinky.so/mcp",
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -7923,15 +7923,15 @@
     },
     "license": "Apache-2.0",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
         "final_url": "https://github.com/OpenByteInc/QuantDinger",
-        "stars": 14581,
+        "stars": 14609,
         "archived": false,
         "license": "Apache-2.0",
-        "last_commit": "2026-12-21T07:08:19Z"
+        "last_commit": "2026-12-21T14:53:57Z"
       },
       "checks": [
         {
@@ -7971,7 +7971,7 @@
     "remote_mcp_url": "https://tradingdays.ai/api/mcp",
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
@@ -8015,7 +8015,7 @@
     },
     "license": "MIT",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "github": {
         "reachable": true,
@@ -8075,7 +8075,7 @@
     },
     "license": "Proprietary / ToS",
     "verification": {
-      "checked_at": "2026-12-21",
+      "checked_at": "2026-12-22",
       "status": "verified",
       "checks": [
         {
