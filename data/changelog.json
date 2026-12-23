@@ -1,5 +1,161 @@
 [
   {
+    "date": "2026-12-21",
+    "counts": {
+      "verified": 139,
+      "under_review": 6,
+      "not_verified": 25
+    },
+    "changes": [
+      {
+        "kind": "status",
+        "id": "coinboss-api",
+        "from": "under_review",
+        "to": "verified",
+        "text": "CoinBoss API: Under review \u2192 Verified"
+      },
+      {
+        "kind": "stars",
+        "id": "alpaca-mcp",
+        "text": "Alpaca MCP Server gained 26 stars"
+      },
+      {
+        "kind": "release",
+        "id": "dexpaprika-mcp",
+        "text": "DexPaprika MCP released 2.10.1 (was 2.10.0)"
+      },
+      {
+        "kind": "stars",
+        "id": "anthropic-financial-services",
+        "text": "Anthropic Financial Services Plugins gained 259 stars"
+      },
+      {
+        "kind": "status",
+        "id": "qonto-mcp",
+        "from": "verified",
+        "to": "not_verified",
+        "text": "Qonto MCP: Verified \u2192 Not currently verified"
+      },
+      {
+        "kind": "release",
+        "id": "actual-budget-mcp",
+        "text": "Actual Budget MCP released 0.12.1 (was 0.12.0)"
+      },
+      {
+        "kind": "stars",
+        "id": "openbb",
+        "text": "OpenBB Platform (MCP) gained 337 stars"
+      },
+      {
+        "kind": "stars",
+        "id": "claude-trading-skills",
+        "text": "Claude Trading Skills gained 181 stars"
+      },
+      {
+        "kind": "release",
+        "id": "ynab-mcp",
+        "text": "YNAB MCP Server (community) released 0.13.2 (was 0.13.0)"
+      },
+      {
+        "kind": "stars",
+        "id": "firefly-iii-api",
+        "text": "Firefly III API gained 48 stars"
+      },
+      {
+        "kind": "stars",
+        "id": "sure",
+        "text": "Sure gained 119 stars"
+      },
+      {
+        "kind": "release",
+        "id": "webull-openapi-mcp",
+        "text": "Webull OpenAPI MCP released 1.2.11 (was 1.2.10)"
+      },
+      {
+        "kind": "stars",
+        "id": "kraken-cli",
+        "text": "Kraken CLI (MCP + skills) gained 106 stars"
+      },
+      {
+        "kind": "status",
+        "id": "dchub-mcp",
+        "from": "verified",
+        "to": "not_verified",
+        "text": "DC Hub MCP: Verified \u2192 Not currently verified"
+      },
+      {
+        "kind": "new",
+        "id": "tradevo-data-api",
+        "text": "New: Tradevo Data added."
+      },
+      {
+        "kind": "new",
+        "id": "quote-trade-mcp",
+        "text": "New: Quote.Trade MCP Adapter added."
+      },
+      {
+        "kind": "new",
+        "id": "signa-api",
+        "text": "New: Signa added."
+      },
+      {
+        "kind": "new",
+        "id": "algohand-api",
+        "text": "New: AlgoHand added."
+      },
+      {
+        "kind": "new",
+        "id": "simul8or-trader",
+        "text": "New: Simul8or Trader added."
+      },
+      {
+        "kind": "new",
+        "id": "trusted-prop-mcp",
+        "text": "New: The Trusted Prop added."
+      },
+      {
+        "kind": "new",
+        "id": "unhidea-research-mcp",
+        "text": "New: Unhidea Wall Street Research MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "moedux-mcp",
+        "text": "New: Moedux Personal Finance MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "fundadmin-ai-skills",
+        "text": "New: FundAdmin AI added."
+      },
+      {
+        "kind": "new",
+        "id": "slinky-mcp",
+        "text": "New: Slinky Remote KB added."
+      },
+      {
+        "kind": "new",
+        "id": "quantdinger-mcp",
+        "text": "New: QuantDinger MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "tradingdays-mcp",
+        "text": "New: TradingDays.ai added."
+      },
+      {
+        "kind": "new",
+        "id": "stax-labs-mcp",
+        "text": "New: Stax Labs MCP added."
+      },
+      {
+        "kind": "new",
+        "id": "option-geometry-mcp",
+        "text": "New: Option Geometry MCP added."
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "counts": {
       "verified": 127,
