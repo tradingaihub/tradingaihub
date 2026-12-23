@@ -3714,5 +3714,30 @@
       "es": "Option Geometry MCP — MCP para opciones",
       "pt": "Option Geometry MCP — MCP de opções"
     }
+  },
+  {
+    "id": "viper402-mcp",
+    "name": "Viper402 MCP",
+    "type": "mcp",
+    "category": "crypto",
+    "description": "Official MIT-licensed MCP server and x402 API from Viper402 (GitHub spookyghost-dev/viper402, npm viper402-mcp) that gives Solana and Base trading agents a pre-trade safety check. Its 10 tools, 5 for Solana and 5 for Base ERC-20 tokens, cover token preflight, batch preflight for up to 10 tokens, holder and whale concentration, and a pre-sign transaction check that flags drainer and takeover instructions, all returning SAFE/CAUTION/BLOCK verdicts, plus safe-swap building that returns an unsigned transaction for the caller to sign (via Jupiter on Solana, KyberSwap on Base). It can be used through the hosted Streamable HTTP endpoint at https://api.viper402.dev/mcp or run locally over stdio, which calls https://api.viper402.dev. It does not sign or send trades and holds no funds; optional SOLANA_PRIVATE_KEY or EVM_PRIVATE_KEY (alias BASE_PRIVATE_KEY) keys stay on the user's machine and are used only to sign x402 payments, with a per-call cap (VIPER402_MAX_PRICE_USDC, default 0.05 USDC). Freemium: 15 free calls per day per IP with an opt-in header, then $0.01-$0.04 per call paid in Solana or Base USDC via x402 V2, with no API key. Listed in the official MCP Registry as dev.viper402/viper402-mcp. Not investment advice.",
+    "repo": "https://github.com/spookyghost-dev/viper402",
+    "homepage": "https://viper402.dev",
+    "docs": "https://github.com/spookyghost-dev/viper402#readme",
+    "source_url": "https://github.com/spookyghost-dev/viper402",
+    "official": true,
+    "pricing": {
+      "model": "freemium",
+      "free_tier": "15 free calls/day per IP (opt-in header), no API key",
+      "paid_from": "$0.01 per call",
+      "details": "Pay per call over x402 V2, $0.01-$0.04 in Solana USDC or Base USDC, no API key or account. An optional free tier gives 15 calls per day per IP when the client opts in (X-Viper402-Free-Tier header or ?free=1); the local viper402-mcp opts in automatically when neither SOLANA_PRIVATE_KEY nor EVM_PRIVATE_KEY (alias BASE_PRIVATE_KEY) is set, and the hosted endpoint uses the free tier for tool calls (checked 2026-12-23).",
+      "source": "https://api.viper402.dev/openapi.json",
+      "checked": "2026-12-23"
+    },
+    "remote_mcp_url": "https://api.viper402.dev/mcp",
+    "seo_titles": {
+      "es": "Viper402 MCP — MCP para seguridad de tokens",
+      "pt": "Viper402 MCP — MCP de segurança de tokens"
+    }
   }
 ]
