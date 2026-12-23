@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-22T09:42:55.441354+00:00",
+  "checked_at": "2026-12-23T09:22:47.858652+00:00",
   "total": 170,
   "by_status": {
-    "verified": 137,
-    "under_review": 8,
+    "verified": 139,
+    "under_review": 6,
     "not_verified": 25
   },
   "with_package": 32
