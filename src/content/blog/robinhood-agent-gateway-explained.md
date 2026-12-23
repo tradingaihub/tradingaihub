@@ -48,7 +48,7 @@ Robinhood's support page gives these steps for Claude:
 - **Claude Code:** run `claude mcp add robinhood-trading --transport http https://agent.robinhood.com/mcp/trading`, enter `/mcp`, select `robinhood-trading` and authenticate.
 - **Claude Desktop:** go to Settings, then Connectors, then Add custom connector, and add the MCP link `https://agent.robinhood.com/mcp/trading`.
 
-The page lists the same link for ChatGPT, Codex, Cursor and Grok, and says other platforms can use it too. Check Robinhood's page for the current steps before you follow any of this, because clients change their menus.
+The page also lists the same link for Codex, Codex CLI, Cursor and other platforms, while ChatGPT, Grok and Muse are listed under connectors instead. Check Robinhood's page for the current steps before you follow any of this, because clients change their menus.
 
 ## The disclosure you should read first
 
@@ -72,7 +72,7 @@ These protect Robinhood's systems and its customers' flow. They are not a substi
 
 ## What our listing shows
 
-We list this server as [Robinhood Trading MCP (official)](/tools/robinhood-trading-mcp/). As of the listing's last check on December 16, 2026, the page shows:
+We list this server as [Robinhood Trading MCP (official)](/tools/robinhood-trading-mcp/). As of the listing's last check on December 23, 2026, the page shows:
 
 - **Official:** published by the vendor of the product it connects to.
 - **Verified:** the homepage, the documentation and the remote MCP endpoint all responded in that check. That is a reachability check, not a safety or quality rating.
