@@ -27,8 +27,8 @@ A day before the prediction-markets announcement, [Coinbase Developer Platform s
 
 According to Coinbase's announcement and [official developer documentation](https://docs.cdp.coinbase.com/coinbase-for-agents/overview), four controls sit at the account and server layer rather than inside the AI prompt:
 
-- **Segregated agent accounts and portfolio isolation:** Coinbase recommends creating a separate portfolio on Coinbase Advanced (via the Coinbase website, not the mobile app), funding it only with the amount a user is willing to risk, and scoping the agent's access strictly to that portfolio.
-- **Human-set trading caps that the agent cannot see or change:** Users explicitly opt in to grant access and can set parameters including max trade size, daily spending caps, 24-hour volume limits, and auto-stops.
+- **Segregated agent accounts and portfolio isolation:** Coinbase recommends creating a separate portfolio on Coinbase Advanced (via the Coinbase website, not the mobile app), funding it only with the amount a user is willing to risk, and scoping the agent's access strictly to that portfolio. Note that Coinbase's [MCP overview](https://docs.cdp.coinbase.com/coinbase-for-agents/overview) currently limits isolated agent portfolios to spot crypto, and its [agent guide](https://docs.cdp.coinbase.com/coinbase-for-agents/skill.md) states that prediction-market orders use the default portfolio (and support market orders only).
+- **Human-set trading caps that the agent cannot see or change:** Users explicitly opt in to grant access and can set parameters including max trade size, daily spending caps, 24-hour volume limits, and auto-stops. (While launch coverage cites daily spending caps, Coinbase's current [spend-limits docs](https://docs.cdp.coinbase.com/coinbase-for-agents/overview#spend-limits) explicitly list spot, futures, equities, and international derivatives orders without naming prediction markets separately.)
 - **Zero withdrawal privileges:** Funds stay on the platform; a connected agent cannot withdraw balances off Coinbase.
 - **Separate budgets for research payments and trading:** Where an agent uses [x402](https://tradingaihub.com/tools/x402/) to pay per request for external data or research from a retail USDC balance on Base, Coinbase's [x402 documentation](https://docs.cdp.coinbase.com/x402/agentic-accounts/coinbase-for-agents) treats research payments and trade execution as separate actions with separate budgets and instructions.
 
@@ -64,7 +64,7 @@ By contrast, third-party prediction-market wrappers built outside official excha
 
 If you plan to test prediction-market execution through Coinbase for Agents or any other MCP server, five account-level checks belong ahead of prompt tuning:
 
-1. **Isolate capital in a dedicated portfolio** funded only with what you are prepared to lose on a single experiment.
+1. **Isolate capital in a dedicated portfolio where the venue supports it**—funded only with what you are prepared to lose on a single experiment (on venues or asset classes such as Coinbase prediction markets that currently execute from the default portfolio, keep idle balances minimal and rely on explicit order-size caps).
 2. **Set per-trade and 24-hour limits inside the venue account**, not only in system instructions.
 3. **Verify withdrawal permissions are off** so a compromised session or bad tool call cannot move funds off-platform.
 4. **Separate data and execution budgets** if your workflow uses x402 or other pay-per-call research feeds.
